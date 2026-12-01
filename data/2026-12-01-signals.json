@@ -1,0 +1,1631 @@
+[
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: The rise and fall of Wingstop",
+  "text": "Really have learned to detest Private Equity, they destroy every business they touch. This 21st century has been a nightmare when it comes to greed, creating a gig economy that basically steals business from preexisting companies, while screwing their own what they call private contractors so they don’t receive any benefits. Imho we cannot continue on this trajectory, it’s rotten, selfish and just plain evil. Well done Michael, thank you!🐓💕👍",
+  "url": "https://www.youtube.com/watch?v=fOu65bR7rjU&lc=UgzzYA_IEuY5t9lCYJ14AaABAg",
+  "ts": 1796094416,
+  "engagement": 29,
+  "label": "11 likes",
+  "pain": [
+   "nightmare"
+  ],
+  "score": 7.806
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: How do you do review in the age of agents?",
+  "text": "Something I think many of us have been really struggling with is how do we review code produced by agents? Of course there's the option to just vibe away and don't look at any code anymore. But for those who do, how do you review? Me personally, I've given up line-by-line code review (as I'd wager most of us have). I've created some tools in Herdr that help me review, I try to use stacking merge requests to split up large changesets. I have conversations with my agent about the changeset, and mostly look at how does the feature function and is it architecturally sound. I've seen things like gavel[0], but not much else here on hackernews. Or has everyone abandoned (code)review altogether? 0: https://news.ycombinator.com/item?id=50512685",
+  "url": "https://news.ycombinator.com/item?id=50712692",
+  "ts": 1796117340,
+  "engagement": 10,
+  "label": "2 pts · 4 comments",
+  "pain": [
+   "struggling with"
+  ],
+  "score": 7.268
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Which App Can I Use to Make Money in Nigeria Online | 100% FREE",
+  "text": "## Which App Can I Use to Make Money in Nigeria Online? | 100% FREE Looking for an app to make money online in Nigeria? Want to know which app you can use to earn money from your phone without investing any money? In this video, I'll show you a website I've personally used to explore online earning opportunities and share my own earnings results. The earnings shown in this video are in US dolla",
+  "url": "https://www.youtube.com/watch?v=ery0NAIJovY",
+  "ts": 1796043782,
+  "engagement": 50,
+  "label": "3,616 views · 0 comments",
+  "pain": [
+   "looking for an app"
+  ],
+  "score": 6.82
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: TLS/SSL Stats Dashboard",
+  "text": "Does anyone know a good, open, reliable source for Web certificate statistics like the one Qualys https://www.ssllabs.com/ssl-pulse/ used to publish? Theirs has not been refreshed in a while, since mid 2025...",
+  "url": "https://news.ycombinator.com/item?id=50706865",
+  "ts": 1796074912,
+  "engagement": 5,
+  "label": "1 pts · 2 comments",
+  "pain": [
+   "does anyone know a"
+  ],
+  "score": 6.243
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: How do you handle restarts during long outbound HTTP requests?",
+  "text": "These days we need to make long-running outbound HTTP requests for AI prompts etc. Restarting a container can interrupt one or more of these requests. What is a good solution here?",
+  "url": "https://news.ycombinator.com/item?id=50698816",
+  "ts": 1796040791,
+  "engagement": 4,
+  "label": "2 pts · 1 comments",
+  "pain": [
+   "how do you handle"
+  ],
+  "score": 5.737
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: The rise and fall of Wingstop",
+  "text": "One earlier move the video skips is Thighstop: in June 2021, with a wing shortage looming, Wingstop launched a virtual thigh brand out of more than 1,400 existing restaurants, selling thighs in the same 11 flavors through DoorDash. It shows the wing-cost squeeze wasn't new — the company had already tried swapping the cut instead of just passing the cost on, which makes the later decision to keep opening stores look even more like growth chosen over fixing the underlying economics.",
+  "url": "https://www.youtube.com/watch?v=fOu65bR7rjU&lc=Ugz0QOEQ3mpDns4uffx4AaABAg",
+  "ts": 1796137917,
+  "engagement": 1,
+  "label": "1 likes",
+  "pain": [
+   "shortage"
+  ],
+  "score": 5.621
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: GitHub won't let me sign in and it's frustrating me",
+  "text": "So over the past week, I have been trying to get login to my GitHub account. Firstly, I opened it on my browser and realized I can't login. I mostly use SMS codes to login when I get logged out, and this time GitHub tells me \"We tried sending an SMS to your configured number, but we are not authorized to send SMS messages to this recipient. Please resend or check our documentation for additional 2FA guidance.\". People are complaining about it and GitHub seems to not care at all! [1][2] I have GitHub mobile and that's another option to login but when I do, it tells me \"code does not match\" meanwhile it's the correct code! What's this behaviour? I don't have a great online presence, but if anyone here works at GitHub please provide a route out of this for those of us stuck! And if you aren't like me, make sure you have your recovery codes on deck because it seems that's the only fail proof way. It's just simply unacceptable especially when it's listed that Github Mobile is one way to go through this 2FA and after filing a ticket, you don't talk to a human, just some bot written email telling you they cannot do anything about it. [1]https://github.com/orgs/community/discussions/210556",
+  "url": "https://news.ycombinator.com/item?id=50699863",
+  "ts": 1796046860,
+  "engagement": 2,
+  "label": "2 pts · 0 comments",
+  "pain": [
+   "frustrating"
+  ],
+  "score": 5.261
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "No startup idea? Steal the complaints, not the product.😏startupideas#saas #buildinpublic #bts#shorts",
+  "text": "No startup idea? 💡 Let other people's complaints give you one. Go to crunchbase.com and open Companies Find a company you like Read their reviews and see what users want changed Build that changestartupideas #saas #buildinpublic #entrepreneur #softwaredevelopment #sidehustle #appideas",
+  "url": "https://www.youtube.com/watch?v=HOQ7NMigl84",
+  "ts": 1796100936,
+  "engagement": 1,
+  "label": "1 views · 0 comments",
+  "pain": [
+   "complaints"
+  ],
+  "score": 5.098
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Menopause hormone treatment demand surges 141% as shortages hit patients - FemTech World",
+  "text": "Menopause hormone treatment demand surges 141% as shortages hit patients FemTech World",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaU52QlJjZUUycHNlcWhhdzhZQ1ZBenJLVFo2Q0ZCSFpVSWY1TDdqd1lndVFFQ2tDQThJZXFnbEdZOEhpTjE0c3Ixc1l6cXNIcUVZUTREb1NSaTIyQjd4eVBlQ0hIQnFCOXBJTUpQU2hleWxhbG81dE5HWW9KY25XaGRMSjJfS1c0bDBrUm93aGNOS2pUbGJEd3AwUFh6NzBiVGdON3VpZ1V3U0FpTkJrcTc2Zw?oc=5",
+  "ts": 1796133845,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.922
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How to Build a Problem Solving SaaS Business That Generates $10,000Month Real Business Ideas & Strat",
+  "text": "Want to build a SaaS business that generates $10,000 per month? In this video, we'll explore **5 profitable problem-solving SaaS business ideas** that you can start in 2027 using AI, automation, and simple software solutions. You don't need to build complicated software or invest thousands of dollars to get started. The key is finding real problems that people and businesses are willing to pay to",
+  "url": "https://www.youtube.com/watch?v=W6ax13T9e_E",
+  "ts": 1796133626,
+  "engagement": 0,
+  "label": "0 views · 0 comments",
+  "pain": [
+   "willing to pay"
+  ],
+  "score": 4.919
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Ryanair changes its seat policy after customer complaints - The Independent",
+  "text": "Ryanair changes its seat policy after customer complaints The Independent",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZzQ4dHhGWWk4SlRoZ0t1R2Y0OGZBcG5qM3VRWlNrU19mNEoyaVE1Q1pDODhiQUVLRWs2NTNMZU1FTy1id3dkZ3BRM0NKay1SSFBPZ0tLOHl2dkZrNF8xdUg3RmdaTXRnMWp2MG1WaTk4X0xKU2tnODBZM0RYWTUxSXFWVVB2R25ic0U1LW5OeEpZcEg1S3lUMkRaYkU?oc=5",
+  "ts": 1796128620,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.873
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "The PS5 stock shortage is back – here’s where to buy a console in the UK - The Independent",
+  "text": "The PS5 stock shortage is back – here’s where to buy a console in the UK The Independent",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdldXVlVSdDFrX1hhSVF0bXdpUjRSZkw3M2ZKLUljYUF4VjFqb0tLbnFQTU83ZG41UzBXdEpCMXFmMjN3a09pVDdKSGFEYjZ1V1pyVkF3Wk5RRzBGampoWFZ6LVR6bk84eEtrQVgtSVJHWjBnUXdDLWtjMHZCZEFNUGxqckFjNnVpQ1V4R0ZCamZQZmNDby13UDNZeG9oS3ZFWUNjVm1IZHoyenJUMXdoQzRwRFFhbjJNajJj?oc=5",
+  "ts": 1796124060,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.831
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Wayne Lai sells oranges online, apologises after customers complain about taste, missing autographs - AsiaOne.com",
+  "text": "Wayne Lai sells oranges online, apologises after customers complain about taste, missing autographs AsiaOne.com",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazFHdm5EOWxTSzNnQzlPXzhBY0syUTJJa3J6TzVXOGxqby14OFd2dWdvTjA1QkYxV29JbEMyVWdocXNVNk52RWhVcHppQUs3aTg0S1FqR1pCbWg2VTNmNU1IeDNSNGxnQjNncWxIMzNkSHk2SEo3QnBqVk5vWkhxRVVFM25wWGdhT05mb0lOM1JuLU9ZVDItbVludzc1REJyWkNj?oc=5",
+  "ts": 1796115060,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "customers complain"
+  ],
+  "score": 4.748
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "The North Face, South Korea’s Top Outdoor Brand, Faces Complaints Over Hidden Down Specs - 매일경제",
+  "text": "The North Face, South Korea’s Top Outdoor Brand, Faces Complaints Over Hidden Down Specs 매일경제",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2VzhKSi04czdUWkN3MEVqZ0xSMG1CTlVJdm9TTUlOcDYtRENuU3NMRXlVTmdITW0yU3laWkRfQTdfNlBWQzFnMjhqc1ZaeHpKOWhz?oc=5",
+  "ts": 1796110540,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.706
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Amazon Flipkart Seller की सबसे बड़ी परेशानी 😭 Return, Refund और E-Commerce Business की सच्चाई!",
+  "text": "Amazon, Flipkart और Meesho पर E-commerce Business करना जितना आसान दिखाई देता है, उतना आसान होता नहीं है। 😅 Online Selling में Orders आने के साथ-साथ Return Orders, Refund, Customer Complaints, नुकसान और कई तरह की Seller Problems भी आती हैं। अगर आप Amazon Seller, Flipkart Seller या Meesho Seller हैं, तो ये वीडियो आपके लिए है। इस वीडियो में E-commerce Business की असली सच्चाई, Online Orders, Returns",
+  "url": "https://www.youtube.com/watch?v=SjGPNkkXFYI",
+  "ts": 1796051859,
+  "engagement": 1,
+  "label": "40 views · 0 comments",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.644
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "KB Securities: \"No Sign of AI Memory Demand Slowing... Supply Shortage to Deepen Next Year\" - BigGo Finance",
+  "text": "KB Securities: \"No Sign of AI Memory Demand Slowing... Supply Shortage to Deepen Next Year\" BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtbGYwZ0JkY3Z2RUw0YmJ2bGVpNXFnNjJBam9rRjFUOFlKMUZxaDE1VXFVVF9yeXV0S0MwQVJMVzVNajlZZThIb1pnMVRXTkVoQ1FWY2daenF4NmUxUVJzZTJ1OU5EZzR3SkhObFNkQXN1MWY1UkE?oc=5",
+  "ts": 1796093700,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.55
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "GTA 6's record-breaking success creates console shortage for San Diego holiday shoppers - cbs8.com",
+  "text": "GTA 6's record-breaking success creates console shortage for San Diego holiday shoppers cbs8.com",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb0JLTVdzWnZ0WENjYWdVaGFWZGFWVFdNM2ZUMkJYMHI3aGxPM0hTZWUwY2FBQkE5R3pTaFZodjFGRElsV2xrRG5nSmpoVjc5U1Jpdi1FRnVmdVJjRFE5blFSRThvNEZSaDBiNmV1QnBad01fbC02SmQzX0hiTUFVWHhWY21IOVM5cV9FMlpUR1hYODZvbTVmRUY5anNoOEx1UzFkX0xlcXpMeHhoY1h0QVdQcnBRMVNEMUJ2MlBNakFLY0hhMFAzMXI1RWNuRU1wLTZwWndjcEl6WU4wd3Jwek40ODdxX0oz?oc=5",
+  "ts": 1796093460,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.548
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Transformer Shortages And Grid Strain Could Undermine U.S. AI Competitiveness By 2027 - Foreign Policy Journal",
+  "text": "Transformer Shortages And Grid Strain Could Undermine U.S. AI Competitiveness By 2027 Foreign Policy Journal",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeGM1SXFmY2VyUjdaZ1Vmd21wX1lXYVp2YllkbjRUWU54T2d1X3NpYnhiazI4S3BmQjNCM3d6Y19Vd1h6cTV2cVR5WkQzZ0VKTUtDOEJaYmRvYWtjUWl6bElyNmRBX0dveTNXTjIycjlIVVlSLTJyRmNuRUliZ05yRFdESmxEQk9RS1hLR3NxSnc4UEc1ZUl5cWIzVGtKR1RtRWhIUFRVLTRiNlc3b2F1alBhRFBpdkhhbkFQamJlVkFrVjZCbEtWTEM0UnJDQQ?oc=5",
+  "ts": 1796070300,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.333
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "7 Common Complaints Customers Have About Ninja Coffee Makers - Tasting Table",
+  "text": "7 Common Complaints Customers Have About Ninja Coffee Makers Tasting Table",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNTZMTEMzbUV4UV9qTTF0MGpTQ01XcTUybjVGSUJ5QzFwM3Zhd2FNTXY4dlRjbnUyQzRmSEpBRlRUZ3ItQVA4SV82M3EyTzFHNWdxM0hObERyR1hDb3dibEw2T3ZleHg2OTJFQmdVVTJ0aXNENEtnUDFnV1cwR29FOGFEMHNyZGxYQ2lnNA?oc=5",
+  "ts": 1796066400,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.297
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: Can AI Make a Week of Content for a One-Person Business?",
+  "text": "0:18 the one-person business pain point",
+  "url": "https://www.youtube.com/watch?v=e9mGAwTEI4c&lc=Ugw9g4cJFE1RG17YGnl4AaABAg",
+  "ts": 1796062310,
+  "engagement": 0,
+  "label": "0 likes",
+  "pain": [
+   "pain point"
+  ],
+  "score": 4.259
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Titanium Pan Reviews and Complaints: Mornglow Explains How Titanium Non-Stick Works - EIN Presswire",
+  "text": "Titanium Pan Reviews and Complaints: Mornglow Explains How Titanium Non-Stick Works EIN Presswire",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT1ozdnNtel9Ub0lmNS1JUGUwSUc3eDd5ZmFfQk5jei1NOWFyZVEzdm95c0FnTjhqcjVYZjhfcDZWMW1MRVBBZWowYXhnUUoxMjQ3aXBEaDhlTWcxZUJTbU1sNHNUdmhOTzdmdDN6Sm4tcXFESklGWVZKZFNGdDg5NHRXRWlWajZDLU1hU0JoRS1WRkgtZURYY0stWWc0SnJqVWU2RGFCMDlYaTFhN0tYVDhEd3FaYnNfUU9FbEZNbV84ZU5RUUFPNQ?oc=5",
+  "ts": 1796060280,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.24
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Small Business Growth: Why Managing a Team Feels Like a Full-Time Job #shorts",
+  "text": "Does growing your team sometimes feel like taking on another full time job? You're trying to grow your salon, but so much of your time ends up going into managing people's problems, emotions and complaints... I had a conversation with the lovely @CallumWhite on The Life of KG podcast about this, and it's something so many salon and clinic owners will relate to. Because when you're already deali",
+  "url": "https://www.youtube.com/watch?v=ooKahSUeXXA",
+  "ts": 1796057300,
+  "engagement": 0,
+  "label": "98 views · 0 comments",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.213
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How to Build a Problem-Solving SaaS Business That Generates $10,000/Month",
+  "text": "Want to build a SaaS business that generates $10,000 per month? You don't need a complicated software platform or a huge investment to get started. The secret is solving real problems that people and businesses are willing to pay for. In this video, we'll explore **5 profitable SaaS business ideas** that have the potential to generate recurring monthly revenue. From AI-powered tools to business a",
+  "url": "https://www.youtube.com/watch?v=2pHM0eYcthY",
+  "ts": 1796047207,
+  "engagement": 0,
+  "label": "5 views · 0 comments",
+  "pain": [
+   "willing to pay"
+  ],
+  "score": 4.119
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50707834",
+  "ts": 1796079332,
+  "engagement": 1558,
+  "label": "756 pts · 401 comments",
+  "pain": [],
+  "score": 8.08
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50707866",
+  "ts": 1796079506,
+  "engagement": 1502,
+  "label": "600 pts · 451 comments",
+  "pain": [],
+  "score": 8.043
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Advent of Code 2026",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50714945",
+  "ts": 1796132877,
+  "engagement": 807,
+  "label": "421 pts · 193 comments",
+  "pain": [],
+  "score": 7.89
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Bob's Company",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50712373",
+  "ts": 1796114794,
+  "engagement": 806,
+  "label": "384 pts · 211 comments",
+  "pain": [],
+  "score": 7.722
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Hetzner Inference API",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50712416",
+  "ts": 1796115107,
+  "engagement": 704,
+  "label": "420 pts · 142 comments",
+  "pain": [],
+  "score": 7.584
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50705136",
+  "ts": 1796068081,
+  "engagement": 973,
+  "label": "555 pts · 209 comments",
+  "pain": [],
+  "score": 7.485
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Writing a paper is no longer a signal",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50706635",
+  "ts": 1796074033,
+  "engagement": 895,
+  "label": "349 pts · 273 comments",
+  "pain": [],
+  "score": 7.453
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50713966",
+  "ts": 1796127180,
+  "engagement": 469,
+  "label": "189 pts · 140 comments",
+  "pain": [],
+  "score": 7.273
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50714812",
+  "ts": 1796132175,
+  "engagement": 392,
+  "label": "206 pts · 93 comments",
+  "pain": [],
+  "score": 7.133
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50709211",
+  "ts": 1796086251,
+  "engagement": 578,
+  "label": "264 pts · 157 comments",
+  "pain": [],
+  "score": 7.111
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50707904",
+  "ts": 1796079642,
+  "engagement": 608,
+  "label": "298 pts · 155 comments",
+  "pain": [],
+  "score": 7.103
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Usb2shell: Root on Linux from a USB Plug-In",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50706614",
+  "ts": 1796073964,
+  "engagement": 636,
+  "label": "338 pts · 149 comments",
+  "pain": [],
+  "score": 7.097
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Goals don't work. Rely on your values",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50713342",
+  "ts": 1796122809,
+  "engagement": 367,
+  "label": "209 pts · 79 comments",
+  "pain": [],
+  "score": 6.977
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Como uma ex-bancária abriu 350 lavanderias em 3 anos",
+  "text": "A Acqua Lavanderia Express não nasceu de um palpite. Nasceu de repertório: 14 anos analisando empresas no banco, centenas de operações de franquia por dentro e um mercado ainda pouco explorado no Brasil. O detalhe que mudou o modelo não estava na planilha: estava na cliente que travava na frente da máquina. Atendimento, assinatura e delivery viraram vantagem competitiva. Crescer rápido costuma",
+  "url": "https://www.youtube.com/watch?v=3vG-m2koEOg",
+  "ts": 1796072422,
+  "engagement": 12415,
+  "label": "109,844 views · 77 comments",
+  "pain": [],
+  "score": 6.903
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50708657",
+  "ts": 1796083271,
+  "engagement": 482,
+  "label": "330 pts · 76 comments",
+  "pain": [],
+  "score": 6.895
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "His side hustle went sideways",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=oaXTVJyTOQw",
+  "ts": 1796058394,
+  "engagement": 14104,
+  "label": "235,584 views · 105 comments",
+  "pain": [],
+  "score": 6.862
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50707490",
+  "ts": 1796077639,
+  "engagement": 428,
+  "label": "242 pts · 93 comments",
+  "pain": [],
+  "score": 6.719
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Germany's biggest side hustle 🚮💸💰",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=c6AGedZ16ZM",
+  "ts": 1796037081,
+  "engagement": 15133,
+  "label": "413,440 views · 302 comments",
+  "pain": [],
+  "score": 6.713
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50710269",
+  "ts": 1796094538,
+  "engagement": 349,
+  "label": "251 pts · 49 comments",
+  "pain": [],
+  "score": 6.663
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: A GUI for polishing the text your coding agent writes",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50713581",
+  "ts": 1796124590,
+  "engagement": 233,
+  "label": "133 pts · 50 comments",
+  "pain": [],
+  "score": 6.522
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50715275",
+  "ts": 1796134439,
+  "engagement": 192,
+  "label": "102 pts · 45 comments",
+  "pain": [],
+  "score": 6.412
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The rise and fall of Wingstop",
+  "text": "Try Proton VPN, and get up to 75% off for Black Friday on the VPN plans: http://protonvpn.com/girdley Thanks to Proton VPN for supporting the channel! In this video, I break down the rise and fall of Wingstop, how a small Texas chicken wing restaurant became a global franchise empire, why its stock lost nearly 80% of its value, and how misaligned incentives between franchisors and franchisees ca",
+  "url": "https://www.youtube.com/watch?v=fOu65bR7rjU",
+  "ts": 1796071527,
+  "engagement": 5812,
+  "label": "181,885 views · 579 comments",
+  "pain": [],
+  "score": 6.368
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "New business idea unlock 🔓 #comedy #funny #shorts",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=dIp7Z5nI5_A",
+  "ts": 1796092209,
+  "engagement": 4325,
+  "label": "148,442 views · 39 comments",
+  "pain": [],
+  "score": 6.354
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Post-quantum cryptography is still safe",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50709585",
+  "ts": 1796088871,
+  "engagement": 272,
+  "label": "200 pts · 36 comments",
+  "pain": [],
+  "score": 6.352
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "the bag comes first!!! so start you OWN side hustle with @printify",
+  "text": "the bag comes first!!! so start you OWN side hustle with @printify 1. choose product 2. create design 3. publish & sell",
+  "url": "https://www.youtube.com/watch?v=ZqaH7z9jWjA",
+  "ts": 1796075561,
+  "engagement": 4874,
+  "label": "71,824 views · 35 comments",
+  "pain": [],
+  "score": 6.283
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Who wants to be hired? (December 2026)",
+  "text": "Share your information if you are looking for work. Please use this format: Location: Remote: Willing to relocate: Technologies: Résumé/CV: Email: Please only post if you are personally looking for work. Agencies, recruiters, job boards, and so on, are off topic here. Readers: please only email these addresses to discuss work opportunities. Searchers: try https://www.wantstobehired.com .",
+  "url": "https://news.ycombinator.com/item?id=50716605",
+  "ts": 1796140900,
+  "engagement": 141,
+  "label": "3 pts · 69 comments",
+  "pain": [],
+  "score": 6.152
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "अब अर्थी को कंधा देने का भी आ गया Business! 😱 #shorts #youtubeshorts by Dr. #arvindarora",
+  "text": "लाइफ इंश्योरेंस के बारे में तो आपने खूब सुना होगा, लेकिन क्या आपने कभी 'डेथ इंश्योरेंस' या अर्थी को कंधा देने के बिजनेस के बारे में सुना है? 😱🚨 जी हां, आज के दौर में अब यह अनोखा बिजनेस भी आ चुका है! पहले हमारे बड़े-बुजुर्ग कहा करते थे कि जिंदगी में ऐसे अच्छे कर्म करना कि आखिरी वक्त में चार लोग कंधा देने जरूर आएं। लेकिन अब इस नई सर्विस के आने के बाद लोग इस बात से भी बेफिक्र हो रहे हैं, क्योंकि अगर",
+  "url": "https://www.youtube.com/watch?v=AnApEbXii6Q",
+  "ts": 1796049033,
+  "engagement": 5676,
+  "label": "119,227 views · 110 comments",
+  "pain": [],
+  "score": 6.143
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "I Tested Synthesia Syren, the best AI Video Generator for Business (Review)",
+  "text": "From November 23rd to December 6th, new subscribers get up to 75% off their first month on select Synthesia Pro and Team monthly plans: https://www.synthesia.io/features/ai-video-generator?utm_source=youtube&utm_medium=creator&utm_campaign=syren&utm_content=aiexplorededicated Synthesia Syren, an AI video generator for business, tested on a real sponsor onboarding workflow. In this video, I crea",
+  "url": "https://www.youtube.com/watch?v=OsyteLncTf0",
+  "ts": 1796083232,
+  "engagement": 2566,
+  "label": "11,317 views · 283 comments",
+  "pain": [],
+  "score": 5.908
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Synthesia Syren an AI video generator for business vs 3 Tools",
+  "text": "From November 23rd to December 6th, new subscribers get up to 75% off their first month on select Synthesia Pro and Team monthly plans: https://www.synthesia.io/features/ai-video-generator?utm_source=youtube&utm_medium=creator&utm_campaign=syren&utm_content=aiexplorelisticle Synthesia Syren, an AI video generator for business, compared with Google Veo, Kling, and Runway for video creation. In th",
+  "url": "https://www.youtube.com/watch?v=lsi10J0bJCk",
+  "ts": 1796082552,
+  "engagement": 2552,
+  "label": "12,343 views · 260 comments",
+  "pain": [],
+  "score": 5.898
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How to ship through Vinted 🤩 #fypシ #vintedpackaging #vintagefinds #coachbags #sidehustle",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=y4ucZTJLsbY",
+  "ts": 1796088119,
+  "engagement": 2051,
+  "label": "17,936 views · 42 comments",
+  "pain": [],
+  "score": 5.798
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "When freelance clients don't want to pay the your deposit...",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=GWveGPtwFoQ",
+  "ts": 1796058889,
+  "engagement": 2919,
+  "label": "50,574 views · 16 comments",
+  "pain": [],
+  "score": 5.772
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "ఎవరూ పట్టించుకోని 7 BORING BUSINESSES 💰 | ప్రతి నెలా లక్షల Income! | By Naresh Bukya",
+  "text": "ఎవరూ పట్టించుకోని 7 BORING BUSINESSES 💰 | ప్రతి నెలా లక్షల Income! | By Naresh Bukya #BusinessIdeas #BoringBusinesses #BusinessIdeasTelugu #NBShowTelugu #BusinessSecrets #MonthlyIncome #CashFlow #RecurringIncome #ProfitableBusiness #SmallBusinessIdeas #Entrepreneurship #BusinessMindset #MoneyMakingIdeas #StartupIdeas #BusinessTips #TeluguBusiness #BusinessStrategy #FinancialFreedom #WealthCreatio",
+  "url": "https://www.youtube.com/watch?v=5DsJs_k5f2g",
+  "ts": 1796099877,
+  "engagement": 1446,
+  "label": "54,556 views · 18 comments",
+  "pain": [],
+  "score": 5.664
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Will Lab Grown Gold Crash Prices?",
+  "text": "Can mercury turn into gold? A fusion startup says it can, and the idea sounds like alchemy from an old story. The proposal is that neutrons made inside a fusion reactor could change one type of mercury into gold. It is still a claim, not a proven way to make gold at scale, and there are big catches around radioactivity, cost and the reactor itself. Watch to understand how the idea works, why most",
+  "url": "https://www.youtube.com/watch?v=i-yfWn5PTss",
+  "ts": 1796103024,
+  "engagement": 1217,
+  "label": "11,516 views · 8 comments",
+  "pain": [],
+  "score": 5.573
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Baggins End",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50713737",
+  "ts": 1796125689,
+  "engagement": 91,
+  "label": "55 pts · 18 comments",
+  "pain": [],
+  "score": 5.559
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Stock Market Crash? Don’t Sell Big Tech Yet.",
+  "text": "Scott Galloway answers listener questions about Amazon's reported plan to move $8 billion of Nvidia chips off its balance sheet, how much of your net worth to keep in one stock, whether GLP-1s are driving GDP growth, which presidential hopefuls call him for advice, and what he'd do differently if he could go back. Want to be featured in a future episode? Send a voice recording to officehours@prof",
+  "url": "https://www.youtube.com/watch?v=RtzHi8CPCuo",
+  "ts": 1796058037,
+  "engagement": 1802,
+  "label": "100,780 views · 68 comments",
+  "pain": [],
+  "score": 5.429
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Disagreeing with a Freelance Client the RIGHT Way",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=h06KQZC6GrI",
+  "ts": 1796075375,
+  "engagement": 1367,
+  "label": "42,408 views · 5 comments",
+  "pain": [],
+  "score": 5.398
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Testing Synthesia Syren - An AI Video Generator Built for Business",
+  "text": "From November 23rd to December 6th, new subscribers get up to 75% off their first month on select Synthesia Pro and Team monthly plans : https://www.synthesia.io/features/ai-video-generator?utm_source=youtube&utm_medium=creator&utm_campaign=syren&utm_content=cryptosj2 Synthesia Syren works like a video agent for business. You describe what you need, provide your materials and brand information, a",
+  "url": "https://www.youtube.com/watch?v=pEKL0uM5LIw",
+  "ts": 1796133023,
+  "engagement": 549,
+  "label": "14,084 views · 176 comments",
+  "pain": [],
+  "score": 5.298
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "mom's side hustle 😭🥀",
+  "text": "LIKE & SUBSCRIBE #memesdaily #meme #memes #shorts #funny #funnymemes #relatable #brandonrogers #conjoinedtwins In this humorous video, funny text (\"mom saw a business opportunity and took it\") x a sketch by Brandon Rogers, created with his twin daughters, who agreed to take part and helped write the script. On a street corner, the mom turns a ventriloquism act into a street show, asking the cro",
+  "url": "https://www.youtube.com/watch?v=RGugv1SfMT4",
+  "ts": 1796077685,
+  "engagement": 1070,
+  "label": "35,953 views · 7 comments",
+  "pain": [],
+  "score": 5.249
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "7 Claude AI Side Hustles You Can Do At Night",
+  "text": "Join My AI Side Hustle Course ► https://www.upskills.club/course/build-side-income-with-ai?invite=AYSH-PNDT Starting a Claude AI Night Side Hustle has become very easy now. You can use AI Tools to increase your productivity and do more in less time with lesser skills. That's why in this video I will share with you the 7 best AI side hustles you can start in 2026 using AI tools like Claude. And I",
+  "url": "https://www.youtube.com/watch?v=TbT4txUzu9E",
+  "ts": 1796053207,
+  "engagement": 1482,
+  "label": "38,262 views · 140 comments",
+  "pain": [],
+  "score": 5.249
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Turning Scrap Copper Into a Profitable Business! ♻️💰 | Copper business idea | #business #shorts",
+  "text": "Copper is one of the most valuable recyclable metals because it can be recycled again and again without losing its essential properties. This entrepreneur collects scrap copper, melts it down, and transforms it into useful products like wires and metal plates. What looks like waste today can become a profitable business tomorrow! ♻️ #CopperRecycling #RecyclingBusiness #ScrapMetal #BusinessIdeas #E",
+  "url": "https://www.youtube.com/watch?v=IaqgsdeKVB0",
+  "ts": 1796040022,
+  "engagement": 1736,
+  "label": "54,454 views · 0 comments",
+  "pain": [],
+  "score": 5.236
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India cuts windfall tax on diesel exports to ₹8 a litre",
+  "text": "‌Windfall tax ​on aviation turbine ⁠fuel exports to ₹Indian ‌rupees a litre from 12.5 rupees",
+  "url": "https://www.thehindubusinessline.com/economy/india-cuts-windfall-tax-on-diesel-exports-to-8-rupees-a-litre/article71762147.ece",
+  "ts": 1796055434,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel",
+   "travel & hospitality",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 8.995
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "RBI – Digital Payments Index for March 2026",
+  "text": "The Reserve Bank of India (RBI) has been publishing a composite Reserve Bank of India – Digital Payments Index (RBI-DPI) since January 1, 2021 with March 2018 as base to capture the extent of digitisation of payments across the country. The index for March 2026 stands at 536.85 as against 516.76 for September 2025 which was announced on February 12, 2026. The increase in RBI-DPI index was driven by growth in parameters viz. Payment Infrastructure - Demand side factors, Payment Performance, and Payment Enablers across the country over the period. The index series since its inception is as under: Period RBI – Digital Payment Index (DPI) March 2018 (Base) 100 March 2019 153.47 September 2019 173.49 March 2020 207.84 September 2020 217.74 March 2021 270.59 September 2021 304.06 March 2022 349.30 September 2022 377.46 March 2023 395.57 September 2023 418.77 March 2024 445.50 September 2024 465.33 March 2025 493.22 September 2025 516.76 March 2026 536.85 (Brij Raj) Chief General Manager Press Release: 2026-2027/1612",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+  "ts": 1796142458,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates",
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.6
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Indian Oil Sees Fuel Price Crisis Easing amid Geopolitical Risks - Construction World",
+  "text": "Indian Oil Sees Fuel Price Crisis Easing amid Geopolitical Risks Construction World",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTFN6RWdlRTZ6eFVDOG9QdWU1RFRwOU5VY2tJSVhuZTktMlBLYXMtVGlTUzRuSFVSQlVUUjVlUE9pS00xWlZkNHBUcHVRMlJrODAwTmRmbnBrU1paSjhWUXVZdHRlcWxEX0dIUlhyRVNpMV9NWmg4U0NLRjdiZC1ZdkxER1RiQVpib1ZGbFVMWHFtVGx2WHBXYnIxRS1aN2puRTV2bVFUTjRUZWdrY2lFRGF5RDhvbTFjNE5hTTkwTnh5R3daRTRsNUdoZG9GNk5YOUVSNA?oc=5",
+  "ts": 1796128448,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel",
+   "real estate & construction"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 6.872
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "BRICS' New Development Bank must disclose income, interest payments annually to claim tax exemption: CBDT",
+  "text": "New Development Bank, established by BRICS nations, must submit annual income information to claim tax exemptions in India. The Central Board of Direct Taxes notified new rules that require this annual filing. Under the Income-tax (Ninth Amendment) Rules, 2026, the bank will need to file electronically with a digital signature. Verification of the filing will be done by a chartered accountant or an authorized person.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/brics-new-development-bank-must-disclose-income-interest-payments-annually-to-claim-tax-exemption-cbdt/articleshow/136304515.cms",
+  "ts": 1796061256,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 6.849
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "RBI Expected To Hike Repo Rate By 25 BPS Amid Rising Inflation Concerns, Putting Housing Sector Under Pressure - ETV Bharat",
+  "text": "RBI Expected To Hike Repo Rate By 25 BPS Amid Rising Inflation Concerns, Putting Housing Sector Under Pressure ETV Bharat",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdEtodURqbWNtS2NyVUhVR29tbjd4MkJuNTBiYkk0TlZ6b2RSb3hHcml2aXhxalNLTVpTUFcyY0hYUHNCUE9pUjFhMHE4V0QwV0IxN0tMUzFBaHNpTXhJNHpYUFJIQ2VvUF9KUDJYRFhzRFQ3b1RZOXVHTUx0ak5SSzhJc2xKTnVIeEpDU1BsT0ZSVnJJWXhJaVZjNk9BQTBiZ2h1VkVUcDVWV1NiZ2IwdWhxQ25JbEIxQm92X2dzbUktWW9PN1IxLTI0R0gtelJTdEpseC1YSlNadHV2R2draFIybVhZbDVpN0NHUUdPRXRjc21P0gH6AUFVX3lxTE5iOTIydmExcUxucWt4TmI3RjN4QjUyNk53c1RhdExOZmxfSlhSMDZuNUNzNnJWckVrUU1ycmJudmc0WTFhdl9oYXZPQ1drVEJLWVo1NkRwNEI3Wi1Pd080ajRDN0RWWm90ZnBKLUo3elI0Y09HUlNLbXRZVmtCNHFEVFJVZXFibUlzMlEwLXZPSlNJMUx0V1JrNjF5R21nZ3BMMDUtaXkyVGVOQTl1ZFVGUW0wSndZTzZNMTRVdWJZUHFLdkxkUmVWZGxKT2VCbE5mZFZXNnhteTd2Y1NwTDZ3azNfQjVhb3VBNWRpT0M0Tkd3bkpBcll5bXc?oc=5",
+  "ts": 1796120466,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates",
+   "real estate & construction"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.798
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Free LPG cylinders, AC electric buses: UP Cabinet approves more than 30 proposals - DD News",
+  "text": "Free LPG cylinders, AC electric buses: UP Cabinet approves more than 30 proposals DD News",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnBjZEFtdkRJa3pzaDE3VFduZXVPYklqZ0dRYW52NUQ4UG14Q1RZWTBDQmZCTDEzX0VHVVJwQkM0UWgtYUdWcDZBeEprLV93VUpma0tpMVQ3cFQwQ05pNjRIVGdVemhuNTR1ZnJpU1JubWp1cGNyNTc0QzV3NGlqaU9CMmo3QmQwMUhMT1JJM1NTSFBPbFNRcDFWU1l3aDZNZ291U25aX2c?oc=5",
+  "ts": 1796115854,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel",
+   "cooling & appliances"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.755
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "PLI scheme for medical devices revised framework discussed at industry forum - Medical Buyer",
+  "text": "PLI scheme for medical devices revised framework discussed at industry forum Medical Buyer",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGM5VE81dFBXdXV5anVrU3RuQWU0dENKcUZSOExmdmxxSk9ZTThDUnhra012R1JwdFpuTWhsNVVIcG5HQjdtU3RZOVUySGFHNFNtUUpGZktuZ1dIdmlhVTEtLVFlb2lYSWVPMTFjdnl0RVhFSVo0RlZwUEFQU091WF9mQThGbkZVWjNONW5DZ2d5NDI5RUl0YXJtbWhmemx0YjZTMTY0WQ?oc=5",
+  "ts": 1796068230,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "healthcare & pharma"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.314
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
+  "text": "Preliminary data on India’s balance of payments (BoP) for the second quarter (Q2) of 2026-27, i.e., July-September 2026, are presented in Statements I and II . Key Features of India’s BoP in Q2:2026-27 India’s current account deficit stood at US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26 ( Table 1 ). Merchandise trade deficit at US$ 88.6 billion in Q2:2026-27 was lower than US$ 89.0 billion in Q2:2025-26. Net services receipts increased to US$ 53.9 billion in Q2:2026-27 from US$ 50.9 billion a year ago. Services exports have risen on a year-on-year basis in major categories such as other business services, computer services and transportation services. Net outgo on the primary income account, mainly reflecting payments of investment income, increased to US$ 21.7 billion in Q2:2026-27 from US$ 17.0 billion in Q2:2025-26. Personal transfer receipts under secondary income account, mainly representing remittances by Indians employed overseas, rose to US$ 39.3 billion in Q2:2026-27 from US$ 38.2 billion in Q2:2025-26. In the financial account, foreign direct investment (FDI) recorded a net inflow of US$ 6.1 billion in Q2:2026-27, higher than US$ 2.5 billion in Q2:2025-26. Foreign portfolio investment (FPI) recorded a net inflow of US$ 0.3 billion in Q2:2026-27 as against a net outflow of US$ 5.7 billion in Q2:2025-26. Non-resident deposits (NRI deposits) recorded a net inflow of US$ 122.8 billion in Q2:2026-27 as compared to US$ 2.5 billion in Q2:2025-26. Net inflows under external commercial borrowings (ECBs) to India amounted to US$ 7.5 billion in Q2:2026-27 as compared to US$ 2.2 billion in Q2:2025-26. Foreign exchange reserves increased by US$ 74.9 billion (on a BoP basis) in Q2:2026-27 as against a depletion of US$ 10.9 billion in Q2:2025-26 ( Table 1 ). BoP During April-September 2026 (H1:2026-27) India’s current account deficit stood at US$ 25.4 billion (1.4 per cent of GDP) in H1:2026-27 as compared to US$ 22.6 billion (1.2 per cent of GDP) in H1:2025-26 ( Table 1 ). Net invisibles receipts 1 at US$ 151.3 billion were higher in H1:2026-27 than US$ 135.3 billion a year ago, primarily on account of net services receipts and net personal transfers. Net FDI inflows increased to US$ 9.5 billion in H1:2026-27 from US$ 8.1 billion in H1:2025-26. FPI recorded higher net outflows of US$ 9.3 billion in H1:2026-27 as compared to net outflows of US$ 4.1 billion a year ago. NRI deposits recorded a net inflow of US$ 125.6 billion in H1:2026-27 as compared to US$ 6.1 billion in H1:2025-26. In H1:2026-27, foreign exchange reserves increased by US$ 66.8 billion (on a BoP basis) as against a depletion of US$ 6.4 billion in H1:2025-26. Table 1: Major Items of India's Balance of Payments (US$ billion) July-September 2025 PR July-September 2026 P April-September 2025 PR April-September 2026 P Credit Debit Net Credit Debit Net Credit Debit Net Credit Debit Net A. Current Account 262.2 281.0 -18.8 299.2 318.4 -19.2 518.5 541.1 -22.6 592.0 617.4 -25.4 1. Goods 108.9 197.9 -89.0 135.0 223.7 -88.6 221.5 379.5 -158.0 264.9 441.6 -176.7 of which: POL 13.0 42.9 -29.8 19.9 53.3 -33.4 30.0 92.1 -62.1 40.9 113.8 -72.9 2. Services 101.6 50.7 50.9 113.1 59.2 53.9 199.0 100.2 98.8 219.3 113.4 105.9 3. Primary Income 12.7 29.7 -17.0 10.8 32.5 -21.7 24.9 55.5 -30.6 23.8 56.3 -32.6 4. Secondary Income 39.0 2.7 36.3 40.3 3.0 37.2 73.1 5.9 67.2 84.0 6.1 78.0 B. Capital Account and Financial Account 251.3 234.7 16.6 468.9 450.5 18.4 508.6 486.9 21.7 727.4 704.7 22.7 of which: 1. Direct Investment 26.7 24.2 2.5 33.1 27.0 6.1 54.9 46.8 8.1 63.2 53.7 9.5 2. Portfolio Investment 135.6 141.3 -5.7 184.6 184.4 0.3 281.9 286.1 -4.1 319.0 328.4 -9.3 3. Other Investments 72.0 59.3 12.7 242.6 148.3 94.3 149.2 128.6 20.6 318.7 212.3 106.4 of which: NRI Deposits 23.3 20.9 2.5 150.6 27.7 122.8 47.1 41.0 6.1 174.8 49.2 125.6 ECBs to India 7.0 4.7 2.2 14.7 7.3 7.5 17.8 11.1 6.7 25.1 14.3 10.9 4. Reserve Assets [Increase (-)/ Decrease (+)] 10.9 0.0 10.9 0.0 74.9 -74.9 10.9 4.5 6.4 8.1 74.9 -66.8 C. Errors & Omissions (-) (A+B) 2.3 0.0 2.3 0.8 0.0 0.8 0.9 0.0 0.9 2.7 0.0 2.7 PR: Partially Revised; and P: Preliminary. Note: Total of sub-components may not tally with aggregate due to rounding off. (Brij Raj) Chief General Manager Press Release: 2026-2027/1616 1 Net invisibles receipts comprise services, primary income and secondary income accounts.",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+  "ts": 1796142458,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.4
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026",
+  "text": "Today, the Reserve Bank of India released the balance of payments (BoP) data for the second quarter (Q2), i.e., July-September of 2026 on its website ( www.rbi.org.in ). On the basis of these data, the sources of variation in foreign exchange reserves during April-September 2026 are detailed below in Table 1 . Table 1: Sources of Variation in Foreign Exchange Reserves* (US$ billion) Items April-September 2025 April-September 2026 I. Current Account Balance -22.7 -25.4 II. Capital Account (net) (a to f) 16.3 92.2 a. Foreign Investment (i+ii) 4.0 0.2 (i) Foreign Direct Investment (FDI) 8.1 9.5 (ii) Portfolio Investment -4.1 -9.3 b. Banking Capital 0.3 124.6 of which: NRI Deposits 6.1 125.6 c. Short-term Credit 3.7 7.0 d. External Assistance 1.2 1.0 e. External Commercial Borrowings 7.2 -40.3 f. Other Items in Capital Account -0.1 -0.2 III. Valuation Change 38.2 -20.1 IV. Total (I+II+III) @ Increase in reserves (+) / Decrease in reserves (-) 31.8 46.7 *: Based on the old format of BoP which may differ from the new format (BPM6) in the treatment of transfers under the current account and ADRs/ GDRs under portfolio investment. @: Difference, if any, is due to rounding off. Note: ‘Other Items in Capital Account’ apart from ‘Errors and Omissions’ includes SDR allocation, leads and lags in exports/imports, funds held abroad, advances received pending issue of shares under FDI, capital receipts not included elsewhere, and rupee denominated debt. On a balance of payments basis (i.e., excluding valuation effects), foreign exchange reserves increased by US$ 66.8 billion during April-September 2026 as against a depletion of US$ 6.4 billion during April-September 2025. Foreign exchange reserves in nominal terms (i.e., including valuation effects) increased by US$ 46.7 billion during April-September 2026 as compared to an accretion of US$ 31.8 billion in April-September 2025 ( Table 2 ). Table 2: Comparative Position of Variation in Reserves (US$ billion) Items April-September 2025 April-September 2026 1. Change in Foreign Exchange Reserves (i.e., Including Valuation Effects) 31.8 46.7 2. Valuation Effects [Gain (+)/Loss (-)] 38.2 -20.1 3. Change in Foreign Exchange Reserves on BoP basis (i.e., Excluding Valuation Effects) -6.4 66.8 Note: Increase in reserves (+)/Decrease in reserves (-). Difference, if any, is due to rounding off. The valuation loss, primarily reflecting higher bond yields and lower price of gold, amounted to US$ 20.1 billion during April-September 2026 as against a valuation gain of US$ 38.2 billion during April-September 2025. (Brij Raj) Chief General Manager Press Release: 2026-2027/1617",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
+  "ts": 1796142458,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.4
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "CIAL to foray into AI infrastructure, Global Capability Centres",
+  "text": "The decision was taken at a Board meeting on Tuesday, chaired by Chief Minister and CIAL Chairman VD Satheesan",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/cial-to-foray-into-ai-infrastructure-global-capability-centres/article71765147.ece",
+  "ts": 1796138375,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.363
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "India Loosens Currency Curbs on State Refiners as Rupee Recovers",
+  "text": "The companies will no longer be required to get all of their dollars from the central bank’s special window, an official at a state-owned refinery told reporters on Tuesday.",
+  "url": "https://www.livemint.com/economy/india-loosens-currency-curbs-on-state-refiners-as-rupee-recovers-11796126229169.html",
+  "ts": 1796126330,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.252
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Cabinet panel clears monetisation of three MTNL properties worth over ₹1,162 crore",
+  "text": "The Cabinet-delegated Alternative Mechanism has approved the monetisation of three MTNL properties located in New Delhi. These properties, valued at over ₹1,162 crore, are situated in Hauz Khas, Vasant Vihar, and Chanakyapuri. The National Land Monetization Corporation Limited is overseeing the monetisation process to enhance asset productivity. The buyer has already completed payment for one of the properties, initiating the formal transfer.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/cabinet-panel-clears-monetisation-of-three-mtnl-properties-worth-over-1162-crore/articleshow/136325391.cms",
+  "ts": 1796121181,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.204
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Kerala Agri Varsity, NABARD join hands to promote agri-startups",
+  "text": "KAU-ABI and NABARD hosted the Agri Synergy workshop in Kerala to boost academia-industry-finance collaboration and foster agri-entrepreneurship",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/kerala-agri-varsity-nabard-join-hands-to-promote-agri-startups/article71764127.ece",
+  "ts": 1796107392,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.077
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "IFSCA eyes leasing of shipping containers from GIFT City",
+  "text": "The proposal draws on the lessons of the Covid-19 pandemic, when disruptions to global shipping and logistics exposed India’s vulnerability in securing containers for its export trade",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/ifsca-eyes-leasing-of-shipping-containers-from-gift-city/article71763836.ece",
+  "ts": 1796103540,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.041
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s textiles, leather goods and marine products face risks from higher US tariffs",
+  "text": "Linscott flags frozen shrimp, agriculture and toys as vulnerable if no deal; USTR proposes up to 25% duties with comments due by January 5, 2027",
+  "url": "https://www.thehindubusinessline.com/economy/indias-textiles-leather-goods-and-marine-products-face-risks-from-higher-us-tariffs/article71763675.ece",
+  "ts": 1796095678,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "textiles & apparel"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.968
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Under NAMASTE Scheme, Union Minister of State Shri B. L. Verma Distributes PPE Kits And Ayushman Cards To Safai Mitras In Moradabad, Uttar Pradesh - pib.gov.in",
+  "text": "Under NAMASTE Scheme, Union Minister of State Shri B. L. Verma Distributes PPE Kits And Ayushman Cards To Safai Mitras In Moradabad, Uttar Pradesh pib.gov.in",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1COFRlOUFPUjhMeFhLLURGbzNaZ3ctSVo5VGctS0MyRnNxQ1U4NkZMZDNabHdvWURjWExBeVJmNkQySjVLZGExMXp0WnA0RklHUVhleGwxVGs3MFh3R2IzQ1ZHaVFXY3RNcUhn?oc=5",
+  "ts": 1796138244,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "healthcare & pharma"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.962
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Haryana Offers Up to 70% SGST Reimbursement to Boost Manufacturing Investment - KNN India",
+  "text": "Haryana Offers Up to 70% SGST Reimbursement to Boost Manufacturing Investment KNN India",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNDJIYzFEeUJOQjVESnAzUmFzcGRhS2J4Zl9vdlJwZTByS0ZTczV1TmRmcWlHam01S0VwQUpFQlVkWVpZNll2TDE2Mjdrdk9WN19DVm4ybjV0c2F6T2RkajdFR2w3Z0t5WXFVQ0E5czQySUNQX1V4cTJPamN6WkVBMDR4V2FMMW9yR0VSMFNCWGdSaVR1Z0Itai1NRlBTNzZaOFVPY005aTNoQXpJck1pbVctYnBHMVZScWNZM0FoOEFhR2FzdWVGc3hn?oc=5",
+  "ts": 1796118853,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.783
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "TRAI Tightens 5G and Broadband Quality Rules for Jio, Airtel, Vodafone Idea and BSNL from 2027 - TelecomLead",
+  "text": "TRAI Tightens 5G and Broadband Quality Rules for Jio, Airtel, Vodafone Idea and BSNL from 2027 TelecomLead",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDZmZ3ZEb3NOaWJxMTNNU3pDN09FUlpsbTMwSFI2QVVIcVVwbTJXTW1GbTBFaVhiaE1Bal9LSlYzNXpYREtJbHFidy14eEJ2RldId0tIOEw0STkwdUZnTG4tYzFfaUFVX3d3TlBQYWRCQWQzOXpxenVMRE40bkJFUDNWTTN6RGhWRklXbWNfbmRxOHZNQzN1dXNLUmplZ2N5UHowTFhycmhYVV9ETGtsYm1TN181V21mMWR6N3FDX1JDOGNickdZZFFn0gHSAUFVX3lxTFBSUkJCUS05OXBUQmtLSGJCc3ZrV3BSZGRhWG1tUGVqbjV3RTlHNUN6RHpjVHlMempfSklyWG5zbzhDUFI5RHdEeFRMS2R4SER2Z2hsaWIwb20zTTJTZ3M4RDNEaG9NXzQta0tNS2pMVE1LbDgzQmdKeW55RGpDQmo0YmJCaDdBUXRoSi1Ba0plZnBQOVNycHQwaU9Pc2R5VENmM2UwRHZyUnhuRVhpMW5GOFNPTmlSTlBUWXBIOFJySW1GeWlZeFByZHN0akxDT0dodw?oc=5",
+  "ts": 1796111891,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "telecom & internet"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.718
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "TRAI tightens rules on network quality, consumers to get clearer picture of coverage, speeds - Moneycontrol.com",
+  "text": "TRAI tightens rules on network quality, consumers to get clearer picture of coverage, speeds Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaUJlUkRuNU1GMkk4OXVmNGJQNVgzQlpYT05RX2xRaGpjTDR1RUNMcW1USlhLaWVzNEx4TGQtMUh3R1pEOGxCOHVGRlF6QXpNSmJjd0RXcjJtYU51cGRrVVV2X2ZGRVVRNEdBYjgxU0wtSmFud2N1ei1RS1laVl9nZWkwZmxCY2plalgwYTNHNVR1SVRaVUwzMzlzbkRfVFltbkctZkpaR3c2SUVSOUE0aGN2S2VGQkVIVEpocHBrZnVBMXB0bElxeEhfbzZNcEVvTUxZNjZiX1FTak1nMEx2aVFUX2bSAeQBQVVfeXFMTmlCZVJEbjVNRjJJODl1ZjRiUDVYM0JaWE9OUV9sUWhqY0w0dUVDTHFtVEpYS2llczRMeExkLTFId0daRDhsQjh1RkZRekF6TUpiY3dEV3IybWFOdXBka1VVdl9mRkVVUTRHQWI4MVNMLUphbndjdXotUUtZWlZfZ2VpMGZsQmNqZWpYMGEzRzVUdUlUWlVMMzM5c25EX1RZbW5HLWZKWkd3NklFUjlBNGhjdktlRkJFSFRKaHBwa2Z1QTFwdGxJcXhIX282TXBFb01MWTY2Yl9RU2pNZzBMdmlRVF9m?oc=5",
+  "ts": 1796109267,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "telecom & internet"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.694
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India Cuts Jet Fuel Prices 17 Percent From December 1 - cwibc.co.id",
+  "text": "India Cuts Jet Fuel Prices 17 Percent From December 1 cwibc.co.id",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54WWFZTy1TNG5sbkpaMmRMcVA2WHFzeFlqVFhVQlNQcEhGeVNBQUQtcXllNkJIdWx4c2lvUFFLYVFEdWdHNXlDTkdjckFSbjl3M05yeDZIUVpCUmJ5Uk43ZWZOeTRwaWNadUhBNEh3?oc=5",
+  "ts": 1796104078,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.646
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Tamil Nadu Government Floats ₹2,000 Crore International Tender for Free Laptop Scheme - LiveChennai",
+  "text": "Tamil Nadu Government Floats ₹2,000 Crore International Tender for Free Laptop Scheme LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Z1JSUFRhUkpOa2JVdkE3NDVZMUZEa3Jya0QzVlhIUVJtOEdtcGEtUjVWWHE0NExfc1ZtS2IwNUhndzZtRi1EbEJLclYtd05yT3ZMQ1JDWUpRMFdUaENPdjB5ZTRlaHd4LVZxUEt1VQ?oc=5",
+  "ts": 1796103442,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "government tenders"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.64
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Airfares May Get Cheaper As Jet Fuel Price Reduced By 17% - NDTV",
+  "text": "Airfares May Get Cheaper As Jet Fuel Price Reduced By 17% NDTV",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ0ZoTXNFVWJLR2JucXpjTWFfb1V2S0NrQnJxT0JTcUdYU2YyM0puUkE1endIeG42MVFtOHpqb3I5T3lscG9TbzExZnVLN3VDMEJPLTgwdEdmWjhZVXBvajhYM2RFWXVETk5GTkU4SklESUpNQU9sUFNtbTB2ZmVBM1l6aFBmeUxkUHRwa0U1TjlzbG9DbXM2ZGdhc2xEZ9IBpgFBVV95cUxOZEI1VG9KN0FvbUs5M2R2RklhMVdLR3RfcnhuOUJpWnBSSFdfdFd0N0RraGR1a2xFd0dETlVyYmc1bTV5cVV3TUhpbDg2Q2VZVmI1bHl2OG11XzNSM3lZdmpCekZubGVfcEJZYnZpa0lrMC1pX2dZN0p1SDFWUUdMeHQzM0x6Q0lENjRwdW9SQkNkTGdwYjVDVVdWWE5tdTRUWkxUN1dn?oc=5",
+  "ts": 1796100018,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.608
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Industrial production jumps over 13% in October, driven by manufacturing, electricity",
+  "text": "20 out of 22 services’ sub-sectors record growth in September",
+  "url": "https://www.thehindubusinessline.com/economy/industrial-production-jumps-over-13-in-october-driven-by-manufacturing-electricity/article71761844.ece",
+  "ts": 1796056328,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "solar & energy",
+   "manufacturing"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.604
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "November Market Wrap: The Blue Wave, CEO Sex Scandal and ANT IPO That Broke the AI Trade — Until the Government Puts Arrived - The Dark Side Of The Boom",
+  "text": "November Market Wrap: The Blue Wave, CEO Sex Scandal and ANT IPO That Broke the AI Trade — Until the Government Puts Arrived The Dark Side Of The Boom",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGNZaXJUNFpKb2QzVkx0Y2pwVWlvNjlvSnFGXzlNTk5RTm44SFZoRnhWT1BIanBWYzNteEVxRkg0ZHR4X3VNOThkdmVDdm1xTnBqWlB4eEdYWG5ydDZpSDhOdmJVT0w0YTZLbzJqWjZObnRxQnpMc0VzQVd3SnFBVnRtYmU?oc=5",
+  "ts": 1796099429,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.603
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Rabi sowing falls 9%, wheat acreage down 12%; mustard 3% up",
+  "text": "The area under all the Rabi crops is down by 8.6%, with 377.3 lh being covered as of November 27 against 412.74 lh a year ago",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/rabi-sowing-falls-9-wheat-acreage-down-12-mustard-3-up/article71760311.ece",
+  "ts": 1796055929,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.6
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Tamil Nadu Housing Board Extends Tender Submission Deadline to December 10 for Five Projects - LiveChennai",
+  "text": "Tamil Nadu Housing Board Extends Tender Submission Deadline to December 10 for Five Projects LiveChennai",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yT2syc0h0ZkotQUh4S2FWa3piMklkb1FCeVRlTXVjSzZsaHA2clN4b2pIOWEybWpMdldrMjBGTzFGcUQ4X2hWdUJPVWQ4OU9TYmhLUGRZNDZZQ0M5c3FUZ2FMaklsUQ?oc=5",
+  "ts": 1796098054,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction",
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.59
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Retail prices of petrol & diesel remain unchanged for general public: Indian Oil Corporation Ltd. - News On AIR",
+  "text": "Retail prices of petrol & diesel remain unchanged for general public: Indian Oil Corporation Ltd. News On AIR",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVlzRnV6RkpfT0tQQzNMZHNnQmRManRLZWhOR1YzdkQzaVNTdUF3NnJrVVhKelBJalFaRmVVcE5yeVVPQm43cWhPMHdrd2w5dS1ncDBGTXdGWE4yY2hBbG1rTnpDZjB1bGVlX0VYTDVsOWZSUi1iSVNzWVMtNUltczNsSlNYak5lckhVQzJjQUJHbWRwQWc1T2MwczBVd3VNTVNLbE8zbFF4akw0MEFMejFUUGd1dGx5ekFV?oc=5",
+  "ts": 1796088360,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fmcg & retail",
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.5
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "Dollar shortage raises pressure for more Fed rate hikes; will bitcoin be shaken too - 디지털투데이",
+  "text": "Dollar shortage raises pressure for more Fed rate hikes; will bitcoin be shaken too 디지털투데이",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVU1LRENtby1GcTRHMEVlQzc0TFZVVkMzRk1Ed2xXc0EwMU5NUi1Bc3k0SGJSRy1pR0V4TC00RzhEUXctYTh5ZFp1Q2c5ZEh1Z091Ml9UWWdOMVVTRUt1Qkt5ZmNtc2phYWJPZFB3WDJwM1FiZUYweVN0WHN2dDdqMmRLNWZjWXI0ZkxXNVhaMmZlOFJlcWZHWURVZTlJSFU1R2lFTDZfcFdfTXM5UXZDRllVckw5T1FPcW9lVEZORGJMQllYT2Q0?oc=5",
+  "ts": 1796086026,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "crypto & web3"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.479
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Factory output hits series-high 13.2% growth in October on festive shift, base effect",
+  "text": "Manufacturing and capital goods led the jump ahead of November's Diwali holiday slowdown, as economists warn part of the surge is optical.",
+  "url": "https://www.livemint.com/economy/factory-output-series-high-october-festive-shift-base-effect-diwaly-holiday-manufacturing-capital-goods-economists-11796030017507.html",
+  "ts": 1796041265,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.464
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "‘Need long-term national policy to boost edible oil output’: Tummala",
+  "text": "Telangana aims to expand oil palm cultivation to 4.04 lakh ha",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/need-long-term-national-policy-to-boost-edible-oil-output-tummala/article71760947.ece",
+  "ts": 1796038563,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.439
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Cabinet approves Khelo India Sports Goods Manufacturing Scheme for Building a Globally Competitive Sports Manufacturing Ecosystem - pib.gov.in",
+  "text": "Cabinet approves Khelo India Sports Goods Manufacturing Scheme for Building a Globally Competitive Sports Manufacturing Ecosystem pib.gov.in",
+  "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPNTVKeGVFNGNoZGNIZ2dUejBrQ0tpZHF5TkdCZEo3ZnNyN09VLUlZTkVFck1WcXlRZ3dCb2w1MklzY3QxbXhuaHp3UVZqM2lpczRjRVJ3Q0E2c2Q2UlRHUGhoZVBaYWxnM3ZuR1U1S3paOXd5LTQtZFdOQk5DeElRSjVEWG5qSnBRUTlOWkFINjFFZUczZHl2NDIwVGdlSGt0UkJ3NUFJeUg0OVRsWE9LNjdoYVVsX3N3MGZ2M1BIQmlUcUZPYW00b1VfVlQ0OXlmTnl1YlN1REJ2aXFyaWxRYkpTTElXODVMaGVwTjRzOWhIemdiekNCekNWNUx2cVNXQU1TX1BabklpX1BrOVNzRDM0OU55X3NjNTV2NHdDY0xZN3VxMEFJOFNPWnMtWU14ZkZvcXJNNTNReWc1ZGgydVFSMEFqWm9nREtSUENrYXhzWjMwSU5aTi1iVjZwNF9mUHYyLWlWdVlRYm5TdVljX0gwd2dtUU13ZHp5c0J3?oc=5",
+  "ts": 1796064540,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.28
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India’s EV ecosystem expands with over 46 lakh vehicles supported under MHI schemes - DD News",
+  "text": "India’s EV ecosystem expands with over 46 lakh vehicles supported under MHI schemes DD News",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR042T3RENmluaXhCOHY5VXJLbVZIeU50X1FZVHFybmJQSDFEUURPdy1WbUx5cENmd2ZLc1FPN0c3MEM5aTVFbkRma1JiaDRmSTBSN1dCTm0tR1lPS0dZSmVqZExyRGR4dnh0WkI2Nld2SHppd1dLSUREaVFDR3RNbFlRNkIwRXc1aEstcll0MnpLT05QMkVwYmhDU3o3c2VmVUV5T0dCTkl1dkMx?oc=5",
+  "ts": 1796063330,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.269
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Processing of Applications Received Under the Citizen’s Charter Status as on November 30, 2026",
+  "text": "A summary of performance under the Citizen’s Charter of Reserve Bank of India (RBI) during the month of November 2026 is given below – Description No. of Applications A Applications pending at the beginning of the month 2,498 B Applications received during the month 16,506 C Referred back to applicants for additional information 746 Total (A+B-C) 18,258 D Applications processed during the month – Within timeline – Beyond timeline 15,750 15,733 (99.9%) 17 (0.1%) E Applications pending at the end of the month – Within timeline – Beyond timeline 2,508 2,493 (99.4%) 15* (0.6%) * Awaiting inputs from external agencies (12), Under Process (3) Function-wise Status of Applications Processed / Pending Function No. of Applications Total Processed Pending Within timeline Beyond timeline Within timeline Beyond timeline Banker to Banks and Governments 7,510 7,510 - - - Currency Management 7,135 6,247 - 888 - Debt Management 559 458 - 101 - Financial Markets 13 9 - 4 - FinTech - - - - - Foreign Exchange Management 1,816 967 3 834 12 Payment and Settlement Systems 26 12 4 8 2 Regulation and Supervision 1,199 530 10 658 1 Total 18,258 15,733 17 2,493 15 The number of services under the Charter stands at 206 as on November 30, 2026. For a seamless and user-friendly experience for filing of online applications, the applicants may access user manual, FAQs, illustrative infographics and instructional videos on PRAVAAH portal – https://pravaah.rbi.org.in . (Brij Raj) Chief General Manager Press Release: 2026-2027/1615",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64093",
+  "ts": 1796142458,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Change of Name of Andhra Pradesh Regional Office to Amaravati Regional Office",
+  "text": "Reference is invited to Press Release dated June 16, 2025 , on relocation of Andhra Pradesh Regional Office to Vijayawada. The Reserve Bank of India hereby notifies that the “ Andhra Pradesh Regional Office ” has been renamed as “ Amaravati Regional Office ” with effect from December 01, 2026 . The Regional Office is headed by Shri Attah Omar Basheer, Regional Director whose contact details are given below: Postal Address: The Regional Director Reserve Bank of India 'Stalin Central', D. No: 27-37-158, MG Road, Governorpet, Vijayawada Andhra Pradesh Telephone No: 0866-2523410 Please click here to send email. (Brij Raj) Chief General Manager Press Release: 2026-2027/1610",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087",
+  "ts": 1796142458,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+  "text": "RBI/DOR/2026-27/319 CO.DOR.RAUG.No.270/07-01-000/2026-2027 November 30, 2026 Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 Contents A. Licensing of Urban Co-operative Banks (UCBs) 1. Preamble 2. Eligibility 3. Procedure for Application 4. Procedure for Decisions and Appeal 5. Conditions to be fulfilled by the society B. Categorization of UCBs for Regulatory Purposes C. Second Schedule to the Reserve Bank of India Act, 1934 - Norms for inclusion Annex A. Licensing of Urban Co-operative Banks (UCBs) 1. Preamble 1.1 In light of the deteriorating financial health of the urban co-operative banking sector, it was decided in June 2004 to consider issuance of fresh licenses only after a comprehensive policy on Urban Co-operative Banks (UCBs), including an appropriate legal and regulatory framework for the sector, is put in place, and a policy for improving the financial health of the urban co-operative banking sector is formulated. The financial health of the UCBs has improved over the years generally and also through consolidation in the sector and closure of many weak UCBs. Further, the regulatory and supervisory powers of the RBI have been strengthened following the Banking Regulation (Amendment) Act, 2020. 1.2 In view of the above developments, the Reserve Bank had published a discussion paper on licensing of UCBs on January 13, 2026 for stakeholder consultation. The comments / suggestions received were comprehensively examined and it has been decided to issue a new framework for granting licenses to UCBs. The draft guidelines for ‘on tap’ licensing of UCBs were published on August 05, 2026 for stakeholder consultation. Based on the comments/ suggestions received, the following guidelines for licensing of UCBs have been finalised. 2. Eligibility 2.1 Track Record: Credit Co-operative Societies in existence for at least 10 years are eligible to apply. The society must demonstrate a positive and progressive trend in operating and financial parameters in the previous five years of application. The CRAR 1 should not be less than 12 per cent and the Net NPA 2 ratio should not be more than 3 per cent as on March 31 of the previous financial year of application. The method of calculation of financials will be as per guidelines issued by the Reserve Bank as applicable to existing UCBs and the financials shall be certified by the statutory auditor. 2.2 Minimum Capital and Other Requirements: The society shall have a deposit size of at least ₹10,000 crore and minimum net worth 3 of at least ₹300 crore, excluding non-banking assets, as per audited financials as on March 31 of the previous financial year. 2.3 Registration: The society should be registered either under Multi-State Co-operative Societies Act, 2002 or under the respective State Co-operative Societies Act. 2.4 Fit and Proper: No member shall have a shareholding of more than 5 per cent. RBI shall assess the ‘fit and proper’ status of the Board of Directors. They should have a past record of sound credentials and integrity, and should not have defaulted to a bank or any other financial institution in the past. Further, the directors of the Board shall be qualified to be on the Board as per Reserve Bank of India (Urban Co-operative Banks – Governance) Directions, 2025 (as updated from time to time) and Banking Regulation Act, 1949 (AACS). No director on the Board of the society shall discharge any executive role or have a designation implying as such in the society. 3. Procedure for Application 3.1 Applications from eligible societies shall be on on-tap basis. In terms of Rule 6 of the Banking Regulation (Cooperative Societies) Rules, 1966, an application has to be submitted in the prescribed form (Form IIIA) along with shareholder resolution and NOC from Central Registrar of Co-operative Societies (CRCS) / Registrar of Co-operative Societies (RCS) of the respective state. 3.2 The resolution for conversion to bank shall be approved by the shareholders and passed by a majority representing two-thirds of the shareholders both in number and value, present in person at a meeting called for the purpose. The notice of such meeting shall be published in newspapers well in advance (about a month before the meeting) at least once a week for three consecutive weeks in not less than two newspapers circulating in the locality or localities where the registered office of the society is situated, and one of the newspapers shall be in a language commonly understood in the locality or localities. 3.3 The application along with other related documents as prescribed in Annex , may be submitted anytime to RBI through the PRAVAAH portal and addressed to: The Chief General Manager Department of Regulation Reserve Bank of India, Central Office 12th Floor, Central Office Building Shahid Bhagat Singh Road Mumbai – 400001 3.4 Business Plan: Applicants shall submit a detailed business plan along with their applications. The business plan needs to state the objectives and address how the society proposes to achieve these objectives especially related to financial inclusion. The business plan should comprise of a project report covering business potential and viability. The report should, inter alia, include (but not be limited to) the underlying assumptions, financial projections for five years, target locations for branch openings, proposed product lines, target clientele, technology usage, risk management, plans relating to human resources, achieving priority sector lending targets, compliance with prudential norms on CRR/SLR etc. The business plan submitted by the applicant should be realistic and viable. In the event of deviation from the stated business plan after the issuance of a license, the RBI may consider restricting the bank's expansion, effecting a change in management, and imposing other penal/regulatory measures as may be necessary. The business plan must contain details of existing non-banking related business of the society, if any, and a time-bound plan to disassociate from all such activities not permissible to a bank under the Banking Regulation Act, 1949, within the in-principle approval period. 3.5 Any other information: The applicant may furnish any other relevant information and documents supporting the application. Further, the RBI may call for any other additional information, as may be required, in due course. 4. Procedure for Decisions and Appeal 4.1 The RBI will initially screen the applications to verify prima facie eligibility of the applicants and those applications not meeting the eligibility criteria will be returned. 4.2 Due diligence of all the existing directors will be carried out to ensure eligibility with respect to provisions prescribed in Para 2.4. 4.3 An inspection of the society will be carried out to verify the financials and other information submitted by the bank to assess the eligibility. 4.4 Thereafter, an Internal Screening Committee (ISC) in Reserve Bank consisting of two Deputy Governors and two Executive Directors, will evaluate the application. The committee's recommendations will be presented to the Committee of the Central Board (CCB) of the RBI for a final decision on issuing 'in-principle approval'. Decision shall be based on the eligibility and satisfaction with respect to the business plan meeting the overall objectives of banking. 4.5 The applicant shall be informed of the decision. RBI's decision in this regard will be final. Applicants whose applications are returned / rejected will not be eligible to make an application for a banking license for such period as decided by the Reserve Bank, not exceeding three years, from the date of that decision. Applicants aggrieved by the decision of the CCB can prefer an appeal against the decision to the Central Board of Directors within one month from the date of receipt of the communication from the RBI. 4.6 The validity of the in-principle approval issued by RBI would be 18 months, or such period as decided by the Reserve Bank, from the date of granting such approval and will thereafter lapse automatically. 4.7 Licenses shall be issued on a very selective basis to those co-operative societies that have an impeccable track record and are likely to conform to the best standards of governance, customer service and efficiency. Further, the society needs to conform to the prescribed requirements, as well as any other requirements the RBI may stipulate. 5. Conditions to be fulfilled by the society 5.1 During the validity period of the in-principle approval, the society shall fulfil the licensing conditions, as under: (1) Necessary IT and cybersecurity infrastructure as per extant RBI guidelines. (2) Full CBS implementation as per extant banking standards. (3) Meeting the conditions related to governance, specifically, formation of Committees of the Board, Board of Management and appointment of key officers as per Reserve Bank of India (Urban Co-operative Banks – Governance) Directions, 2025 (as updated from time to time) and Banking Regulation Act, 1949 (AACS). (4) Byelaws - The society shall ensure that its byelaws include the following provisions: The admission of any other co-operative society as a member is prohibited. The composition and tenure of Board of Directors, along with various Committees of the Board and Board of Management, shall be as per provisions of Banking Regulation Act, 1949 and Directions issued by the Reserve Bank from time to time. A director on the Board of the society shall not be on the Board of any other bank or credit society. RBI has the right to assess the fitness and propriety of any member of the Board, the senior management personnel of the society, as well as its compliance with the above-stated parameters, and the right to require the society to make such changes in the Board/management as it may consider necessary. Any further amendments to the above-mentioned byelaws would require NOC from the Reserve Bank. (5) Segregate and disassociate from all activities not permissible to a bank under the Banking Regulation Act, 1949. 5.2 After issue of the in-principle approval for setting up of the UCB, if any adverse features are noticed subsequently regarding the directors/ society or the entities with which they are associated/have interest, the RBI may impose additional conditions and, if warranted, may withdraw the in-principle approval. 5.3 Once the compliance report is received from the society regarding implementation of the conditions and after verification of the same by RBI, the society will be issued a banking license. The society must commence banking business within six months, or such period as decided by the Reserve Bank, of the license being granted and fulfil any additional requirements stated in the letter granting the banking license (e.g., approaching DICGC for deposit insurance cover within the timeline prescribed by RBI). 5.4 Regulatory framework: The society on being given a banking license shall be governed by the provisions of the Banking Regulation Act, 1949 (AACS), Reserve Bank of India Act, 1934, Foreign Exchange Management Act, 1999, Payment and Settlement Systems Act, 2007, Credit Information Companies (Regulation) Act, 2005, Deposit Insurance and Credit Guarantee Corporation Act, 1961, other relevant Statutes and the Directives, Prudential regulations and other Guidelines / Instructions issued by RBI and other regulators from time to time. B. Categorization of UCBs for Regulatory Purposes 6. Given the heterogeneity in the urban cooperative sector, a four-tiered regulatory framework has been adopted to balance the spirit of mutuality and cooperation more prevalent in banks of smaller sizes and those with limited area of operation vis-à-vis the growth ambitions of the large-sized UCBs to spread their area of operation and undertake more complex business activities. Accordingly, the UCBs are categorized into the following four tiers for regulatory purposes: (1) Tier 1 - All unit UCBs and salary earners' UCBs (irrespective of deposit size), and all other UCBs having deposits up to ₹100 crore; (2) Tier 2 - UCBs with deposits of more than ₹100 crore and up to ₹1000 crore; (3) Tier 3 - UCBs with deposits of more than ₹1000 crore and up to ₹10,000 crore; (4) Tier 4 - UCBs with deposits of more than ₹10,000 crore. 7. The deposits referred to above shall be reckoned as per the audited balance sheet as of 31st March of the immediately preceding financial year. 8. If a UCB transits to a higher Tier on account of an increase in deposits in any year, it can use a glide path of up to a maximum of two years (financial year in which the threshold was crossed and the succeeding financial year) to comply with higher regulatory requirements, if any, of the transited higher Tier. C. Second Schedule to the Reserve Bank of India Act, 1934 - Norms for inclusion 9. In terms of clause (a) of sub-section (6) of section 42 of the Reserve Bank of India Act, 1934 and the Government of India notification F.No.3/16/2023-AC dated September 04, 2023 (published in Gazette of India on September 23, 2023), the licensed UCBs (except Salary Earners’ Banks), which are in compliance with Eligibility Criteria for Business Authorisation (as defined in Reserve Bank of India (Urban Cooperative Banks – Branch Authorisation) Directions, 2025 ) and the following additional norms, may apply to the Regional Office concerned of the Reserve Bank for inclusion in the Second Schedule to the Reserve Bank of India Act, 1934: (1) Maintenance of minimum deposits required for categorisation as a Tier 3 UCB for two consecutive years by a UCB; (2) CRAR of at least three per cent more than the minimum CRAR requirement applicable to the bank; and (3) No major regulatory and supervisory concerns. 10. The above information shall be based on the assessed financials and findings of the RBI inspection report or audited financial statements, whichever is the latest. An eligible UCB shall submit its application with the following documents: (1) Copy of the resolution passed by the Annual General Body / Board of Directors to make an application to RBI for inclusion in the Second Schedule to the Reserve Bank of India Act, 1934 and containing the name(s) of bank official(s) authorized to correspond with RBI in this regard; and (2) Major financial details of the bank together with copies of the published balance sheet for the last three years. Annex List of Documents to be submitted: 1) Covering letter 2) Form IIIA [Rule 6 of the Banking Regulation (Cooperative Societies) Rules, 1966] 3) Copy of the Registration Certificate of the Society 4) Copy of latest bye laws 5) Details of shareholding (Top 10 shareholders; If there are shareholders with more than 5 per cent shareholding, an action plan to reduce to 5 per cent or below before final license) 6) Copy of resolution for conversion to bank approved by the shareholders along with copies of the notices of the shareholder meeting called for approval of conversion to bank, together with newspaper cuttings evidencing compliance with the notice publication requirements. 7) NOC from CRCS / RCS of the respective state. 8) Audited balance sheet and profit and loss statement (including all schedules) of previous five financial years. 9) Net Worth (excluding non-banking assets), Deposit size, CRAR, Gross NPA and Net NPA (both absolute and percentage as on March 31 of previous five FYs) certified by Statutory Auditor. The methodology of calculation shall be as per extant Reserve Bank guidelines applicable to UCBs. 10) The composition and tenure of each member of the Board of Directors, along with various Committees of the Board and Key Personnel 11) Fit and Proper Declarations: Declaration-cum-undertaking of each member of the Board of Directors and Key Personnel, as per format given in Para 22 of Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025 dated November 28, 2025 (as updated from time to time). 12) Business Plan in terms of Para 3.4 13) Undertaking providing explicit consent to the Reserve Bank to access its books, IT systems, audit reports, member records, loan files, physical assets etc., as and when required in connection with the application. 14) RBI may call for any other additional information, as may be required, in due course. 1 CRAR to be calculated as per Reserve Bank of India (Urban Co-operative Banks – Prudential Norms on Capital Adequacy) Directions, 2025 , as updated from time to time. 2 Asset Classification as per Reserve Bank of India (Urban Co-operative Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 , as updated from time to time. 3 Net worth to be calculated as per Reserve Bank of India (Urban Co-operative Banks – Prudential Norms on Capital Adequacy) Directions, 2025 , as updated from time to time.",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+  "ts": 1796142458,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
+  "text": "RBI/FMRD/2026-27/480 FMRD.DIRD.No.05/14.01.001/2026-27 November 30, 2026 To All Eligible Market Participants Madam / Sir, Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 Please refer to Paragraph 6 the Statement on Developmental and Regulatory Policies announced as a part of the Bi-monthly Monetary Policy Statement for 2026-27 dated April 08, 2026 , regarding the development of term money market. Accordingly, draft directions were released for public comments on June 25, 2026. 2. Based on the feedback received, the Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 , have since been finalised and are enclosed herewith. 3. These Directions have been issued by the Reserve Bank in exercise of the powers conferred under section 45W of the Reserve Bank of India Act, 1934, and of all the powers enabling it in this behalf. 4. These Directions shall come into force with immediate effect. Yours faithfully (Dimple Bhandia) Chief General Manager RESERVE BANK OF INDIA FINANCIAL MARKETS REGULATION DEPARTMENT 9th FLOOR, CENTRAL OFFICE BUILDING, FORT MUMBAI 400 001 Notification No. FMRD.DIRD.06/14.01.001/2026-27 dated November 30, 2026 Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 In exercise of the powers conferred under section 45W of the Reserve Bank of India Act, 1934 (hereinafter called the Act) read with section 45U of the Act and of all the powers enabling it in this behalf, the Reserve Bank of India (hereinafter called the Reserve Bank), hereby issues the following Directions to all persons and agencies eligible to deal in Call, Notice and Term Money Markets. 1. Short title and commencement (a) These Directions shall be called the Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026. (b) These Directions shall be applicable with immediate effect. 2. Applicability These Directions shall be applicable to all transactions undertaken by eligible participants in the call, notice and term money markets. 3. Definitions (a) For the purpose of these Directions, unless the context otherwise requires: (i) “All India Financial Institution (AIFI)” shall include: (a) Export Import Bank of India, (b) National Bank for Agriculture and Rural Development, (c) National Housing Bank, (d) Small Industries Development Bank of India and (e) National Bank for Financing Infrastructure and Development; (ii) “Bank” means a banking company (including a Payments Bank and a Small Finance Bank) as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 or a “regional rural bank”, a “corresponding new bank” or “State Bank of India” as defined in clauses (ja), (da) and (nc), of section 5 respectively thereof, or a “cooperative bank” as defined in clause (cci) of section 5 read with section 56 of the said Act; (iii) “Call Money” means borrowing or lending in unsecured funds on overnight basis; (iv) “Capital Funds” shall have the meaning assigned in the applicable capital regulations issued by the Department of Regulation of the Reserve Bank as amended from time to time and shall be calculated as per the latest audited balance sheet; (v) “Company” means a company as defined in Section 2 (20) of the Companies Act, 2013 (18 of 2013); (vi) “Electronic Trading Platform” or “ETP” shall have the meaning assigned in paragraph 2(a)(ii) of the Master Direction – Reserve Bank of India (Electronic Trading Platforms) Directions, 2025 , as modified from time to time; (vii) “Exchange” shall mean ‘recognised stock exchange’ and shall have the same meaning as assigned to in Section 2(f) of the Securities Contract Regulation Act, 1956; (viii) “Fortnight” shall have the meaning assigned to it under section 42 of the Reserve Bank of India Act, 1934; (ix) “Negotiated Dealing System-CALL” or “NDS-CALL” is the electronic trading platform for execution and reporting of transactions in Call, Notice and Term Money Markets; (x) “Net Owned Fund” shall have the meaning assigned to it under the Explanation to section 45-IA of the Reserve Bank of India Act, 1934; (xi) Non-Banking Financial Company (NBFC) means a company as defined in Section 45I(f) of the Reserve Bank of India Act, 1934; (xii) “Notice Money” means borrowing or lending in unsecured funds for tenors up to and inclusive of 14 days excluding overnight borrowing or lending; (xiii) “Over-the-Counter markets” or “OTC markets” refers to markets where transactions are undertaken in any manner other than on exchanges and shall include those executed on electronic trading platforms; (xiv) “Payments Bank” means a bank licensed under section 22 of the Banking Regulation Act, 1949 and governed by the terms of the “Reserve Bank Guidelines for Licensing of Payments Banks” dated November 27, 2014 , as amended from time to time; (xv) “Standalone Primary Dealer” shall have the meaning assigned to it in paragraph 6(21) of the Reserve Bank of India (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025 dated November 28, 2025 , as amended from time to time; (xvi) “Small Finance Bank” means a bank licensed under section 22 of the Banking Regulation Act, 1949 and governed by the terms of the “Reserve Bank Guidelines for Licensing of Small Finance Banks” dated November 27, 2014 , as amended from time to time; (xvii) “Term Money” means borrowing or lending in unsecured funds for periods exceeding 14 days and up to one year. (b) Words and expressions used but not defined in these Directions shall have the meaning assigned to them in the Reserve Bank of India Act, 1934. 4. Participants (a) The following entities shall be eligible to participate in the Call, Notice and Term Money Markets, both as borrowers and lenders: Scheduled Commercial Banks (excluding Local Area Banks); Small Finance Banks; Regional Rural Banks; State Co-operative Banks, District Central Co-operative Banks and Urban Co-operative Banks (hereinafter Co-operative Banks); and Standalone Primary Dealers. (b) Payments Banks shall be eligible to participate in the call and notice money markets, both as borrowers and lenders, and in the term money market only as borrowers. (c) AIFIs and NBFCs, including Housing Finance Companies (HFCs), but excluding NBFCs - Base layer (NBFCs-BL), shall be eligible to participate in the term money market both as borrowers and lenders. (d) Companies shall be eligible to participate in the term money market as lenders. 5. Prudential limits (a) Prudential limits in respect of outstanding lending transactions in the Call, Notice and Term Money Markets shall be decided by the participants with the approval of their Board / Board Committee, as the case may be. In case of entities regulated by Reserve Bank, the prudential limits shall be within the regulatory framework of the exposure norms prescribed by the Department of Regulation of the Reserve Bank for the entity concerned. (b) Prudential limits for outstanding borrowing transactions in the Call, Notice and Term Money Markets are set out in Table 1 . Table 1: Prudential limits for outstanding borrowing transactions in Call, Notice and Term Money Markets Sr. No. Participant Category Prudential Limit 1 Scheduled Commercial Banks Call and Notice and Term Money Internal board approved limits within the prudential limits for inter-bank liabilities prescribed by Department of Regulation, Reserve Bank of India. 2 Small Finance Banks Call and Notice and Term Money Internal board approved limits within the prudential limits for inter-bank liabilities prescribed by Department of Regulation, Reserve Bank of India. 3 Payments Banks, and Regional Rural Banks Call and Notice and Term Money (i) 100 per cent of capital funds, on a daily average basis in a reporting fortnight, and (ii) 125 per cent of capital funds on any given day. 4 Co-operative Banks Call and Notice and Term Money 2.0 per cent of aggregate deposits as at the end of the previous financial year. 5 Standalone Primary Dealers Call and Notice Money 225 per cent of Net Owned Fund (NOF) as at the end of the previous financial year on a daily average basis in a reporting fortnight. Term Money Aggregate outstanding borrowings through term money and inter-corporate deposits (ICDs) together shall not exceed 400 per cent of Net Owned Fund (NOF) as at the end of previous financial year. Provided that the total outstanding borrowings through ICDs shall not exceed the limit prescribed in the Reserve Bank of India (Standalone Primary Dealers) Directions, 2025 dated November 28, 2025 , as amended from time to time. 6 AIFIs Term Money Internal board approved limits within the prudential limits prescribed by Department of Regulation, Reserve Bank of India. 7 NBFCs (including HFCs) excluding NBFCs- BL Term Money 200 per cent of NOF as at the end of previous financial year. (c) Eligible participants may, with the approval of their respective Board of Directors (or equivalent bodies), fix separate internal limits for borrowing and lending transactions within the applicable prudential limits prescribed under paragraphs (a) and (b) above. The internal limits so arrived at by the eligible participants shall be conveyed to the Clearcorp Dealing System Ltd., the NDS-CALL system operator authorised by the Reserve Bank for setting of limits in the NDS-CALL platform immediately after approval. (d) Any lending in the term money market by participants specified at paragraphs 4(a) (i) to (iv) and 4(c) ibid to AIFIs and eligible NBFCs (including HFCs) as at paragraph 4(c) ibid shall be subject to the regulatory guidelines applicable to loans and advances issued by the Department of Regulation, Reserve Bank of India, except the guidelines on interest rates on advances and monitoring of the end-use of the funds. 6. General guidelines (a) Trading venues: Call, Notice and Term Money transactions shall be executed in Over-the-Counter markets, including on the NDS-CALL platform or any other Electronic Trading Platform authorised for the purpose by the Reserve Bank. (b) Market timings: The market timings for Call, Notice and Term Money transactions shall be from 9:00 AM to 7:00 PM on each business day or as specified by the Reserve Bank from time to time. (c) Market practices and documentation: Eligible participants shall follow the standard market practices, methodologies and documentation prescribed by FIMMDA, in consultation with the Reserve Bank, from time to time. 7. Cancellation and termination (a) A Call, Notice or Term Money transaction shall, normally, not be cancelled. (b) A Notice or Term Money transaction can be terminated before maturity at a mutually agreed price. A term money transaction can be terminated only after 14 days from the date of the transaction. 8. Reporting requirements (a) All Call, Notice or Term Money transactions, other than those executed on NDS-CALL platform, shall be reported to the NDS-CALL platform within 15 minutes of execution (the time when interest rate is agreed), by both counterparties to the transaction or by the Electronic Trading Platform concerned, as the case may be. For this purpose, all eligible participants in the Call, Notice and Term Money Markets shall obtain membership of NDS-CALL platform. (b) A Call, Notice or Term Money transaction executed on the NDS-CALL platform need not be reported separately. (c) Any cancellation or termination of a Call, Notice and Term Money transaction shall be reported on the NDS-CALL platform within 15 minutes of cancellation or termination by each counterparty to the transaction or by the Electronic Trading Platform concerned, as the case may be. (d) Any misreporting or multiple reporting of the same OTC markets deal by a counterparty shall be immediately brought to the notice of the operator of NDS-CALL system and also to the Financial Markets Regulation Department, Reserve Bank of India, Central Office, Fort, Mumbai, through email. 9. Obligation to provide information sought by the Reserve Bank: The Reserve Bank may call for any information or statement or seek any clarification, which in the opinion of the Reserve Bank is relevant, from persons or agencies dealing in the Call, Notice and Term Money Markets, including eligible participants, and such persons, agencies and participants shall furnish such information, statement or clarification, within the specified time period. 10. Dissemination of data: The Reserve Bank or any other person authorised by the Reserve Bank, may publish any anonymised data related to transactions in Call, Notice and Term Money Markets. 11. Violation of Directions: In the event of any person or agency violating any provision of these Directions or the provisions of any other applicable law, the Reserve Bank may, in addition to taking any penal or regulatory action in accordance with law, disallow that person or agency from dealing in the Call, Notice and Term Money Markets for a period not exceeding one month at a time, after providing reasonable opportunity to the person or agency to defend its actions, and such action may be made public by the Reserve Bank. 12. Repeal and saving (a) With the issue of these Directions, the existing Directions, instructions, and guidelines relating to transactions in the call, notice and term money markets, as indicated in Annex I to these Directions, stand repealed. The directions, instructions, and guidelines repealed prior to the issuance of these Directions shall continue to remain repealed. (b) Notwithstanding such repeal, any action taken or purported to have been taken, or initiated under the repealed Directions, instructions, or guidelines shall continue to be governed by the provisions thereof. All approvals or acknowledgments granted under these repealed lists shall be deemed as governed by these Directions. Further, the repeal of these directions, instructions, or guidelines shall not in any way prejudicially affect: any right, obligation or liability acquired, accrued, or incurred thereunder; any, penalty, forfeiture, or punishment incurred in respect of any contravention committed thereunder; any investigation, legal proceeding, or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture, or punishment as aforesaid; and any such investigation, legal proceedings or remedy may be instituted, continued, or enforced and any such penalty, forfeiture or punishment may be imposed as if those directions, instructions, or guidelines had not been repealed. (Dimple Bhandia) Chief General Manager Annex I List of circulars superseded 1. List of directions / circulars superseded vide Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 FMRD.DIRD.02/14.01.001/2023-24 dated June 08, 2023 FMRD.DIRD.06/14.01.001/2021-22 dated June 25, 2021 FMRD.DIRD.01/14.01.001/2021-22 dated April 01, 2021 2. List of directions / circulars superseded vide Master Direction- Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2021 FMRD.DIRD.01/14.01.001/2020-21 dated December 04, 2020 FMRD.DIRD.09/14.01.001/2018-19 dated October 29, 2018 FMRD.Master Direction No.2/2016-17 dated July 07, 2016",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+  "ts": 1796142458,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026",
+  "text": "RBI/2026-27/313 DoR.AML.REC.No.264/14-01-001/2026-27 November 27, 2026 Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Local Area Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money Mules and take appropriate action. The extant instructions have since been reviewed, and it has been decided to amend the Directions and direct banks by way of a Standard Operating Procedure (SOP) to identify, while protecting genuine customers from inconvenience, highly suspicious transaction / account, including those linked to money mule activity, cyber enabled and other financial frauds, or relating to transactions involving terrorist financing on one’s own behalf or on behalf of another person. It also puts in place a uniform, time-bound procedure for actions to be taken with respect to such transaction / account, including placing debit hold. 2. In exercise of the powers conferred by Section 35A of the Banking Regulation Act,1949, the Reserve Bank, being satisfied that it is necessary and expedient in public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026. (2) These Directions shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP. 4. These Amendment Directions shall modify the Reserve Bank of India (Local Area Banks-Know Your Customer) Directions, 2025 (hereinafter referred to as the said Directions) as under: (1) In paragraph 4 of the said Directions, the following definition shall be inserted after clause (vi) of sub-paragraph 4(2), namely:- (via) “Debit Hold” means not allowing any debit from a bank account, or an amount placed under hold. (2) In paragraph 4 of the said Directions, the following definitions shall be inserted after clause (vii) of sub-paragraph 4(2), namely:- “(viia) “Highly Suspicious account” means a money mule account or a bank account used on one’s own behalf, knowingly or unknowingly, to receive, layer or transfer proceeds of an offence specified in the Schedule to the Act, or of a financial fraud, or transactions involving terrorist financing, where the bank in its assessment considers the account as highly suspicious requiring further actions such as placing a debit hold. Explanation: All accounts involving suspicious transaction(s) are not necessarily highly suspicious accounts. It is only those accounts which, (i) given the nature of the suspicious transaction, the bank wishes to place a debit hold on its own accord due to its own assessment that such debit hold would help in preventing further flow of funds/proceeds relating to the transaction, or (ii) an authority competent to place a debit hold directs it so. (viib) “Highly suspicious transaction” means a suspicious transaction, which given the nature of the transaction, the bank wishes to place a debit hold on its own accord due to its own assessment that such debit hold would help in preventing further flow of funds/proceeds relating to the transaction, or (ii) an authority competent to place a debit hold directs it so. (3) In paragraph 4 of the said Directions, the following definition shall be inserted after clause (viii) of sub-paragraph 4(2), namely:- (viiia) “Jurisdictional Police Authority” means the Police Station / Cyber Police Station to which a case is routed through NCRP-CFCFRMS, or, where routing is unavailable under NCRP-CFCFRMS, the station having jurisdiction over the bank’s branch / centre servicing the account. (4) In paragraph 4 of the said Directions, the following definitions shall be inserted after clause (ix) of sub-paragraph 4(2), namely:- (ixa) “Money Mule Account” means an account used on behalf of another person, knowingly or unknowingly, to receive, layer or transfer proceeds of an offence specified in the Schedule to the Act, or of a financial fraud, or relates to transactions involving terrorist financing. (ixb) “NCRP-CFCFRMS” means the National Cybercrime Reporting Portal's Citizen Financial Cyber Fraud Reporting and Management System, managed and operated by Indian Cyber Crime Coordination Centre (I4C) under the Ministry of Home Affairs (MHA). (5) In paragraph 49 of the said Directions, the following shall be inserted after sub-paragraph 49(1), namely:- “(1A) maintain all necessary information with respect to the amounts and accounts put on debit hold, including the date of placing debit hold (on own accord or on directions of an authority competent by law to do so) and its release, reasons for the same, details of correspondence with account holder and the jurisdictional police authority for a period of five years from the date of placing the debit hold;”. (6) Paragraph 67 of the said Directions shall be substituted by the following, namely:- “67. Highly Suspicious Transaction / Account - Standard Operating Procedure (SOP): (1) A bank shall put in place suitable technological and/or other solutions to identify highly suspicious transactions and accounts, based on objective parameters, while mitigating the risk of erroneously identifying genuine transactions / accounts as highly suspicious transaction / account. (2) On identification of a highly suspicious transaction or account, through the technological and/or other solution mentioned above or through its transaction monitoring system or early warning system or under its internal policy or any other means the bank 1 may place a debit hold on such transaction amount or account, as the case may be. The bank’s internal policy shall inter alia, ensure that the debit hold shall be applied based on a high degree of suspicion that the transaction or account (as the case may be), is related to an offence specified in the Schedule to the Act, or of a financial fraud, or terrorist financing, with approval at an appropriately higher level and mechanical application of hold at account level shall be avoided. (3) Upon placing the debit hold, the bank shall promptly notify the account holder, if communicating through digital mode (if mobile number / email address is on record), otherwise by the End of Day (EOD) of the next working day. Such notification shall contain the reasons for placing the debit hold, the process for its removal, the concerned officer’s contact details and seeking explanation / justification on the genuineness of transaction / account to be given by the customer, including documentation, if any, within seven calendar days’ time from the date of debit hold. (4) The bank shall examine the explanation and documentation, if any, received from the account holder, and take a decision promptly and, in any case, not later than seven calendar days from the date of receipt of such explanation, by either (i) removing the debit hold on being satisfied with such explanation; or (ii) continuing the debit hold and reporting to the Jurisdictional Police Authority with reasons. Where bank has not received the explanation from the account holder, within seven calendar days from notifying the account holder, the bank shall continue the debit hold and report to the Jurisdictional Police Authority with reasons. (5) The bank shall promptly notify the account holder of the decision taken by it, i.e., removal of the debit hold, or the continuation of the same, if communicating through digital mode, otherwise by EOD of the next working day. (6) On reporting to the Jurisdictional Police Authority, the bank shall conduct an enhanced due diligence (EDD) of the account. (7) During this process, if there is any direction / instruction (duly issued under the relevant / appropriate statutory provisions) received from the jurisdictional police authority or any other competent authority, including a court or a tribunal empowered by law to issue directions in relation to a bank account, the bank shall ensure compliance to such direction(s). It shall also notify the account holder of its action promptly, if communicating through digital mode, and by EOD of the next working day, otherwise. (8) Where no direction / instruction (duly issued under the relevant / appropriate statutory provisions), specifically requiring continuation of the debit hold is received from the jurisdictional police authority (or any other competent authority), within 30 calendar days from the date of reference such authority, the bank shall remove the debit hold on the 31st day, provided it is satisfied with the EDD. Otherwise, it shall continue the debit hold, and the extant instructions on inoperative accounts provided under the Reserve Bank of India (Local Area Banks – Responsible Business Conduct) Directions, 2025 shall apply. The Bank shall notify the account holder of the removal of debit hold or its continuation, as the case may be, promptly, if communicating through digital mode, and by EOD of the next working day, otherwise. (9) Grievance Redressal Mechanism: i. The bank shall designate Nodal Officer(s) at appropriate levels (Regional / Zonal / Head Office) for coordination as well as for complaints arising from action taken under this SOP. ii. Nodal Officer details (name, contact number, address, e-mail) shall be displayed prominently on the bank's website and at all branches. iii. Complaints shall be acknowledged on receipt and resolved within 30 calendar days. iv. The bank shall maintain an MIS to log, track and monitor complaints received under this SOP.” (R Sathish) Chief General Manager 1 Bank may review the accounts in which debit hold has already been placed by the banks, if any, before this Standard Operating Procedure (SOP) and shall adhere to the provisions given in SOP suitably to ensure consistency in operationalising the SOP.",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13765&Mode=0",
+  "ts": 1796142458,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Karnataka poultry firms to raise minimum grower charge to ₹8/kg",
+  "text": "The move aims to steady the supply chain and ease costs that had farmers and buyers paying attention in the Bengaluru market",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/karnataka-poultry-firms-to-raise-minimum-grower-charge-to-8kg/article71765565.ece",
+  "ts": 1796139307,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.172
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Air India to receive ₹30,000-crore capital infusion from Tatas, Singapore Airlines",
+  "text": "The capital injection of up to ₹8,700 crore by Singapore Airlines will help it maintain its 25.1% ⁠stake in ‌Air India",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/singapore-airlines-to-inject-up-to-936-million-in-air-india-to-maintain-stake/article71765641.ece",
+  "ts": 1796135480,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.137
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Chennai port’s first private container terminal completes 25 years",
+  "text": "Chennai Container Terminal Ltd (now DP World Chennai) led to the port’s transition towards modern containerisation",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/chennai-ports-first-private-container-terminal-completes-25-years/article71764769.ece",
+  "ts": 1796132512,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.109
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 100.8933 — -4.89% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796142322,
+  "engagement": 488,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 10.89
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Delhi — PM2.5 daily mean up to 200 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796142322,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Lucknow — PM2.5 daily mean up to 187 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796142322,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Ludhiana (Punjab farms) — PM2.5 daily mean up to 234 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796142322,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 92.5 — -2.58% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796142322,
+  "engagement": 258,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 8.58
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 153 µg/m³ (2 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796142322,
+  "engagement": 2,
+  "label": "2 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 7
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Patna — PM2.5 daily mean up to 133 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796142322,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ }
+]
