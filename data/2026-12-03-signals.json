@@ -1,0 +1,1217 @@
+[
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Regentis – A self-learning process mining model",
+  "text": "Hi HN, I'm one of the founders of Regentis ( https://regentis.ai ). I've always been a data person, and I think we're still pretty bad at using the data we already have to improve day-to-day business operations. Companies generate a ton of data through emails, CRM records, support tickets, internal conversations, and other tools. Yet figuring out what's not working well and what could be automated is still largely a manual process. Most automation tools give you an editor and expect you to know what you want to build. Process mining tools like Celonis address some of this, but they take a different approach and are often overkill for smaller companies. That's what got me started with Regentis. The idea is that Regentis starts by looking at publicly available information about your company and suggesting potential automation opportunities, even before you connect any tools. As you connect your email, CRM, ticketing systems, CI, docs, etc., it learns more about how your organization actually operates, identifies more specific opportunities, and estimates their potential impact. It also builds workflows to address those opportunities and help you track the progress for improvement. It works always with human-in-the-loop principles so you can review, modify, and approve them. Once they're running, Regentis learns from the actual results. You can try it for free, no credit card needed. This is more of a soft launch. I'd love to hear what HN people here think before we announce it more widely. Cheers, Abdu",
+  "url": "https://news.ycombinator.com/item?id=50731291",
+  "ts": 1796228657,
+  "engagement": 16,
+  "label": "8 pts · 4 comments",
+  "pain": [
+   "manual process"
+  ],
+  "score": 7.771
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Starting Your Own Brand? Create Your Online Store with Ann | LeBrands.Store",
+  "text": "Starting your own brand shouldn't mean struggling with technology. Meet LeBrands.Store, an online store builder designed for Indian entrepreneurs and D2C founders. Simply talk to Ann, your AI-powered store setup assistant, and watch your online store come to life. ✓ Easy, guided store creation ✓ Premium storefront themes ✓ Razorpay payment integration ✓ Shiprocket delivery integration ✓ Your ow",
+  "url": "https://www.youtube.com/watch?v=NAbrncctHLM",
+  "ts": 1796190056,
+  "engagement": 22,
+  "label": "2,125 views · 0 comments",
+  "pain": [
+   "struggling with"
+  ],
+  "score": 6.639
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Engineers got superpowers, not the other way around",
+  "text": "I recently realized an increase of customers thinking they can do/handle all the work/load by themselves with AI. So much so, that they think building a Customer-Facing WebApp is so easy that the \"Experts\" should not charge more than what they think are ready to pay. I mean, i'm all in if it works for them but... I kind of won't help them when sh*t hits the fan, imho we need some kind of awakening, that even with AI, Dentists will always stay Dentists and won't be able to make their own Member-Platform Service overnight with 3 prompts while they earn more money with people's pain. We, the Nerds got superpowers, not the other way around. Anyone in the same situation? How do you handle those people?",
+  "url": "https://news.ycombinator.com/item?id=50729298",
+  "ts": 1796220976,
+  "engagement": 3,
+  "label": "1 pts · 1 comments",
+  "pain": [
+   "how do you handle"
+  ],
+  "score": 6.192
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: 3D Printer Problems! Will Shane Cry? 😂 | The Reality Behind Our Small Business",
+  "text": "I'm rooting for the Both of you . It's so good to see your smiling face even in the thick of the Chaos. Mr Massell I'm sure will be disappointed and frustrated but I have no doubt if it's fixable he will find a way. You will get this taken care of! I need a cross mold housing like the one in your background there. I pray for the opportunity you are now off to a great start with. No doubt you will make it Kathy, no doubt whatsoever ❤❤ 🙏",
+  "url": "https://www.youtube.com/watch?v=_umzCA7ANqA&lc=UgxVsScYyY2KMorE-zB4AaABAg",
+  "ts": 1796175457,
+  "engagement": 4,
+  "label": "1 likes",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 5.863
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "GST Return Filing for Ecommerce Sellers | Amazon Flipkart Meesho",
+  "text": "Agar aap Amazon, Flipkart, Meesho ya kisi bhi ecommerce marketplace par products sell karte hain, toh GST return filing, GSTR-1, GSTR-3B aur TCS reconciliation ko samajhna bahut zaroori hai. GST returns mein data mismatch ya filing mistakes aapki compliance problems badha sakti hain. Is video mein aap step-by-step jaanenge ki ecommerce sellers apni GST filing kaise manage kar sakte hain aur Lisst",
+  "url": "https://www.youtube.com/watch?v=wV34kD3-rhI",
+  "ts": 1796211031,
+  "engagement": 3,
+  "label": "26 views · 0 comments",
+  "pain": [
+   "kaise manage"
+  ],
+  "score": 5.618
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Worst Nightmare Of D2C brand Part 2",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=yUgTWKbF_Ts",
+  "ts": 1796193025,
+  "engagement": 3,
+  "label": "184 views · 0 comments",
+  "pain": [
+   "nightmare"
+  ],
+  "score": 5.451
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Same Business Problems Every Year? Join 'The Growth Code' 100% FREE! 🚀 #businesstips",
+  "text": "Struggling with the exact same problems this year—improving sales, managing staff, increasing profit, and building business systems? Don't carry the same issues into next year! Assess where your business stands today and what changes you need to make. As a special New Year gift, our paid coaching program—The Growth Code—is available completely FREE in December 2026! Comment \"GROWTH\" below to get",
+  "url": "https://www.youtube.com/watch?v=gl4fQGo8MK4",
+  "ts": 1796140698,
+  "engagement": 3,
+  "label": "120 views · 0 comments",
+  "pain": [
+   "struggling with"
+  ],
+  "score": 4.967
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Campus switch prices surge 18% in Q3 amid AI-fueled component shortages - SDxCentral",
+  "text": "Campus switch prices surge 18% in Q3 amid AI-fueled component shortages SDxCentral",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0xabHdabkY3cjRVd3hFVFFpUXZkQ0l3T1MtRmc3WHJXSS1iR0h1eUFGZEpqNXd0ZTZlLWpBS3pLdkpTUXhRN1JqcmdUMGtGQlFLc3ZyYVZRR2x4X3FET3lWZFc3THBMa21pY1QybUJMMnJ6LXFBLTFVSkxWbTYyNVUwSEdYelAtd2M0em93NlE3VG1UelhSLXFMLVFFcmdwWWJndUNB?oc=5",
+  "ts": 1796224916,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.783
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "America is running out of Uncrustables as demand surges: Here's what the possible shortage means for shopp - The Economic Times",
+  "text": "America is running out of Uncrustables as demand surges: Here's what the possible shortage means for shopp The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbmpNSlBtWGpibGhaNUQxUUlHZm93OUFDQlo4TURGTU1nMVIzWGZZRUFheHFPTklNVDBpaTVLVWR0SlAyU2NncnhfNHVfS3hPVWs1MHJBdldDSE1lX2ZhMW5mUnRRSGwxdHI2cDU3ZjZpQ18weFdnU3pYaUE4NlpYdXd3elpWVHlLREkxa0NzSlAta1FfdkxkcFZZUDRDNlBCUzIwdVpBdm5iQlJPbEhLMXlIUi1ZSmwxZmNfM1NILUtSUy1PdzZPRUVlYmE4cWs5UjJiaHRaa3IwQ2F0QUlGYVZrbkpLMGhBRkNmc1JsVEVpQTRpNjJxMS1KZE13YlHSAYQCQVVfeXFMT2pBbi1fYlFrOFIxdzFrU0dORnNLNFZKaExPRUdZQnpNcWliWWtDSDdyeG4zbUZfM1ZBaTZ4ZE0xazBmYTdvRzBNRm5rTG1ReGt0SU1HQTF2SGYwT25hQmlkNWlzT1NWX1UteDZ3TTlnenR0dW9XYkx3VDJWNDFOYmxVZms4QTNRNFZadC03LW0zZlFPZ01WWllhcWhnemVHSV8tcGI3SFBaUWlwNG83NFVCQkhHOTNRbGowVXlXVXc5Mzk2NnBveWtnSnFUbVJMOExyV2h5SEVTMGhaY18xa2JqR0tHUy1FTlp4OTFEejRENktuelZkeG92eXZQVXNQbFRySXE?oc=5",
+  "ts": 1796224379,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.778
+ },
+ {
+  "source": "hn",
+  "origin": "hn/comment",
+  "title": "Objections to \"AI\"",
+  "text": "I would pay extra for not having the churn that comes from AI. My bank has changed their web ui twice this year, and both iterations are less pleasant than their old 2010-feeling site, with essential information hidden. I've taken to showing up in person, which is a pain.",
+  "url": "https://news.ycombinator.com/item?id=50729922",
+  "ts": 1796223865,
+  "engagement": 0,
+  "label": "comment",
+  "pain": [
+   "i would pay"
+  ],
+  "score": 4.774
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Uncrustables shortage possible after surge in demand - CBS News",
+  "text": "Uncrustables shortage possible after surge in demand CBS News",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTTdHa1NQel9ZdXMxOGt6WHN0Z29yR3JFbXNGT3hSUm5tWDczMWtUcENQQkpLSHNReUk4ZmpBcWlpX19hNUpFM2pkZUxMMGgxamNvTWRPM1Y2bHJVUUs0OU5WUlZ4QWIzSEtxSkdXTmhnM05paXFaZm1zdnprTFAzM1hfVE9FcWFCYVcxTkFiR3lDWnVENFE?oc=5",
+  "ts": 1796186700,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.43
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Uncrustables on the brink of shortages as factories reach maximum capacity - New York Post",
+  "text": "Uncrustables on the brink of shortages as factories reach maximum capacity New York Post",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOTRISXF3NzZXN0lqRUNhSnhaN1dKbnV3TENWNDQ5Qzk3NzhWQWdaUXVxdWhJNlNRT01OQjlGSFlUMHpGRkR4RXl0cmtEdmp2RzJtNklZbXZOdG02cXJrWTRWTVZYS0FlNl9mS3R6M2k0QlBNdHhRU1JHYTU3UDJnRmk5dWs3SlVNemRENXV1VHFTOERyaXpLVURBeFRLM2ZYOGNXR21LUTJYREJOa3FPYVU0blo?oc=5",
+  "ts": 1796168520,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.261
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "NSA advises immediate transition to post-quantum cryptography",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50730738",
+  "ts": 1796226747,
+  "engagement": 2790,
+  "label": "1282 pts · 754 comments",
+  "pain": [],
+  "score": 9.07
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Don't Trust People Who Talk Like This",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50728302",
+  "ts": 1796215043,
+  "engagement": 1612,
+  "label": "840 pts · 386 comments",
+  "pain": [],
+  "score": 8.39
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50730556",
+  "ts": 1796226111,
+  "engagement": 1331,
+  "label": "197 pts · 567 comments",
+  "pain": [],
+  "score": 8.293
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The end of freelance web development",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50732864",
+  "ts": 1796234441,
+  "engagement": 627,
+  "label": "219 pts · 204 comments",
+  "pain": [],
+  "score": 7.587
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50726701",
+  "ts": 1796200883,
+  "engagement": 768,
+  "label": "552 pts · 108 comments",
+  "pain": [],
+  "score": 7.487
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "What to Make of the NSA Advisory",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50734452",
+  "ts": 1796239481,
+  "engagement": 438,
+  "label": "264 pts · 87 comments",
+  "pain": [],
+  "score": 7.26
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Apple honors Warren Buffett on their homepage",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50732263",
+  "ts": 1796232077,
+  "engagement": 400,
+  "label": "246 pts · 77 comments",
+  "pain": [],
+  "score": 7.097
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Anthropic and OpenAI should release their secret internal models",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50735572",
+  "ts": 1796243334,
+  "engagement": 330,
+  "label": "200 pts · 65 comments",
+  "pain": [],
+  "score": 7.002
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Fortnite is now available on Linux through Proton",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50732593",
+  "ts": 1796233345,
+  "engagement": 313,
+  "label": "155 pts · 79 comments",
+  "pain": [],
+  "score": 6.854
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50733552",
+  "ts": 1796236715,
+  "engagement": 249,
+  "label": "123 pts · 63 comments",
+  "pain": [],
+  "score": 6.648
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Who is hiring? (December 2026)",
+  "text": "Please state the location and include REMOTE for remote work, REMOTE (US) or similar if the country is restricted, and ONSITE when remote work is not an option. Please only post if you personally are part of the hiring company—no recruiting firms or job boards. One post per company. If it isn't a household name, explain what your company does. Please only post if you are actively filling a position and are committed to replying to applicants. Commenters: please don't reply to job posts to complain about something. It's off topic here. Readers: please only email if you are personally interested in the job. Searchers: try https://gethnjobs.com/ , https://hnwork.app , https://dheerajck.github.io/hnwhoishiring/ , http://nchelluri.github.io/hnjobs/ , https://hnjobs.emilburzo.com . Don't miss this other fine thread: Who wants to be hired? https://news.ycombinator.com/item?id=50716605",
+  "url": "https://news.ycombinator.com/item?id=50716606",
+  "ts": 1796140900,
+  "engagement": 505,
+  "label": "133 pts · 186 comments",
+  "pain": [],
+  "score": 6.495
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How to justify your freelance price",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=6xWltC83Yog",
+  "ts": 1796149266,
+  "engagement": 8336,
+  "label": "285,170 views · 45 comments",
+  "pain": [],
+  "score": 6.357
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Subminute CI",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50732761",
+  "ts": 1796234046,
+  "engagement": 189,
+  "label": "105 pts · 42 comments",
+  "pain": [],
+  "score": 6.337
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Truss: A programming language optimized for agent-written software",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50733838",
+  "ts": 1796237495,
+  "engagement": 163,
+  "label": "69 pts · 47 comments",
+  "pain": [],
+  "score": 6.215
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Zig gets improved float parser/formatter",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50733624",
+  "ts": 1796236941,
+  "engagement": 160,
+  "label": "114 pts · 23 comments",
+  "pain": [],
+  "score": 6.191
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "AI adoption is an org design problem",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50733215",
+  "ts": 1796235752,
+  "engagement": 146,
+  "label": "70 pts · 38 comments",
+  "pain": [],
+  "score": 6.085
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Great Business Idea. #business #business growth #businessideas #funnyvideo #comedyshorts #shortsfeed",
+  "text": "Business idea is awesome, wait end and enjoy the business video.",
+  "url": "https://www.youtube.com/watch?v=VCcOGyCT6pg",
+  "ts": 1796224528,
+  "engagement": 2049,
+  "label": "140,557 views · 4 comments",
+  "pain": [],
+  "score": 6.079
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Finding faster quantum algorithms with agents and formal verification",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50731215",
+  "ts": 1796228423,
+  "engagement": 114,
+  "label": "78 pts · 18 comments",
+  "pain": [],
+  "score": 5.762
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "This Unique Grape Soap Business Could Be India's Next Big Small Business Idea.",
+  "text": "🍇 What if you could turn ordinary soap into beautiful grapes and build a unique business around it? This is one of the most creative and unique small business ideas! A woman started making handmade soaps that look exactly like real grapes and gradually turned this creative idea into a full-time business. This unique business idea of making grape-shaped soaps could help you earn profits right fro",
+  "url": "https://www.youtube.com/watch?v=1IGsV0Ecrd8",
+  "ts": 1796189474,
+  "engagement": 2010,
+  "label": "180,381 views · 207 comments",
+  "pain": [],
+  "score": 5.741
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+  "text": "In September of 2021, my father told me he was struggling to open PDFs. As part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software, and we could not find any PDF viewer that would render them at more than a few frames per second. I thought that if we simply converted those paths into triangles the GPU could just blast through them. Today, after more than 5 years and 3 iterations in 3 different languages, I would like to share with you the 3rd iteration of my PDF viewer: Named \"Pryzmera\", I wrote it by hand with the goal to render those CAD PDFs at interactive frame rates, and with the intention to make every feature as fast as I could possibly imagine it to be. When Pryzmera opens a document, it first starts by interpreting each page. As a page is interpreted, it generates small clipping & tessellation jobs that run in parallel. Clipping & tessellation is performed by Pryzmera's own tessellator and produces the initial geometry for the page. This geometry is then collected and jointly optimized to produce a final GPU representation that mostly consists of colored/textured triangles. The representation is completely static, which in turn makes rendering performance (FPS) almost static, even when the view changes (e.g. panning/zooming/rotating). Once the representation is uploaded to the GPU, rendering a page typically requires only 3-4 draw calls. On my machine (GTX1080/i7-5820k), Pryzmera can render my father's CAD PDFs at hundreds (and sometimes thousands) of frames per second. Compared to Adobe Acrobat: - Loading is about 2-10x faster (depending on how Acrobat is feeling on the day) - Rendering is about 1200-5700x faster (depending on Pryzmera's graphics settings) - Text search is about 100x faster (although it's hard to measure Acrobat's performance here) - And this trend continues... If you would like to test the performance yourself, you can press F8 to bring up the render stats, including FPS and VRAM usage breakdown; You can try this stress-test file I made that is rather representative of the PDFs generated by CAD software: https://pryzmera.com/stress_test.pdf And if you are curious about any of the technical details, or anything else, ask away!",
+  "url": "https://news.ycombinator.com/item?id=50730306",
+  "ts": 1796225235,
+  "engagement": 112,
+  "label": "64 pts · 24 comments",
+  "pain": [],
+  "score": 5.714
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Know the right schemes, explore the benefits, #BusinessOpportunities",
+  "text": "Want to turn your business idea into reality? 🚀 The Government of India offers several schemes to support entrepreneurs with financial assistance, business loans, subsidies, and startup opportunities. Know the right schemes, explore the benefits, and take your first step towards building a successful business! Your idea deserves an opportunity. 💡 #GovernmentSchemes #Entrepreneurship #BusinessS",
+  "url": "https://www.youtube.com/watch?v=h7KSZS83UdA",
+  "ts": 1796144229,
+  "engagement": 3210,
+  "label": "58,938 views · 11 comments",
+  "pain": [],
+  "score": 5.647
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "घर के कमरे से शुरू करें पूरे जिले का Business | Small Business Idea 2027 #business #shorts",
+  "text": "Americo वितरक बनने के अवसर के बारे में जानें और अपने क्षेत्र में एक सफल व्यापार शुरू करें। इस वीडियो में हमने पूरे जिले के लिए डीलरशिप लेने की पूरी प्रक्रिया को विस्तार से समझाया है। इस वीडियो में हमने अमेरिको ब्रांड के उत्पादों के साथ जुड़ने के फायदों को करीब से दिखाया है। यदि आप एक नया बिजनेस अवसर तलाश रहे हैं, तो यह जानकारी आपके लिए बहुत उपयोगी हो सकती है। हमने वितरक बनने के लिए आवश्यक शर्तों",
+  "url": "https://www.youtube.com/watch?v=mimTAzIwuEc",
+  "ts": 1796190104,
+  "engagement": 1687,
+  "label": "68,486 views · 19 comments",
+  "pain": [],
+  "score": 5.625
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50730725",
+  "ts": 1796226679,
+  "engagement": 97,
+  "label": "77 pts · 10 comments",
+  "pain": [],
+  "score": 5.579
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "I Tested Synthesia Syren: Can AI Make a Full Business Video?",
+  "text": "From November 23rd to December 6th, new subscribers get up to 75% off their first month on select Synthesia Pro and Team monthly plans: https://www.synthesia.io/features/ai-video-generator?utm_source=youtube&utm_medium=creator&utm_campaign=syren&utm_content=aivsterradedicated Can Synthesia Syren, an AI video generator for business, turn a simple brief into a complete, professional product announc",
+  "url": "https://www.youtube.com/watch?v=fAH9vt2_GcA",
+  "ts": 1796160798,
+  "engagement": 2330,
+  "label": "10,818 views · 237 comments",
+  "pain": [],
+  "score": 5.578
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Saas's Idea Changed Bahu's Life! 😍 Egg Business Success Story ❤️ #Shorts",
+  "text": "A loving saas gives her bahu a wonderful idea to start an egg business! 🥚🐔 The bahu and her husband trust her advice and work hard together. Slowly, their small business changes their lives and brings happiness to the whole family. ❤️ A beautiful Indian village story about family support, smart ideas, hard work and the special love between saas and bahu. 🌿🏡 Watch till the end and enjoy this hear",
+  "url": "https://www.youtube.com/watch?v=5InwZGYX6uU",
+  "ts": 1796194525,
+  "engagement": 1333,
+  "label": "44,831 views · 0 comments",
+  "pain": [],
+  "score": 5.502
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "NPM crossed 1T monthly downloads in September",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50733695",
+  "ts": 1796237129,
+  "engagement": 79,
+  "label": "39 pts · 20 comments",
+  "pain": [],
+  "score": 5.464
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50736464",
+  "ts": 1796246760,
+  "engagement": 68,
+  "label": "60 pts · 4 comments",
+  "pain": [],
+  "score": 5.399
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "how to earn money online 2027 | paise kamane wala app | complete information in hindi",
+  "text": "how to earn money online 2027 | paise kamane wala app | complete information in hindi Promo Code - 1X70P About This Video :- Iss video me online paise kamane ke options ke baare me sirf educational aur informational jankari di gayi hai. Yahan bataya gaya hai ki kaise different platforms skills, tasks ya services ke through kaam karte hai. Online earning options me risk hota hai aur koi bhi incom",
+  "url": "https://www.youtube.com/watch?v=KcnI2nTuKbU",
+  "ts": 1796203337,
+  "engagement": 1018,
+  "label": "1,256 views · 303 comments",
+  "pain": [],
+  "score": 5.397
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "how to earn 1 lakh per month | how to earn money online | risks, safety & awareness guide in hindi",
+  "text": "how to earn 1 lakh per month | how to earn money online | risks, safety & awareness guide in hindi Promo Code - 1X70P About This Video :- Iss video me 1 lakh per month earn karne ke realistic aur practical tarike simple Hinglish me explain kiye gaye hain. Yeh content kisi bhi shortcut ya guaranteed income ka claim nahi karta, balki skills, consistency aur smart work par focus karta hai. Online a",
+  "url": "https://www.youtube.com/watch?v=fIt87sdyKL4",
+  "ts": 1796200515,
+  "engagement": 998,
+  "label": "1,237 views · 298 comments",
+  "pain": [],
+  "score": 5.357
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "OpenSSH Post-Quantum Cryptography",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50734745",
+  "ts": 1796240552,
+  "engagement": 65,
+  "label": "55 pts · 5 comments",
+  "pain": [],
+  "score": 5.295
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "副業を始めました。",
+  "text": "私の始めた副業のリンクはコチラ↓ ●けーちゃんおじさん絵文字 https://line.me/S/emoji/?id=6a9e6e9b3ceb2e3fb405fb55 ●けーちゃんおじさんスタンプ https://line.me/S/sticker/36211945 ●けーちゃん絵文字 https://line.me/S/emoji/?id=6a9e5ebac4de686d0913730c ●けーちゃんスタンプ https://line.me/S/sticker/36177751 ●けーちゃんのInstagram https://www.instagram.com/keichan_car/ ●けーちゃん2ndチャンネル https://youtube.com/@keichannel2nd",
+  "url": "https://www.youtube.com/watch?v=w-GI-wj6i4w",
+  "ts": 1796205622,
+  "engagement": 724,
+  "label": "16,505 views · 50 comments",
+  "pain": [],
+  "score": 5.181
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "AI Will Take Your Job | AI LayOff Trap",
+  "text": "AI layoffs can cut costs for one company. But if AI keeps replacing jobs across an entire economy, who will have the salary to buy what those companies sell? In this Hindi business explainer, Sahil Khanna breaks down The AI Layoff Trap using a fictional town called Kamaipur. Four businesses can each save money by automating jobs. But the people they lay off are also the customers who keep those b",
+  "url": "https://www.youtube.com/watch?v=3zZ4nfL6QHU",
+  "ts": 1796218654,
+  "engagement": 605,
+  "label": "20,479 views · 48 comments",
+  "pain": [],
+  "score": 5.177
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Should kids today learn programming or jump to directing agents",
+  "text": "Asking as a parent. Is it still important to have kids go through the basics of putting together code by hand or is it time to let them work with an agent to go through the lifecycle of design, build and test. In 10 years it seems like very very few people will be touching actual code (much like very few people touch assembly today) and I am now wondering if its adequate for the child to understand the overall concepts like looping , conditionals etc. and then skip to using codex / claude write the actual code. --- Made an edit to clarify the comparison between a logical understanding of how things work vs being able to actually create that thing. The best analogy i can think of is writing an algorithm in pseudo code vs actual functioning code that they compile and execute",
+  "url": "https://news.ycombinator.com/item?id=50734479",
+  "ts": 1796239567,
+  "engagement": 58,
+  "label": "14 pts · 22 comments",
+  "pain": [],
+  "score": 5.169
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "“YOUR HOME… AN ICE CREAM FACTORY?! 😱🍦 Make Popsicle and Kulfi Ice Cream Machine at Home!”",
+  "text": "🏠 **YOUR HOME… AN ICE CREAM FACTORY?! 🍦😱** What if your home could become your own mini ice cream factory? With the right ice cream machines, you can make delicious ice creams and explore exciting home-based business opportunities! 🍦 Make delicious ice creams 🏠 Start an ice cream business from home 💰 Turn your passion into a business 🚀 Create your own ice cream brand! Who said you need a",
+  "url": "https://www.youtube.com/watch?v=XNkINgKg6W4",
+  "ts": 1796175002,
+  "engagement": 902,
+  "label": "21,010 views · 7 comments",
+  "pain": [],
+  "score": 5.05
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Why Invest in IKidz Preschool Franchise? | Preschool Business Opportunity in India #Shorts",
+  "text": "Why invest in an IKidz Preschool Franchise? Discover why investing in an IKidz Preschool Franchise could be your next business move, with brand support, structured learning programmes and guidance to help you establish your preschool. Turn your entrepreneurial dream into reality with IKidz! 🚀 Explore Franchise Opportunities: https://ikidzschools.com/preschool-franchise-opportunity/ #IKidz #IKidz",
+  "url": "https://www.youtube.com/watch?v=i__yd5EzQv0",
+  "ts": 1796175935,
+  "engagement": 821,
+  "label": "69,106 views · 0 comments",
+  "pain": [],
+  "score": 4.994
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Ranveer Singh And Aman Gupta's H.I.M Reality | Indian Celebrity Brands Part 3 #shorts",
+  "text": "Enquiry - wegrowtogetherpr@gmail.com Ranveer Singh and Aman Gupta just launched H.I.M (Handsome Indian Man), a men's grooming brand. The branding suits Ranveer's loud image, but the real test starts now. **The Launch** Most celebrity skincare brands charge ₹1,200 to ₹3,500. H.I.M's 8 products are priced at ₹299 to ₹899. On Day 1 it went live on Amazon and Blinkit, and Ranveer's page alone got 86",
+  "url": "https://www.youtube.com/watch?v=IVSEMD0L2m4",
+  "ts": 1796209222,
+  "engagement": 480,
+  "label": "45,842 views · 22 comments",
+  "pain": [],
+  "score": 4.93
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "I Scaled My 3D Printing Business at 17",
+  "text": "Want to learn how to monetize your 3D printer?https://www.skool.com/theinnerlayer Part 2 Coming Soon subscribe :)",
+  "url": "https://www.youtube.com/watch?v=shuvyeoSS-o",
+  "ts": 1796160297,
+  "engagement": 793,
+  "label": "24,824 views · 69 comments",
+  "pain": [],
+  "score": 4.825
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Genius Business Idea With Whole Watermelon Juice",
+  "text": "Genius Business Idea With Whole Watermelon Juice 🪭info Watermelon Juice 🔭 Address Malacca, Malaysia 💸 Price RM 15/$ 3.70 USD",
+  "url": "https://www.youtube.com/watch?v=9x06QpzyZA0",
+  "ts": 1796184025,
+  "engagement": 571,
+  "label": "22,895 views · 1 comments",
+  "pain": [],
+  "score": 4.817
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Brownies Coklat Lumer Rp5.000, Ide Jualan Manis yang Bikin Nagih!",
+  "text": "Siapa yang nggak tergoda dengan brownies coklat lumer? 🍫😍 Coklatnya melimpah, lembut, dan ditambah taburan coklat serut di atasnya. Cocok banget buat ide jualan rumahan dengan harga Rp5.000 saja. Bisa jadi peluang usaha yang menarik untuk menambah penghasilan. Yuk, siapa yang mau coba bikin? Jangan lupa like dan share ya! ❤️ #BrowniesCoklat #BrowniesLumer #IdeJualan #JajananKekinian #JualanRumaha",
+  "url": "https://www.youtube.com/watch?v=SW8ByDIqFeY",
+  "ts": 1796194071,
+  "engagement": 495,
+  "label": "18,521 views · 2 comments",
+  "pain": [],
+  "score": 4.811
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "AI Ki Marketing",
+  "text": "Will AI replace jobs or create new opportunities? What skills should students learn in the age of AI? Are we really training Artificial Intelligence? Or is AI slowly learning how to train us? Can Artificial Intelligence become someone's life partner? And how much of our personal lives are we unknowingly giving away to Artificial Intelligence? In this Telugu Podcast of @akshaypabba, we sit down w",
+  "url": "https://www.youtube.com/watch?v=0ARD1Lo8xW8",
+  "ts": 1796184008,
+  "engagement": 547,
+  "label": "23,530 views · 2 comments",
+  "pain": [],
+  "score": 4.787
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
+  "text": "Reserve Bank of India had framed a scheme effective April 1, 1999, requiring banks and notified All India Financial Institutions to report details of wilful defaulters. Representations have been received from banks highlighting the operational challenges in reviewing a large number of loan accounts for wilful default under the current instructions. Accordingly, a review of the extant directions on Treatment of Wilful Defaulters and Large Defaulters has been undertaken. Based on the review, Reserve Bank of India has today issued the ' Draft Reserve Bank of India (Commercial Banks - Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026 ' for public comments. 2. The extant threshold of ₹25 lakh for classification of a borrower as wilful defaulter has remained unchanged since 1999. Further, data indicates that wilful defaulters with outstanding amounts below ₹50 lakh constitute about 30 per cent of total cases by number but account for only about 0.6 per cent of the total outstanding liabilities of willful defaulters. Taking this into account, along with the operational challenges faced by banks, the draft Directions propose to raise the threshold for classification and reporting of wilful defaulters from ₹25 lakh to ₹50 lakh prospectively, with effect from April 1, 2027. 3. The draft Directions also aim to streamline the process of identification of wilful defaulters to make it operationally efficient, while preserving the principles of natural justice. The main changes proposed in the draft Directions are as follows: The Board of the Regulated Entity (RE) to establish a framework for identification, classification, monitoring and prevention of wilful default; The existing two-stage process involving Identification Committee and Review Committee will be replaced with a one stage process involving a Competent Authority designated under the RE's Board-approved policy, with suitable safeguards to ensure the principles of natural justice; A Special Committee of the Board will review material cases of wilful default; and 4. The draft Directions applicable to all Commercial Banks is being issued for public consultation / feedback. Upon examination of the feedback received, final Directions, repealing the extant directions, will be issued separately for other category of REs 1 , on the lines of the RE-wise Directions issued on November 28, 2025. 5. Comments / feedback on the draft Directions may be submitted by the REs and other stakeholders / members of public on or before December 28, 2026 through the following channels: the ' Connect 2 Regulate ' section on the Reserve Bank's Website; or by e-mail with the subject line 'Feedback on Draft Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026'. (Brij Raj) Chief General Manager Press Release: 2026-2027/1629 1 Small Finance Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, Rural Co-operative Banks, All India Financial Institutions, Non-banking financial companies and Asset Reconstruction Companies.",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+  "ts": 1796248368,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.6
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+  "text": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026 . 2. The comments / feedback on the draft Amendment Directions are invited from the NBFCs/HFCs, members of public and other stakeholders till December 24, 2026. The comments / feedback may be submitted through the link under the ‘ Connect 2 Regulate ’ Section available on RBI’s website or may alternatively be forwarded to: The Chief General Manager – in - Charge Department of Regulation (SIG-NBFCs) Reserve Bank of India 12th Floor, Central Office Building Shahid Bhagat Singh Marg, Fort, Mumbai – 400 001 Or by email With the subject line 'Feedback on (full name of the draft Amendment Directions)'. Background and Objective The Reserve Bank has issued Reserve Bank of India (Non-Banking Financial Companies - Acceptance of Public Deposits) Directions, 2025 dated November 28, 2025 stipulating the instructions on deposit acceptance activities of deposit taking NBFCs (NBFCs-D). In case of deposit taking HFCs, similar instructions are stipulated under Chapter VI of the Reserve Bank of India (Housing Finance Companies) Directions, 2025 dated November 28, 2025 . With the overall objective of avoiding customer grievances, it was considered appropriate that instructions related to intimation of maturity of deposits to the depositors and provisions regarding payment of interest on premature repayment of public deposits be reviewed and harmonised. (Brij Raj) Chief General Manager Press Release: 2026-2027/1627",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+  "ts": 1796248368,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates",
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.6
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
+  "text": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026 . The Annual Report covers the activities under the RB-IOS, 2021 as well as major developments during the year in consumer education and protection and the way forward. This year’s report is accompanied by a supplement covering the findings of a ‘Study on Complaint Typologies’ carried out by the Consumer Education and Protection Department of Reserve Bank of India. (Brij Raj) Chief General Manager Press Release: 2026-2027/1626",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
+  "ts": 1796248368,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates",
+   "education"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.6
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Niti bats for updated beneficiary database to boost food security",
+  "text": "NITI Aayog emphasizes the importance of aligning beneficiary databases with demographic shifts for better food security. The organization highlights the need to reduce both exclusion and inclusion errors in food distribution. Digital public infrastructure is suggested as a solution to manage the food subsidy burden effectively. Emerging challenges, including changing dietary patterns, affect India’s food systems considerably.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/niti-bats-for-updated-beneficiary-database-to-boost-food-security/articleshow/136389860.cms",
+  "ts": 1796240652,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages",
+   "real estate & construction"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 7.529
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s rice procurement drops 10%, but Punjab supplies 23% more to government",
+  "text": "Agriculture Ministry data show lower purchases across several major rice-producing States, with procurement particularly weak in southern India.",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rice-procurement-drops-10-but-punjab-supplies-23-more-to-centre/article71768076.ece",
+  "ts": 1796228655,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages",
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.418
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India's retail and MSME loans may more than double to ₹308 lakh crore by FY30: Nomura",
+  "text": "The brokerage projects a compound annual growth rate of 16 per cent in both retail and MSME credit between FY25 and FY30",
+  "url": "https://www.thehindubusinessline.com/money-and-banking/indias-retail-and-msme-loans-may-more-than-double-to-308-lakh-crore-by-fy30-nomura/article71768470.ece",
+  "ts": 1796228452,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fmcg & retail",
+   "fintech & lending",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 7.416
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Driving Development through Reforms, Governance, and Execution: Special Address by Shri Shaktikanta Das",
+  "text": "India is “within striking distance” of 8% GDP growth, with strong domestic demand, services activity and first-half growth of 7.8% and 7.9%, Shaktikanta Das said at the Economic Times India Ascends Summit. He said the next phase of growth will depend on deeper manufacturing and exports, women’s workforce participation, treating AI as core infrastructure, workforce skilling, prudent investment and stronger corporate governance.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/driving-development-through-reforms-governance-and-execution-special-address-by-shri-shaktikanta-das/articleshow/136365378.cms",
+  "ts": 1796200968,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "real estate & construction",
+   "education",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 7.162
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "DHL Supply Chain gears up for India’s growing EV and battery logistics with a Center of Excellence network",
+  "text": "The launch of the EV & Battery Logistics CoE forms part of DHL Group’s commitment to invest around €1 billion in India by 2030 that was announced in November 2025",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/dhl-supply-chain-gears-up-for-indias-growing-ev-and-battery-logistics-with-a-center-of-excellence-network/article71765593.ece",
+  "ts": 1796142997,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility",
+   "logistics"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 6.625
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "RBI proposes to double wilful default threshold to Rs 50 lakh",
+  "text": "The central bank has also proposed replacing the existing two-stage identification process, involving an Identification Committee and a Review Committee, with a single-stage process handled by a Competent Authority designated under a bank's board-approved policy.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-proposes-to-double-wilful-default-threshold-to-rs-50-lakh/articleshow/136390105.cms",
+  "ts": 1796241871,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.34
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Changes to NBFC deposit, early withdrawal rules on the anvil",
+  "text": "The revised directions are proposed to take effect from April 1, 2027. Under the draft directions, NBFCs will be required to obtain maturity instructions when accepting a fresh public deposit or renewing an existing one. Depositors will be allowed to change these instructions at any time during the tenure of the deposit.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/changes-to-nbfc-deposit-early-withdrawal-rules-on-the-anvil/articleshow/136389818.cms",
+  "ts": 1796241498,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.337
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Finance Ministry to monitor KYC issues on time-bound basis, pushes 'One Nation, One KYC' rollout",
+  "text": "The Finance Ministry plans to monitor KYC-related issues on a time-bound basis for improved processes. This initiative supports the vision of 'One Nation, One KYC' for various customers and entities. Simplifying KYC for micro, small, and medium enterprises is also a focus, as well as making it cost-effective for fintechs. The workshop identified immediate priorities including the launch of CKYCRR 2.0 and digital onboarding.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/finance-ministry-to-monitor-kyc-issues-on-time-bound-basis-pushes-one-nation-one-kyc-rollout/articleshow/136384785.cms",
+  "ts": 1796231415,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.244
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Eye on household bills, EMIs: India tunes in to RBI as a delicate balancing act unfolds",
+  "text": "RBI MPC repo rate meeting: This time, the challenge is not just to slow an overheating economy, but also to check supply-driven inflation and stop imported price pressures from spreading. Two possibilities -- either a 25% hike or a 50% one -- are doing the rounds. All eyes are on which option the RBI picks.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/repo-rate-eye-on-household-bills-emis-india-tunes-in-to-rbi-as-a-delicate-balancing-act-unfolds-mpc-reserve-bank-oil-price-rupee-dollar/articleshow/136372123.cms",
+  "ts": 1796213990,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.082
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Faulty router installation triggered US nationwide flight ground stop, FAA chief says",
+  "text": "The November 13 disruption exposed vulnerabilities in the country’s ageing aviation infrastructure and intensified calls for a multibillion-dollar modernisation programme.",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/faulty-router-installation-triggered-us-nationwide-flight-ground-stop-faa-chief-says/article71766923.ece",
+  "ts": 1796163561,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction",
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.615
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Gold prices outlook for December: Will fed rate hikes, US jobs data and $3,500 support level trigger the next move?",
+  "text": "For December, the key question is whether the pressures that drove November's decline begin to ease. If interest-rate expectations moderate and gold holds above $3,500, prices could find a more stable footing.",
+  "url": "https://www.livemint.com/economy/gold-prices-outlook-for-december-will-fed-rate-hikes-us-jobs-data-and-3-500-support-level-trigger-the-next-move-11796142131345.html",
+  "ts": 1796146386,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "jobs & gig work"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.456
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Chennai Port Authority strengthens ease of doing business through enhanced container tracking and logistics transparency",
+  "text": "Inks agreement with Chennai International Terminals, Chennai Container Terminal Pvt Ltd and NICDC Logistics Data for continuation of Logistics Data Bank services at Chennai Port",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/chennai-port-authority-strengthens-ease-of-doing-business-through-enhanced-container-tracking-and-logistics-transparency/article71766093.ece",
+  "ts": 1796142683,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates",
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.422
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Indian consumers may have to pay more for chicken and eggs soon",
+  "text": "Soaring maize, soybean and edible oil costs leave producers with no options but to hike prices and cut production",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-consumers-may-have-to-pay-more-for-chicken-and-eggs-soon/article71765841.ece",
+  "ts": 1796141099,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.407
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026",
+  "text": "RBI/2026-27/312 DoR.AML.REC.No.267/14-01-001/2026-27 November 27, 2026 Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026 The Reserve Bank has issued instructions on ‘Operation of Bank Accounts and Money Mules’ in its Reserve Bank of India (Small Finance Banks – Know Your Customer) Directions, 2025 , where under banks have been directed to undertake diligence measures, monitor the transactions meticulously to identify the accounts, which are operated as Money Mules and take appropriate action. The extant instructions have since been reviewed, and it has been decided to amend the Directions and direct banks by way of a Standard Operating Procedure (SOP) to identify, while protecting genuine customers from inconvenience, highly suspicious transaction / account, including those linked to money mule activity, cyber enabled and other financial frauds, or relating to transactions involving terrorist financing on one’s own behalf or on behalf of another person. It also puts in place a uniform, time-bound procedure for actions to be taken with respect to such transaction / account, including placing debit hold. 2. In exercise of the powers conferred by Section 35A of the Banking Regulation Act,1949, the Reserve Bank, being satisfied that it is necessary and expedient in public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026. (2) These Directions shall come into effect from July 1, 2027, or on such earlier date, as a bank may decide to implement the SOP. 4. These Amendment Directions shall modify the Reserve Bank of India (Small Finance Banks-Know Your Customer) Directions, 2025 (hereinafter referred to as the said Directions) as under: (1) In paragraph 5 of the said Directions, the following definition shall be inserted after clause (vi) of sub-paragraph 5(2), namely:- (via) “Debit Hold” means not allowing any debit from a bank account, or an amount placed under hold. (2) In paragraph 5 of the said Directions, the following definitions shall be inserted after clause (vii) of sub-paragraph 5(2), namely:- “(viia) “Highly Suspicious account” means a money mule account or a bank account used on one’s own behalf, knowingly or unknowingly, to receive, layer or transfer proceeds of an offence specified in the Schedule to the Act, or of a financial fraud, or transactions involving terrorist financing, where the bank in its assessment considers the account as highly suspicious requiring further actions such as placing a debit hold. Explanation: All accounts involving suspicious transaction(s) are not necessarily highly suspicious accounts. It is only those accounts which, (i) given the nature of the suspicious transaction, the bank wishes to place a debit hold on its own accord due to its own assessment that such debit hold would help in preventing further flow of funds/proceeds relating to the transaction, or (ii) an authority competent to place a debit hold directs it so. (viib) “Highly suspicious transaction” means a suspicious transaction, which given the nature of the transaction, the bank wishes to place a debit hold on its own accord due to its own assessment that such debit hold would help in preventing further flow of funds/proceeds relating to the transaction, or (ii) an authority competent to place a debit hold directs it so. (3) In paragraph 5 of the said Directions, the following definition shall be inserted after clause (viii) of sub-paragraph 5(2), namely:- (viiia) “Jurisdictional Police Authority” means the Police Station / Cyber Police Station to which a case is routed through NCRP-CFCFRMS, or, where routing is unavailable under NCRP-CFCFRMS, the station having jurisdiction over the bank’s branch / centre servicing the account. (4) In paragraph 5 of the said Directions, the following definitions shall be inserted after clause (ix) of sub-paragraph 5(2), namely:- (ixa) “Money Mule Account” means an account used on behalf of another person, knowingly or unknowingly, to receive, layer or transfer proceeds of an offence specified in the Schedule to the Act, or of a financial fraud, or relates to transactions involving terrorist financing. (ixb) “NCRP-CFCFRMS” means the National Cybercrime Reporting Portal's Citizen Financial Cyber Fraud Reporting and Management System, managed and operated by Indian Cyber Crime Coordination Centre (I4C) under the Ministry of Home Affairs (MHA). (5) In paragraph 50 of the said Directions, the following shall be inserted after sub-paragraph 50(1), namely:- “(1A) maintain all necessary information with respect to the amounts and accounts put on debit hold, including the date of placing debit hold (on own accord or on directions of an authority competent by law to do so) and its release, reasons for the same, details of correspondence with account holder and the jurisdictional police authority for a period of five years from the date of placing the debit hold;”. (6) Paragraph 68 of the said Directions shall be substituted by the following, namely:- “68. Highly Suspicious Transaction / Account - Standard Operating Procedure (SOP): (1) A bank shall put in place suitable technological and/or other solutions to identify highly suspicious transactions and accounts, based on objective parameters, while mitigating the risk of erroneously identifying genuine transactions / accounts as highly suspicious transaction / account. (2) On identification of a highly suspicious transaction or account, through the technological and/or other solution mentioned above or through its transaction monitoring system or early warning system or under its internal policy or any other means the bank 1 may place a debit hold on such transaction amount or account, as the case may be. The bank’s internal policy shall inter alia, ensure that the debit hold shall be applied based on a high degree of suspicion that the transaction or account (as the case may be), is related to an offence specified in the Schedule to the Act, or of a financial fraud, or terrorist financing, with approval at an appropriately higher level and mechanical application of hold at account level shall be avoided. (3) Upon placing the debit hold, the bank shall promptly notify the account holder, if communicating through digital mode (if mobile number / email address is on record), otherwise by the End of Day (EOD) of the next working day. Such notification shall contain the reasons for placing the debit hold, the process for its removal, the concerned officer’s contact details and seeking explanation / justification on the genuineness of transaction / account to be given by the customer, including documentation, if any, within seven calendar days’ time from the date of debit hold. (4) The bank shall examine the explanation and documentation, if any, received from the account holder, and take a decision promptly and, in any case, not later than seven calendar days from the date of receipt of such explanation, by either (i) removing the debit hold on being satisfied with such explanation; or (ii) continuing the debit hold and reporting to the Jurisdictional Police Authority with reasons. Where bank has not received the explanation from the account holder, within seven calendar days from notifying the account holder, the bank shall continue the debit hold and report to the Jurisdictional Police Authority with reasons. (5) The bank shall promptly notify the account holder of the decision taken by it, i.e., removal of the debit hold, or the continuation of the same, if communicating through digital mode, otherwise by EOD of the next working day. (6) On reporting to the Jurisdictional Police Authority, the bank shall conduct an enhanced due diligence (EDD) of the account. (7) During this process, if there is any direction / instruction (duly issued under the relevant / appropriate statutory provisions) received from the jurisdictional police authority or any other competent authority, including a court or a tribunal empowered by law to issue directions in relation to a bank account, the bank shall ensure compliance to such direction(s). It shall also notify the account holder of its action promptly, if communicating through digital mode, and by EOD of the next working day, otherwise. (8) Where no direction / instruction (duly issued under the relevant / appropriate statutory provisions), specifically requiring continuation of the debit hold is received from the jurisdictional police authority (or any other competent authority), within 30 calendar days from the date of reference such authority, the bank shall remove the debit hold on the 31st day, provided it is satisfied with the EDD. Otherwise, it shall continue the debit hold, and the extant instructions on inoperative accounts provided under the Reserve Bank of India (Small Finance Banks – Responsible Business Conduct) Directions, 2025 shall apply. The Bank shall notify the account holder of the removal of debit hold or its continuation, as the case may be, promptly, if communicating through digital mode, and by EOD of the next working day, otherwise. (9) Grievance Redressal Mechanism: i. The bank shall designate Nodal Officer(s) at appropriate levels (Regional / Zonal / Head Office) for coordination as well as for complaints arising from action taken under this SOP. ii. Nodal Officer details (name, contact number, address, e-mail) shall be displayed prominently on the bank's website and at all branches. iii. Complaints shall be acknowledged on receipt and resolved within 30 calendar days. iv. The bank shall maintain an MIS to log, track and monitor complaints received under this SOP.” (R Sathish) Chief General Manager 1 Bank may review the accounts in which debit hold has already been placed by the banks, if any, before this Standard Operating Procedure (SOP) and shall adhere to the provisions given in SOP suitably to ensure consistency in operationalising the SOP.",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13764&Mode=0",
+  "ts": 1796248369,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Supreme Court rules no entry tax on empty LPG cylinders bought by oil companies",
+  "text": "The Supreme Court ruled that no entry tax can be levied on empty LPG cylinders. This decision overturned a Karnataka High Court ruling that had included LPG cylinders in the tax schedule. The Court accepted arguments from oil marketing companies regarding the nature of LPG cylinders. The ruling emphasized that LPG cylinders are specialized and governed by safety regulations.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/supreme-court-rules-no-entry-tax-on-empty-lpg-cylinders-bought-by-oil-companies/articleshow/136389995.cms",
+  "ts": 1796241202,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.134
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Government prioritises CKYCRR 2.0, easier digital KYC onboarding for NRIs, FPIs",
+  "text": "The Finance Ministry plans to monitor KYC-related issues on a time-bound basis for improved processes. This initiative supports the vision of 'One Nation, One KYC' for various customers and entities. Simplifying KYC for micro, small, and medium enterprises is also a focus, as well as making it cost-effective for fintechs.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/government-prioritises-ckycrr-2-0-easier-digital-kyc-onboarding-for-nris-fpis/articleshow/136389909.cms",
+  "ts": 1796240911,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.131
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Two parties eye stake in SpiceJet, airline tells Govt; officials unconvinced, say sources",
+  "text": "Airline seeks additional funds amid shrinking operations, mounting financial pressures",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/two-parties-eye-stake-in-spicejet-airline-tells-govt-officials-unconvinced/article71770267.ece",
+  "ts": 1796229250,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.024
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Though organic farming potential is good, it needs better infrastructure, says Organic Tattva top officials",
+  "text": "The sector needs market linkages and sustained institutional support as it is gainign momentum, say Rohit Mehrotra, Managing Director, and Kriti Mehrota, Director, of the company",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/though-organic-farming-potential-is-good-it-needs-better-infrastructure-says-organic-tattva-top-officials/article71766234.ece",
+  "ts": 1796226503,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.998
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "India needs to reassess free ration coverage amid falling poverty: NITI Aayog-WFP report",
+  "text": "Experts recommend reassessing the coverage of the National Food Security Act to improve targeting. This reevaluation comes in response to significant declines in poverty levels over the past decade. While some states advocate for expanded NFSA coverage, it is crucial to balance inclusivity with minimizing errors. Additionally, maintaining excessive foodgrain stocks imposes a fiscal burden on the government.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/india-needs-to-reassess-free-ration-coverage-amid-falling-poverty-niti-aayog-wfp-report/articleshow/136381268.cms",
+  "ts": 1796225276,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.987
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Telecom operators seek updates on upgradation of aircraft altimeters that could be affected by 5G networks",
+  "text": "The Ministry had fixed a deadline of December 31, 2027 for the upgradation or retrofitting of radio altimeters in aircraft that could potentially be affected by 5G signals in the mid-frequency range of 3300-3670 megahertz (C band)",
+  "url": "https://www.thehindubusinessline.com/info-tech/telecom-operators-seek-updates-on-upgradation-of-aircraft-altimeters-that-could-be-affected-by-5g-networks/article71768980.ece",
+  "ts": 1796215253,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "telecom & internet"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.894
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Mint Explainer | RBI’s dilemma: 25-bps or 50-bps rate hike?",
+  "text": "India’s economy has surprised on the upside, while inflation remains above the RBI’s comfort zone. That combination could prompt the Monetary Policy Committee to deliver a larger rate hike. The question is whether it would be 25 bps or 50 bps",
+  "url": "https://www.livemint.com/economy/rbi-mpc-repo-rate-hike-interest-rate-hike-inflation-india-gdp-growth-11796196893134.html",
+  "ts": 1796205918,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.807
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Prudent debt management: Average maturity of Centre’s securities rises to 19 years: RBI Dy Guv Jain",
+  "text": "RBI Deputy Governor Rohit Jain has called for stronger market liquidity and collaboration to support India’s expanding domestic debt market.",
+  "url": "https://www.thehindubusinessline.com/money-and-banking/prudent-debt-management-average-maturity-of-centres-securities-rises-to-19-years-rbi-dy-guv-jain/article71768172.ece",
+  "ts": 1796196796,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.723
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 100.949 — -5.17% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796248309,
+  "engagement": 517,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 11.17
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Delhi — PM2.5 daily mean up to 180 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796248309,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 197 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796248309,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 92.99 — -2.02% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796248309,
+  "engagement": 202,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 8.02
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Lucknow — PM2.5 daily mean up to 180 µg/m³ (3 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796248309,
+  "engagement": 3,
+  "label": "3 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 8
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Patna — PM2.5 daily mean up to 171 µg/m³ (3 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796248309,
+  "engagement": 3,
+  "label": "3 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 8
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Ludhiana (Punjab farms) — PM2.5 daily mean up to 178 µg/m³ (3 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796248309,
+  "engagement": 3,
+  "label": "3 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 8
+ }
+]
