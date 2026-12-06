@@ -1,0 +1,1493 @@
+[
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: The Truth About The Amazon Side Hustle",
+  "text": "It's so annoying that ai slop kids books can be published with no issues but the second someone puts the work amazon terminates the account. Like actually it's so messed up.",
+  "url": "https://www.youtube.com/watch?v=l0VOJKVXbjQ&lc=UgxDILT8UFoGcSQ34pl4AaABAg",
+  "ts": 1796490962,
+  "engagement": 250,
+  "label": "244 likes",
+  "pain": [
+   "so annoying"
+  ],
+  "score": 9.789
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Global Economy Under Pressure: Jobs, Growth and AI Chip Shortage | World Business Watch",
+  "text": "A cooling US jobs market, fresh OECD warnings on global growth and an AI-driven memory chip shortage. From household budgets to smartphone prices, the global economy is facing several pressures. #usa #jobmarket #wion About Channel: WION The World is One News examines global issues with in-depth analysis. We provide much more than the news of the day. Our aim is to empower people to explore t",
+  "url": "https://www.youtube.com/watch?v=_e4-79d6NY0",
+  "ts": 1796451478,
+  "engagement": 131,
+  "label": "3,427 views · 0 comments",
+  "pain": [
+   "shortage"
+  ],
+  "score": 7.537
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Is anyone else sick of the relentless push for passkeys?",
+  "text": "Hello HN, Longtime lurker but I'm trying to engage a bit more with the community. While I have a couple of other discussions I'd like to have with you I'll start with the relentless push for passkeys I've observed by services like Google, Facebook, and others. It's gotten so bad you have to be extra careful to navigate dialogs in order not to add them, and they just keep coming. I understand the appeal: passkeys can make sign-ins easier and may be more resistant to phishing than passwords, especially for the common people outside tech. But I’m still hesitant. I'm not sure I fully understand how they work especially when we compare that to a username and password plus two-factor authentication. Why push for the passkey if you already have 2FA enabled? My biggest concern is control and portability. It's usually tied to a device or password manager. If I lose a phone, switch platforms, stop using a particular provider, or lose access to the account that syncs my passkeys, what happens? How easy is it to back them up or move them somewhere else? Last time I checked there was no standard for that and it was up to the providers to actually support that. I don’t want to dismiss passkeys, but I’d like to better understand their trade-offs. But I also don’t want to adopt a sign-in method without knowing how recovery works and whether I can leave a provider without getting locked out. Clear explanations and an easy, non-pressured way to decline would go a long way. For those who use passkeys: how do you manage backups and account recovery? And for those who prefer passwords plus 2FA, what concerns or experiences have shaped your choice?",
+  "url": "https://news.ycombinator.com/item?id=50775547",
+  "ts": 1796490576,
+  "engagement": 16,
+  "label": "10 pts · 3 comments",
+  "pain": [
+   "how do you manage"
+  ],
+  "score": 7.46
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: Detective Calls About Stolen $45,000 — Her \"Hands-Off\" Side Hustle Crumbles",
+  "text": "I had the same scam call me. Had all my real information, my name, where I banked, where I last purchased. Said something about fraud and my bank. So, I said \"ok thanks for the info. I'll call the bank\" bc I know to always hang up and call THEM from a verified customer service line. The guy on the phone was so frustrated that I wasn't all stressed out and falling for the scam. He started yelling that I don't understand what's happening. I hung up and called the bank. Of course the bank did not make that call. I wasn't upset or flustered bc I was thinking if they already have all my info why am I gonna panic. Just took my time to verify and think about it. If they could get money without me they would have already so I'm not going to worry about them having all my info bc clearly it's not enough for them to get money from my account bc they had to try to scam me.",
+  "url": "https://www.youtube.com/watch?v=LGeFw6Z-zy4&lc=UgwAF8Re84cyiOTCNMt4AaABAg",
+  "ts": 1796507960,
+  "engagement": 12,
+  "label": "9 likes",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 7.118
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Browser After Arc",
+  "text": "I’m using YAB at the moment and it’s buggy/slow and albeit frustrating, comes closest to Arc. Has anyone who really got on with Arc found a better option?",
+  "url": "https://news.ycombinator.com/item?id=50777453",
+  "ts": 1796502286,
+  "engagement": 10,
+  "label": "4 pts · 3 comments",
+  "pain": [
+   "frustrating"
+  ],
+  "score": 7.114
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: The Truth About The Amazon Side Hustle",
+  "text": "I hate people who use AI to skip out on actual work. It's a tool to help not a replacement",
+  "url": "https://www.youtube.com/watch?v=l0VOJKVXbjQ&lc=UgxpqxWwE8JvxdF6THN4AaABAg",
+  "ts": 1796508059,
+  "engagement": 8,
+  "label": "8 likes",
+  "pain": [
+   "i hate"
+  ],
+  "score": 6.768
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Is it just me or are you also being asked by YouTube to verify your age?",
+  "text": "Some videos from YouTube channels that didn't have this i.e. a week ago end up with a YouTube banner asking me to \"Verify my age\" by sharing a photo ID, face photo, or credit card information. is this something new? Have I just been unlucky to trigger some additional scrutiny from Google?",
+  "url": "https://news.ycombinator.com/item?id=50778646",
+  "ts": 1796510200,
+  "engagement": 4,
+  "label": "2 pts · 1 comments",
+  "pain": [
+   "is it just me"
+  ],
+  "score": 6.366
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Catpad – cat that purrs via trackpad for ADHD brains",
+  "text": "I hate context switches while working with agents. So I built a Mac app that puts a cat in the Mac notch that you can pet and feel it purr through the trackpad vibration. For ADHD brains like mine, it works as a fidget that helps focus and reduce context switching, especially when working with multiple agents. The default cat is free, but I also made 10,000 unique paid cats waiting to be \"adopted\": https://getcatpad.com/wall Would love to hear your thoughts and feedback!",
+  "url": "https://news.ycombinator.com/item?id=50775326",
+  "ts": 1796489344,
+  "engagement": 3,
+  "label": "3 pts · 0 comments",
+  "pain": [
+   "i hate"
+  ],
+  "score": 5.94
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: The next step after the commercialization of a technology?",
+  "text": "Hi everyone, I'm the founder of a software startup from Taiwan. The reason I started this company was simply that I thought this wasn't that difficult, so why did everyone say it couldn't be done? I quit my job on impulse and started developing it. I never expected things to be much more complicated than I originally thought. Now I'm having a lot of trouble commercializing the technology, and I hope to ask for advice from experienced people, founders, and investment professionals here. Over the past few years since I quit my job, I've developed a large-scale stateful distributed runtime engine. It allows developers to write business logic as if they were writing a single-machine program, while the runtime layer handles distributed scheduling and execution. The original goal was to allow small game development teams to build large-scale online games without understanding distributed systems or backend operations. But after finishing the development, I realized that small teams simply didn't want to build such games. After finally finding some large enterprises through personal connections to conduct PoCs, we passed their performance requirements, but they ultimately decided to develop their own solutions because of operational risks and long-term maintenance considerations. This forced me to rethink the direction of the product. Recently, I've seen many products developed by startups face backend scaling problems when going from 1 to 100, while other developers use AI to quickly launch similar competing products. This made me wonder whether our ability to \"write business logic as if writing a single-machine program, while the runtime layer handles distributed scheduling and execution\" could be used to solve this problem. For more details, you can refer to the fifth version of the early access website I made. If the direction is right, I'll make further changes based on everyone's advice, so just take a look. There's no need to actually sign up: https://www.syndream.dev/ Right now, I'm not sure whether this is a real market pain point or just something I imagined. So I hope everyone can give me some advice and save an engineer who accidentally wandered into the startup jungle. After all, in the age of AI, if I don't succeed, I guess I'll have to change careers and become a plumber... Orz I'd sincerely like to ask everyone: 1. Based on your experience and what you've actually seen, is this a real pain point? 2. Based on my technology, are there any other markets I've overlooked? 3. Do you have any other advice for a dumb engineer like me who started a company without thinking things through? I hope everyone can give me some advice. Thank you!",
+  "url": "https://news.ycombinator.com/item?id=50775020",
+  "ts": 1796487626,
+  "engagement": 2,
+  "label": "2 pts · 0 comments",
+  "pain": [
+   "pain point"
+  ],
+  "score": 5.624
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: Detective Calls About Stolen $45,000 — Her \"Hands-Off\" Side Hustle Crumbles",
+  "text": "I don’t believe “Gabrielle” didn’t know this was a fraud situation. I hate thieves that take other peoples money because they want it, total selfishness. Lock her a*s up! 😡",
+  "url": "https://www.youtube.com/watch?v=LGeFw6Z-zy4&lc=UgxQc06r_qkhOK9f2wx4AaABAg",
+  "ts": 1796506326,
+  "engagement": 1,
+  "label": "1 likes",
+  "pain": [
+   "i hate"
+  ],
+  "score": 5.315
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Volvo Rear Auto Brake Lawsuit Dismissed, Appealed - Car Complaints",
+  "text": "Volvo Rear Auto Brake Lawsuit Dismissed, Appealed Car Complaints",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN0xHVWN6b2JZdXJ5bUxoS2VjZkgxc3ZxWVU5VnBFY0c5VVUzcjE2NWM4a2NwZnpLYmpla3pqT3FSclVSY3VWQngxMnZrdGxsLVNjOUFjZHo0OWFOa3MtTjU2NWZyTTB0d1JCYzBOVDdzVE55VzBHMzNtSkNVc2FHM0E1QzlqOHdpTzktdGJjcjMyZnlRVUJhZ2Zn?oc=5",
+  "ts": 1796531548,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.886
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: How to Make Animated Money & Business Explainer Videos with AI (No Editing Skills)",
+  "text": "Kindly 4k videos Free banwanay ke liey koi tool btaen ya koi details me video bnaen",
+  "url": "https://www.youtube.com/watch?v=1ZnmfzWf9Bk&lc=UgzBA_J9MAOCBwltIod4AaABAg",
+  "ts": 1796529036,
+  "engagement": 0,
+  "label": "0 likes",
+  "pain": [
+   "koi tool"
+  ],
+  "score": 4.863
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Online shopping complaints reach 19.87 lakh in 5 years: Rise 128% from 2.24 lakh in 2021 to 5.11 lakh in 20... - Bhaskar English",
+  "text": "Online shopping complaints reach 19.87 lakh in 5 years: Rise 128% from 2.24 lakh in 2021 to 5.11 lakh in 20... Bhaskar English",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NDYzFIc1lkdEw5Ulltc25GeFhrMko5SnZWS21hYjdoV1dQaTk5ak4tVzJ3V1ctODliSkZaTk0yUjRjdTVnNDc3ejFOMTFJUm9ocTMtajJkT3VLS0FJVmp3S2RpbU1iTlp0N0Q5cTZMVlNESXo0RXllV2VlX1hrT0ItdDBqaHB6TldfUTQxZ2RORlJ1V2hVQ2RBWktualNhRXZXMzB6Y1ZrbWpmdVhobdIBtgFBVV95cUxOaUpBdEZGQzNOMW5TeUJsdV8zMTkxNkppMkJyaEpuSXg5dmg4Z1lWQ0JsUWRQUGtCSUlVNi1ycVJLaHhnanVEYWFkQUFPd0lOSWt3dVdaTFBBQ1dRWkdzdFpJcnA2LTlGbW9HTTR3VVRxRWU5Q1pJZHJvUWV0Rk43WWlxRTVrVTZrUGNtUHF5ellEUWVnRTE2N0VnWTdYLXZsLVVVT2lUYXBQTG5nUkZxUjgydTJTQQ?oc=5",
+  "ts": 1796519013,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.77
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: The Truth About The Amazon Side Hustle",
+  "text": "My teacher is trying to publish a children's book and Amazon randomly took down her account without much of a reason. Its really frustrating because she is such a kind person and is really passionate about the books she's making.",
+  "url": "https://www.youtube.com/watch?v=l0VOJKVXbjQ&lc=UgxO3nuCtOG-5ceGa5d4AaABAg",
+  "ts": 1796512630,
+  "engagement": 0,
+  "label": "0 likes",
+  "pain": [
+   "frustrating"
+  ],
+  "score": 4.711
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "5 Of The Biggest Customer Complaints About Smart Fridges - Tasting Table",
+  "text": "5 Of The Biggest Customer Complaints About Smart Fridges Tasting Table",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQdFdZZ3gzZXVkUXZkRmgxVUZKaHU3UDk2WERQM2pwVlVMWUlJRkpwMmhWSWVWQW1Sc05vaXFlSHM0WjR1bm9XZ3lDdWtmNEJYX2RWa29oNENHSU1jQTlFRFRqcEplcm56LXpPNGxBT0xDMnV0TFhQR0ln?oc=5",
+  "ts": 1796510400,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.69
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Holiday light display sparks complaints in Detroit suburb - FOX 2 Detroit",
+  "text": "Holiday light display sparks complaints in Detroit suburb FOX 2 Detroit",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFYll2X2JMRUlYTFA5elVLbkdERHNrSEJUZzRaUTU2dXM3MGhYZG9MVkdsWjBadjZCVXlNallwX3hfSVZ2UENicWl1OWJkMnV5RUQ5UUF4M05JOTJhWEJwazhkaXHSAWpBVV95cUxOLWNycU1IS1NHU3pfVzlKQ3djdUJFNGduVmRaU0lFTS1UdUZCc0ZMNXBQLTU0SXd4Mzl3eVNsXzV6Y2plRTl3Ul8ybDlyQmRSNE04TUpQa1gwRXNFM3BMLXZHQzVHeEhOVDFB?oc=5",
+  "ts": 1796490816,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.509
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Laser shortages expected to cap AI optical transceiver shipments through 2028 - Crypto Briefing",
+  "text": "Laser shortages expected to cap AI optical transceiver shipments through 2028 Crypto Briefing",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQk1BbWhxajV0UnZPdjA2bE1tYVpuWm1qSzBJNXdCdG1JVFBuaTdLWHN0ZlBpeFo1NUtVS0h0RHVjN1RYaFJ2SDByazNLcjZ6TkV3YmxzMGNDTUNkbzliQlg2QWs4UVhFVTI3YnpVdG44WkZ0cUx0Y3JxbGk?oc=5",
+  "ts": 1796490545,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.506
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Consumer Court runs on complaints, not government action - myRepublica",
+  "text": "Consumer Court runs on complaints, not government action myRepublica",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRGMtMVZYcU9WSEhfeXRzWUVZQThnelQ4alhXQ25zVUtoSVdZOVAwckZudjdia1VQcUhqdGZRWkNkT2ZIejFLdXdwTmJEdHZzeWZnOW13VnlWdjRtYXlha3lvTWtFLTFMZXAzdDRrWWZZNEFVNzZvVGpDT3hDa1dnU0hKN1RXblNhSHJLVnE5dmQ3U3pteU9pWWZVT0wxdkZPMFBRRm5pcUs1bGpZdEY0?oc=5",
+  "ts": 1796484300,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.448
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Consumer Court runs on complaints, not government action - Hamro Patro",
+  "text": "Consumer Court runs on complaints, not government action Hamro Patro",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWhSOHl0WjJRT2ZZOEFhNFlGaE1HaWx2azZEOTNxeVpxUHVpclNiUnZvNmN0cFRHZXI2cTUyM2FqUmJKWWcyR245MUNicjVsLVd4MUMyYjRXYThpUGkyd0UwVjlvQ1hkTU9Pa1FCTWRwN0t6TVhmOTZ1X3JZcEJUT0kydW5waUtaWkNZWlhVOWh6ZHdEY2pIbGVjSnlPa0xCcGQyZkRiVGQ4MGJmWkVCNWV2MmlPTG5v?oc=5",
+  "ts": 1796484300,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.448
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "text": "https://openai.com/index/joint-statement-recent-advances-cry...",
+  "url": "https://news.ycombinator.com/item?id=50775641",
+  "ts": 1796491351,
+  "engagement": 2511,
+  "label": "1071 pts · 720 comments",
+  "pain": [],
+  "score": 8.674
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The Amazing Digital SIDEHUSTLE?!?",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=hzXoOvhP-PA",
+  "ts": 1796498057,
+  "engagement": 28629,
+  "label": "191,289 views · 486 comments",
+  "pain": [],
+  "score": 7.707
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Business idea failed. #businessideafailed #businessloss #failure #funnyshorts #comedyshorts #shorts",
+  "text": "Failure businesses man, wait end and enjoy the funny business idea video.",
+  "url": "https://www.youtube.com/watch?v=tCAUjfK0cU8",
+  "ts": 1796480140,
+  "engagement": 25312,
+  "label": "1,725,232 views · 8 comments",
+  "pain": [],
+  "score": 7.455
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Yes, P-256 is probably cooked",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50775795",
+  "ts": 1796492241,
+  "engagement": 618,
+  "label": "304 pts · 157 comments",
+  "pain": [],
+  "score": 7.222
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50774578",
+  "ts": 1796485116,
+  "engagement": 647,
+  "label": "385 pts · 131 comments",
+  "pain": [],
+  "score": 7.204
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The need for at least a third mobile OS option",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50776982",
+  "ts": 1796499007,
+  "engagement": 550,
+  "label": "230 pts · 160 comments",
+  "pain": [],
+  "score": 7.163
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Best Business Plan",
+  "text": "Kabhi-kabhi life mein sabse unexpected ideas tab aate hain jab hum bilkul free baithe hote hain! 😂 Train mein bore ho raha tha, toh socha kyun na ek naya business start kar diya jaye. Ab dekhte hain ye unexpected business plan kitna successful hota hai! 😁 Aapko bhi kabhi safar ke dauran koi aisa funny business idea aaya hai? Comment mein zaroor batana! ❤️",
+  "url": "https://www.youtube.com/watch?v=Xs3guSS4CG0",
+  "ts": 1796443519,
+  "engagement": 24925,
+  "label": "941,402 views · 28 comments",
+  "pain": [],
+  "score": 7.106
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The bitter lesson for agent memory",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50779419",
+  "ts": 1796515588,
+  "engagement": 447,
+  "label": "273 pts · 87 comments",
+  "pain": [],
+  "score": 7.101
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Science fiction for people who hate science fiction",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50777858",
+  "ts": 1796505019,
+  "engagement": 456,
+  "label": "110 pts · 173 comments",
+  "pain": [],
+  "score": 7.024
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Cryptography rumors are getting more specific",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50777765",
+  "ts": 1796504398,
+  "engagement": 437,
+  "label": "183 pts · 127 comments",
+  "pain": [],
+  "score": 6.974
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "OpenBridge, a modern standard for industrial UIs",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50778049",
+  "ts": 1796506311,
+  "engagement": 388,
+  "label": "278 pts · 55 comments",
+  "pain": [],
+  "score": 6.868
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Best Business Idea Under Low Investment 💰",
+  "text": "#businessideas #startupindia #lowinvestmentbusiness #temperedglass #smallbusiness #entrepreneurship",
+  "url": "https://www.youtube.com/watch?v=K-rm0e-MWBY",
+  "ts": 1796490244,
+  "engagement": 7860,
+  "label": "185,872 views · 22 comments",
+  "pain": [],
+  "score": 6.736
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50780836",
+  "ts": 1796529836,
+  "engagement": 256,
+  "label": "172 pts · 42 comments",
+  "pain": [],
+  "score": 6.654
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "I gave Claude a $100 drone and some instructions",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50778976",
+  "ts": 1796512383,
+  "engagement": 266,
+  "label": "160 pts · 53 comments",
+  "pain": [],
+  "score": 6.532
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50776787",
+  "ts": 1796497976,
+  "engagement": 274,
+  "label": "204 pts · 35 comments",
+  "pain": [],
+  "score": 6.429
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50780204",
+  "ts": 1796523252,
+  "engagement": 195,
+  "label": "117 pts · 39 comments",
+  "pain": [],
+  "score": 6.311
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Detective Calls About Stolen $45,000 — Her \"Hands-Off\" Side Hustle Crumbles",
+  "text": "A Connecticut business owner falls for a two-hour Chase Bank impersonation call, losing $45,000 in a fraudulent wire transfer. Through search warrants and bank surveillance, a detective traces the stolen funds to a Michigan LLC account—and catches the owner, Gabrielle, on video accessing the money. Confronted by phone, Gabrielle claims she has \"very little involvement\" in her \"hands-off\" supplemen",
+  "url": "https://www.youtube.com/watch?v=LGeFw6Z-zy4",
+  "ts": 1796497452,
+  "engagement": 3534,
+  "label": "122,292 views · 138 comments",
+  "pain": [],
+  "score": 6.248
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Open Music Theory",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50780145",
+  "ts": 1796522592,
+  "engagement": 173,
+  "label": "129 pts · 22 comments",
+  "pain": [],
+  "score": 6.18
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50779630",
+  "ts": 1796517465,
+  "engagement": 176,
+  "label": "112 pts · 32 comments",
+  "pain": [],
+  "score": 6.151
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How to Build a ₹10 Cr D2C Brand in 3 Steps! | #d2cbusiness #importbusiness #entrepreneurship",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=SbI7sZCZGrg",
+  "ts": 1796475049,
+  "engagement": 4060,
+  "label": "91,370 views · 23 comments",
+  "pain": [],
+  "score": 6.137
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Stark für die Zukunft - Elise übernimmt Familienbetrieb nach Tod ihres Vaters | Doku",
+  "text": "Elise ist Betriebsleiterin auf dem Hof Köhler und Chefin von 25 festen Mitarbeiten. Nach dem Tod ihres Vaters 2024 hat Elise die Leitung des Hofes übernommen, der schon seit 16 Generationen geführt wird. Ackerbau, Lohnunternehmen, Kartoffeln, Zwiebeln, Weinanbau, Biogasanlage in Gemeinschaft, 25 feste Mitarbeiter und 11 Traktoren - die Zukunft liegt in Elises Händen. Und als wäre die Verantwortun",
+  "url": "https://www.youtube.com/watch?v=jIXRI9Flx8g",
+  "ts": 1796461536,
+  "engagement": 3179,
+  "label": "96,486 views · 102 comments",
+  "pain": [],
+  "score": 5.842
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50779417",
+  "ts": 1796515587,
+  "engagement": 124,
+  "label": "60 pts · 32 comments",
+  "pain": [],
+  "score": 5.771
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "India's $100 Billion AI Opportunity! | 5 AI Businesses You Can Start With Just ₹10 Lakh",
+  "text": "👉 Check Odoo: https://www.odoo.com/r/nrX 👉Odoo Community Days: https://www.odoo.com/r/eVkR 👉 Who would you like to see next on The Indian Business Podcast: https://forms.gle/37daEPEy7mAzhvv29 👉 Follow Our Guest: Keshav Reddy Youtube: https://youtube.com/@gvkjr?si=o5QpXYCWWH-y-UI5 LinkedIn: https://www.linkedin.com/in/keshavreddy?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+  "url": "https://www.youtube.com/watch?v=zfTUBhA0L4M",
+  "ts": 1796483861,
+  "engagement": 2048,
+  "label": "106,889 views · 40 comments",
+  "pain": [],
+  "score": 5.743
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50781297",
+  "ts": 1796535438,
+  "engagement": 98,
+  "label": "70 pts · 14 comments",
+  "pain": [],
+  "score": 5.711
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The Truth About The Amazon Side Hustle",
+  "text": "Check out my Book! ►US: https://www.amazon.com/dp/B0HPGQLRD3 ►UK: https://www.amazon.co.uk/dp/B0HPGQLRD3 ►CAN: https://www.amazon.ca/dp/B0HPGQLRD3 ------------------------------ Is Amazon KDP really an easy way to make thousands of dollars in passive income, or is the Amazon self-publishing side hustle actually a lie? After spending thousands of dollars and over a year creating my first children",
+  "url": "https://www.youtube.com/watch?v=l0VOJKVXbjQ",
+  "ts": 1796490026,
+  "engagement": 1765,
+  "label": "34,146 views · 111 comments",
+  "pain": [],
+  "score": 5.697
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Whether a business idea is good or not depends on whether the target customer buys it#shorts #movie",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=dXY7YQWwZkc",
+  "ts": 1796486438,
+  "engagement": 1526,
+  "label": "92,217 views · 10 comments",
+  "pain": [],
+  "score": 5.562
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50772972",
+  "ts": 1796475049,
+  "engagement": 143,
+  "label": "85 pts · 29 comments",
+  "pain": [],
+  "score": 5.543
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "🤔உழைக்க நீங்க ரெடி நா உங்கல நம்பி முதலீடு செய்ய நாங்க ரெடி Shree deka engineering Coimbatore Aslam",
+  "text": "THERMOCOL WASTE → VALUABLE MATERIAL! 🔥 தெர 📞 CONTACT SHREE DEKA ENGINEERING 📍 கோவை 📱 9791360869 📱 9629560869 📱 8015860103 #ThermocolRecycling​ #ThermocolBusiness​ #RecyclingBusiness​ #B2BBusiness​ #WasteToValue​ #BusinessOpportunity​ #ManufacturingBusiness​ #RecyclingMachine​ #CoimbatoreBusiness​ #businessideas​ Thermocol Recycling Business Thermocol Recycling Machine Thermocol Waste Recyc",
+  "url": "https://www.youtube.com/watch?v=xT0kYWryQ1c",
+  "ts": 1796465741,
+  "engagement": 1819,
+  "label": "96,395 views · 43 comments",
+  "pain": [],
+  "score": 5.493
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Time to Replace the Managers with AI?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50780803",
+  "ts": 1796529508,
+  "engagement": 76,
+  "label": "24 pts · 26 comments",
+  "pain": [],
+  "score": 5.395
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "the most ABSURD side hustle.. 👜🤯",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=QEUH4UZ-CH0",
+  "ts": 1796496549,
+  "engagement": 1043,
+  "label": "26,445 views · 10 comments",
+  "pain": [],
+  "score": 5.392
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Practical Quantum Safe Bitcoin",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50780464",
+  "ts": 1796526079,
+  "engagement": 78,
+  "label": "34 pts · 22 comments",
+  "pain": [],
+  "score": 5.39
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+  "text": "I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out. It is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It's the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then hangs up! It seems that the only way to get help is to file a ticket inside the M365 admin portal, the very thing I am locked out of. So I filed a ticket in a different tenant admin account that I am lucky enough to have, and I was finally contacted by a MS support technician in India about 12 hours later. His only job seemed to be to spend 30 minutes acknowledging that my ticket was legitimate, and then turned me over to the \"Data Protection Team\". More than 24 hours after that I was contacted by somebody from said Team, who spent another 30 mins authenticating me and trying to restore my access, but it turned out reasons he himself did not understand that he was unable to do so and that this would be turned over to some other department. Another 24 hours have passed and I have yet to be contacted since. Does anybody have a way to reach a human at Microsoft directly to fix this problem? To the many Microsoft engineers/employees who frequent this forum: why are you guys doing this to your customers?",
+  "url": "https://news.ycombinator.com/item?id=50773852",
+  "ts": 1796480492,
+  "engagement": 115,
+  "label": "53 pts · 31 comments",
+  "pain": [],
+  "score": 5.368
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Amul Franchise Business Decoded! #shorts #casestudy #business #amul #franchisebusiness",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=65hy8puurGY",
+  "ts": 1796477684,
+  "engagement": 1251,
+  "label": "27,370 views · 7 comments",
+  "pain": [],
+  "score": 5.343
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Automatic Printing Machine Business In India",
+  "text": "Discover a new business opportunity with a Self Service Printing Machine Business in India! This automatic printing machine allows customers to upload documents, make online payments, and get instant printouts without requiring daily staff assistance. In this video, explore how this automated printing business works, how customers use QR codes to upload documents, and how you can identify profit",
+  "url": "https://www.youtube.com/watch?v=5rS5UoFxESg",
+  "ts": 1796454155,
+  "engagement": 1703,
+  "label": "31,368 views · 37 comments",
+  "pain": [],
+  "score": 5.34
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "[반전] 한물간 개그맨인 줄 알았던 허경환, 매출 600억 찍고도 3위인 이유 #허경환 #이장우 #허닭 #나혼자산다 #연예인사업 #요식업 #Shorts",
+  "text": "📌 영상 소개 개그콘서트 폐지 후 한물간 줄 알았던 허경환이 닭가슴살 브랜드 허닭으로 매출 600억을 넘기고도 3위에 머물렀을 만큼, 사업 수완이 남다른 스타들이 모였습니다. 나 혼자 산다로 미식가 이미지를 다진 뒤 아예 배우를 접고 순대국, 우동, 카레, 호두과자집까지 연달아 터뜨린 이장우가 2위에 올랐는데요. 주변에서 다 망할 거라 수군댔지만 계약 230곳, 매장 180곳 규모로 1위를 차지한 개그맨의 정체가 궁금해질 수밖에 없습니다. ✅ 개인 의견 연예인 이름만 빌려주는 부업 수준이 아니라, 개그콘서트 폐지 같은 방송가 위기 속에서 아예 생존 전략을 갈아탄 점이 눈에 띄어요. 허경환의 허닭이나 이장우의 줄줄이 론칭 모두 본인의 자기관리·미식 이미지를 사업 아이템에 그대로 녹여낸 케이스라 단순 팬덤 소",
+  "url": "https://www.youtube.com/watch?v=6LcYFAA0Ynk",
+  "ts": 1796462762,
+  "engagement": 1340,
+  "label": "37,951 views · 2 comments",
+  "pain": [],
+  "score": 5.253
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "this 3D box business idea could be the next million dollar business",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=s90LDo-Ka4M",
+  "ts": 1796446823,
+  "engagement": 1629,
+  "label": "50,010 views · 5 comments",
+  "pain": [],
+  "score": 5.241
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How Youth Can Build a Food Processing Business in Agriculture | VOM Telugu Podcast",
+  "text": "Why sell raw tomatoes at low prices when they can be converted into value-added products like tomato puree? Can food processing become a profitable business opportunity for young entrepreneurs? In this Voice of Mogasala (VOM Telugu Podcast) Short, the guest discusses tomato processing, agricultural value addition, food processing industries, and small-scale business opportunities for youth. The",
+  "url": "https://www.youtube.com/watch?v=Q49zeqdmmyg",
+  "ts": 1796455817,
+  "engagement": 1434,
+  "label": "37,708 views · 7 comments",
+  "pain": [],
+  "score": 5.236
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How You Started a Car Wash Business With One Hose",
+  "text": "How to start a car wash business as a side hustle, from hosing the mud off your own car to a pressure washer, a gas station corner, monthly passes, a wash bay and a tunnel car wash. Small business ideas and how money works. #shorts #carwash #business #sidehustle #smallbusiness #entrepreneur",
+  "url": "https://www.youtube.com/watch?v=H0gsDF_8YkE",
+  "ts": 1796505249,
+  "engagement": 697,
+  "label": "12,837 views · 0 comments",
+  "pain": [],
+  "score": 5.193
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Healthy Jaggery(Gur)😋🚀",
+  "text": "Kya aapne kabhi socha hai ki gud (Jaggery) sirf ganne se hi nahi, balki makke (Corn) ke paudhon se bhi banaya ja sakta hai? 😱🌽 Ji haan! Ek kisaan ne apni creativity aur innovative farming technique se ek aisa unique product banaya hai jo logon ka dhyan kheench raha hai. Is baar baat ho rahi hai Corn Jaggery (Makke ka Gud) ki! Aam taur par hum gud ko sugarcane se banta hua dekhte hain, lekin is k",
+  "url": "https://www.youtube.com/watch?v=w_vN2RUoZJM",
+  "ts": 1796452958,
+  "engagement": 1230,
+  "label": "123,060 views · 0 comments",
+  "pain": [],
+  "score": 5.103
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "New business idea 😂 #funnyvideo #assamese #fun #viralvideo",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=c5gBPKz-sck",
+  "ts": 1796471564,
+  "engagement": 925,
+  "label": "27,999 views · 2 comments",
+  "pain": [],
+  "score": 5.077
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Adani Ports & SEZ completes ₹682-cr acquisition of Karanja Terminal near Mumbai; plans ₹2,000-cr expansion",
+  "text": "The consideration includes equity infusion and payments towards financial creditors, operational creditors and government dues, in accordance with the approved resolution plan",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/adani-ports-sez-completes-682-cr-acquisition-of-karanja-terminal-near-mumbai-plans-2000-cr-expansion/article71783321.ece",
+  "ts": 1796543339,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "logistics"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 7.595
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Poverty reduction: Centre seeks impact assessment of key government schemes",
+  "text": "Ministries asked to quantify schemes' impact on household living standards, including access to financial services, health insurance, tap water and cooking gas",
+  "url": "https://www.livemint.com/economy/poverty-reduction-centre-seeks-impact-assessment-of-key-government-schemes-11796526191975.html",
+  "ts": 1796537137,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance",
+   "healthcare & pharma"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.538
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "RBI's 50 Bps Repo Rate Hike to 6% May Raise Home Loan EMIs Faster Than Fixed Deposit Interest Rates - Kotak Neo",
+  "text": "RBI's 50 Bps Repo Rate Hike to 6% May Raise Home Loan EMIs Faster Than Fixed Deposit Interest Rates Kotak Neo",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOelVPSHplS2g4Nl8xUDJLd0ZnMjVaT2liakJ3LXV3SHRyNThGNmN3bUdnTUZfaGw3dm01cDZKbldLRzVUeEJpN3NPcXJKeHBpOE9fOFlKbVIyV3V6dFdZTDRUREUzcHNUWjNTMWxfVHpTdmcwOGFrS25TZkFOTnlUTnI0VlpHX1pja05OYWwxd3g3cnpVRUY2eFRmakRuYTB0Yng5bzJSTjNLRnFNd2VIcQ?oc=5",
+  "ts": 1796541582,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.979
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India needs to diversify PDS food basket with millets and pulses: NITI Aayog-WFP report",
+  "text": "Millet procurement rose 170% in 2023-24; report flags limited protein diversity in existing basket and pilots for Jan Poshan Kendras",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/india-needs-to-diversify-pds-food-basket-with-millets-and-pulses-niti-aayog-wfp-report/article71783117.ece",
+  "ts": 1796534305,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages",
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.311
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "From an alternative feedstock to a key contributor: How maize is reshaping India’s ethanol industry",
+  "text": "The opportunity now lies in strengthening the ecosystem that supports this growth, from farm-level productivity and grain procurement to storage, logistics and distillation capacity",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/from-an-alternative-feedstock-to-a-key-contributor-how-maize-is-reshaping-indias-ethanol-industry/article71780926.ece",
+  "ts": 1796528463,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics",
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.257
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "PLI or cost sharing? Choosing the right industrial incentive mechanism - Business Today",
+  "text": "PLI or cost sharing? Choosing the right industrial incentive mechanism Business Today",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRmFOUVRPYVJhQnBreEM0Y2lIazMwa0YtZVNNcWc4ODQ2OUhTV3BHZG1HR1N4XzRTUnZSaFZfdXpmQ2EwTUhxQ2NXT1BtLXFtU1N1eGVwbmJvX3c5ZmlLUGFPN3JMMThCRzdPc04wNENFaXJIcVo2NGVNajJsck5mdDBjekFtalhsZGttQlNWYkMtdmFwaVg0NkplNHZTSGZJcGw4VHp4VEQxVHo4bDAwcWVpRDlRbTBGMkFwU3ZaZkNHdzRfM1NPWVZB0gHPAUFVX3lxTE96LTFnQnhyRktQMFY3aHp0Rzdob0pKNzU2WmRYSXYxZVF5VkJOQXBocVNseU1VZlloR0ZYMWRCWThCeFVZVjNaVk92YVo0UktZRUkzRm9iRl9GV3A2V0dVbUE0S2s0NU82MXdTX0dCc0V2SXVJQkI3YWRZZ2NXUHZ6c2hrSnpORDk3MDVQUXducGZ4YV9jVF9rcFUyWDlTSWpHTTc5TW8xV1EzVWtlOWhJX2VuVzlnM1dfNVVIYnluY0RmbF82TzJScjFrSHNBaw?oc=5",
+  "ts": 1796539088,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.956
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "SEBI Special Court Takes Cognizance and Issues Summons to Avadhut Sathe Trading Academy Pvt. Ltd. for Alleged Non-Compliance - TaxCorp AI",
+  "text": "SEBI Special Court Takes Cognizance and Issues Summons to Avadhut Sathe Trading Academy Pvt. Ltd. for Alleged Non-Compliance TaxCorp AI",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFlwS2V6MGdINUZCNDNlU0lxQ2JXNGpSNUFxbFRNZ1lHVjgtYnVXOERQcjhlTjBzSDJ6R3RULTZnUEJzTThENFBzSXlDUjVGX0h6N1NuX1lza3JYVU5sSGNyT3BPRkFWRFkxNlF1ajZKaGtSNDBYYWhfYjNwM3FPSjQxY0RLWVUwSS00WmF1aHF2NzJRTE8wY1ZxQTIwRzlTdWlDeGNSUWFJbi04S1E?oc=5",
+  "ts": 1796523272,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.809
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Kutch receives 24,752 applications for crop loss compensation as drought-hit farmers seek relief",
+  "text": "Gujarat’s crop loss assistance scheme provides eligible farmers with compensation of ₹11,000 per hectare, subject to a maximum of two hectares",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/kutch-receives-24752-applications-for-crop-loss-compensation-as-drought-hit-farmers-seek-relief/article71780715.ece",
+  "ts": 1796474991,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.762
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Cotton production shortfall projected at 38.3%; SIMA seeks extension of duty-free imports",
+  "text": "Industry body warns of lowest cotton closing stocks in decades; says 100-110 lakh bales of imports needed to meet domestic demand and protect jobs",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/cotton-production-shortfall-projected-at-383-sima-seeks-extension-of-duty-free-imports/article71780495.ece",
+  "ts": 1796467801,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel",
+   "jobs & gig work"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.696
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "El Nino, global inflation risks may push RBI to deliver two more rate hikes: Bank of Baroda Research",
+  "text": "Bank of Baroda Economics Research expects the RBI to raise the repo rate by another 25-50 basis points in two hikes, taking it to 6.25-6.5%, amid rising inflation risks from El Nino conditions, geopolitical uncertainty and volatile commodity prices. The forecast follows the RBI’s recent 50-basis-point hike to 6%. The report retained its FY27 GDP growth estimate at 7.4-7.5%, citing resilience in domestic economic activity.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/el-nino-global-inflation-risks-may-push-rbi-to-deliver-two-more-rate-hikes-bank-of-baroda-research/articleshow/136475546.cms",
+  "ts": 1796461503,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.637
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "CTI seeks government intervention in SpiceJet crisis, calls for flight curbs and passenger refunds",
+  "text": "The CTI said the disruption was no longer limited to an airline's operational difficulties but had affected the livelihoods of thousands of employees, travel agents and passengers whose money remained stuck in bookings",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/cti-seeks-government-intervention-in-spicejet-crisis-calls-for-flight-curbs-and-passenger-refunds/article71780113.ece",
+  "ts": 1796459489,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.619
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Scheme implemented for free medical treatment for Kannadigas in other states: Minister U.T. Khader - Vartha Bharati",
+  "text": "Scheme implemented for free medical treatment for Kannadigas in other states: Minister U.T. Khader Vartha Bharati",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQlY5ZHVzU1ZkM3M2bG1IdFY3NC1leEdOb3VvNXZkRUtOODdENG52NEVuVnVJN0YxcXpJOXQtUUoxcFpFdVRrNWQ1YU5hSkQ1WEFjY2t0R3JsWl85WlI2WjVIaGthazd0cHZONW5ycjF1SlozUFAxWUpickU5eUxOOW04TjhyOHdNZU9TdEo5bHl1X0xKWWxOY2pDWFk3WWsxS2E2eGYyQ1pJb2VsZTNRd2FwNExodzk4MFlrSWg4TVZpdk8wMEpLYUNFRjhLQUR4OEFuVldWSnNOeU5qMnfSAeMBQVVfeXFMT1BSWTB2M0xyQm1Fb0Q0YjhyV3JZUHh3Tno2Y3lDcFhpc1lCZEpXWi1pM3pRYlRYeGdiVmNxZmdqS2xCdkRvXzdDS0N3V0dLMjFEcXQ3ZDBhdHh6YlFDcFpvM284ekt4SzNDQ0llb2xqR0ltWXF6V2xTdXZqczRqbEVoUGRJREF3ei11Y2gyTzB6aHVHczl3VzN0RnNDZ3dQeUhOUGxEZjc4RWtFUExyYXBIcTRLbk03UzBlUGFONkNJeEt0MU5FVUZPZ2VOc0RCNDVSNGtfN2ZfTENDR0V6TDZPQnM?oc=5",
+  "ts": 1796497338,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "healthcare & pharma"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.569
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Inflation First, Growth Next? RBI’s Rate Hike Puts Equities To The Test; Realty, Banks In Focus - BW Businessworld",
+  "text": "Inflation First, Growth Next? RBI’s Rate Hike Puts Equities To The Test; Realty, Banks In Focus BW Businessworld",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZE5MU0ZSWWFkWElzbm1IdmJ5X1ZiZTgxSWdKQVFfRmlPSWtzTEZtQkswc0pXLXhKMFZob1NtM1VhRFRQa09HVU43QkplTklLZ3VtY1BzbUVRbXRIbUhXVzdJdWxZWlgweDNTZzg5WU9WcUlnVHBicFdCeHhRa1oxRWdHUkNCNkVPOXFKV2FTNkd6N1RqVE1lYjRLSnZhdE1lT3paemtNMjItanh2Q3ZWcG5kRXR2dlAxeUR6NDlQbUFPUEJwNGw2QzJJbkJaVkQ4?oc=5",
+  "ts": 1796484065,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.446
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "What RBI's 50 bps interest rate hike, the highest in four years, signifies - India Today",
+  "text": "What RBI's 50 bps interest rate hike, the highest in four years, signifies India Today",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ2gxb1NzMldQdGZ3ZkNIU21NQ2JfZktNb25wSkpIUGV4QkJaUVFWZ041ckNTZHN1cUJYbTdLVmNUNG9SMy1qWGdPTjZjQTVUX1dlZGU5UDhxa292aTdXMFdTYUZXWnNpVjQzdDc5N1ZfX3RRdDFjY1dBMmdGZVRWU0FNYWVPdHVEem5kSDQxcUpobnZjVERYcFZwS2tYVmpDOEJRSC16NE1xRUlFbFR6RnBmeTZBV3lCWnpsUGk0QzZmTWpMdk9kWUZ0TENiZ1UyWkZuNnlmdjNINDNwU0tR0gHfAUFVX3lxTFBnaDFvU3MyV1B0ZndmQ0hTbU1DYl9mS01vbnBKSkhQZXhCQlpRUVZnTjVyQ1Nkc3VxQlhtN0tWY1Q0b1IzLWpYZ09ONmNBNVRfV2VkZTlQOHFrb3ZpN1cwV1NhRldac2lWNDN0Nzk3Vl9fdFF0MWNjV0EyZ0ZlVFZTQU1hZU90dUR6bmRINDFxSmhudmNURFhwVnBLa1hWakM4QlFILXo0TXFFSUVsVHpGcGZ5NkFXeUJaemxQaTRDNmZNakx2T2RZRnRMQ2JnVTJaRm42eWZ2M0g0M3BTS1E?oc=5",
+  "ts": 1796482580,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.433
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "IRDAI Imposes ₹3 Crore Penalty on Cholamandalam MS General Insurance for Regulatory Violations - TaxGuru",
+  "text": "IRDAI Imposes ₹3 Crore Penalty on Cholamandalam MS General Insurance for Regulatory Violations TaxGuru",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSWVoUlZKWkp2QjBTWVVWQWpQYXNZWU1DZE9uVXh2b0hKSUpIZ2ZscnhwdE5QQktsU29CR3ZwNnQ2WG9FNEpNMHNwVENaaXpRMWt5M28yazQ1cFFCUnUyWERwSmpwZWN1MktzYkNCbi13dXBwdHdWeUIxbkI4NDB6blp5VEJxUHMxMXV2RXJYRFUwT242bEJLRTA3aF9WMF80MFhBYU9abnNVdUUxN3VqdGprMjlhN25jZlhQLTNJWXVHTzJ3R0E?oc=5",
+  "ts": 1796481057,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.418
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Electronics Components Manufacturing Scheme - pib.gov.in",
+  "text": "Electronics Components Manufacturing Scheme pib.gov.in",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44bktNV3VBQklqdFpqTVczRHpnSzY4b2NVTS1WT2ViUklfWWRrY3JoTUxqU2NVdVlkWEF1ZXl1Y24xU3IyczNOQ0tmSzlvRmJVWml2MG0wS0Jha2xfUnhNUFVkVE93bmpEd2hfVWM5a1BOOXFXbXBz?oc=5",
+  "ts": 1796465332,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.273
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "RBI’s Repo Rate Hike and the Growth–Inflation Trade-off - INSIGHTS IAS",
+  "text": "RBI’s Repo Rate Hike and the Growth–Inflation Trade-off INSIGHTS IAS",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVDByRFNpZnRrUnZTNVZ1cV9rYmhPcXVoVVY5ZkQ3d2Nqdzg0dXN3REZvM19JU0V4SnNQd2lpSGo2SnpmaDV5X2hwWFZJQ0pKWGhJY3JtQkxKU0REdjMtMTJKTlkxYnFYcjlCNzUyTXhCcWZQM3BwTWlsUWpTQnlocElGd3lpM0xRUVlVNlVxX0dwaXMtRC1JRVNkT09ubTQ?oc=5",
+  "ts": 1796464634,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.266
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Standing Liquidity Facility for Primary Dealers",
+  "text": "RBI/2026-27/323 REF.No.MPD.BC.403/07.01.279/2026-27 December 4, 2026 All Primary Dealers, Standing Liquidity Facility for Primary Dealers As announced in the bi-monthly Monetary Policy Statement, 2026-27 , today, it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liquidity Adjustment Facility (LAF) by 50 basis points from 5.50 per cent to 6.00 per cent with immediate effect. 2. Accordingly, the Standing Liquidity Facility provided to Primary Dealers (PDs) (collateralised liquidity support) from the Reserve Bank would be available at the revised repo rate of 6.00 per cent with immediate effect. Yours faithfully, (Rekha Misra) Adviser-in-Charge",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+  "ts": 1796543998,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Liquidity Adjustment Facility- Change in rates",
+  "text": "RBI/2026-27/322 FMOD.MAOG.No.155/01.01.001/2026-27 December 04, 2026 All Liquidity Adjustment Facility (LAF) participants Madam/Sir, Liquidity Adjustment Facility- Change in rates As announced in the Monetary Policy Statement dated December 04, 2026 , it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liquidity Adjustment Facility (LAF) by 50 basis points from 5.50 per cent to 6.00 per cent with immediate effect. 2. Consequently, the standing deposit facility (SDF) rate and marginal standing facility (MSF) rate stand adjusted to 5.75 per cent and 6.25 per cent respectively, with immediate effect. 3. All other terms and conditions of the extant LAF Scheme will remain unchanged. Yours sincerely, (G. Seshsayee) Chief General Manager",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+  "ts": 1796543998,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+  "text": "RBI/DOR/2026-27/321 December 03, 2026 Please refer to the Reserve Bank of India (Universal Banks – Licensing) Guidelines, 2025 dated November 28, 2025 (hereinafter referred as the ‘Guidelines’). To provide clarity to Small Finance Banks aspiring to become a Universal Bank, the guidelines on ‘Voluntary transition of Small Finance Banks to Universal Banks’ contained in Chapter II of the aforesaid licensing guidelines have been reviewed. 2. In exercise of the powers conferred by Section 22 of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI hereby issues the Amendment Guidelines hereinafter specified. 3. These Guidelines shall be called the Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026. 4. These Guidelines shall come into force with immediate effect. 5. These Amendment Guidelines shall modify the Guidelines as under: (1) Repeal and substitution of Chapter II Chapter II: Voluntary transition of Small Finance Banks to Universal Banks shall be deleted, and substituted with a new chapter as under: “Chapter IIA: Voluntary transition of Small Finance Banks to Universal Banks A. Background 55. The small finance bank may continue as a differentiated bank. However, if it aspires to transit into a universal bank, such transition, will require an application to the RBI for conversion, and be subject to the SFB fulfilling the eligibility criteria stipulated below. B. Provisions 56. The eligibility criteria for an SFB to transition into a Universal bank will be as below: (1) Scheduled status with a satisfactory track record of performance for a minimum period of five years. The satisfactory track record shall, inter alia, include the following: meeting the prescribed CRAR requirements as applicable; having a net profit in the last two financial years; and having GNPA and NNPA of less than or equal to 3% and 1% respectively in the last two financial years; (2) having a minimum net worth of ₹1,000 crore and average total assets of ₹50,000 crore and above over the previous four quarters; (The above parameters would be reckoned as assessed in the supervisory review by Reserve Bank) (3) shares of the bank are listed on a recognised stock exchange; 57. The following conditions shall be applicable with regard to shareholding pattern: (1) There is no mandatory requirement for an eligible SFB to have an identified promoter. However, the existing promoters of the eligible SFB, if any, shall continue as the promoters on transition to Universal Bank. (2) Addition of new promoters or change in promoters shall not be permitted for an eligible SFB while transitioning to Universal Bank. (3) There shall be no new mandatory lock-in requirement of minimum shareholding for existing promoters in the transitioned Universal Bank. (4) There shall be no change to the promoter shareholding dilution plan already approved by the Reserve Bank. 58. The eligible SFB may submit its application for transition to Universal Bank, through PRAVAAH , in the prescribed form (Form III) in terms of Rule 11 of the Banking Regulation (Companies) Rules, 1949, along with a detailed business plan including strategic and operational plan and other requisite documents, addressed to The Chief General Manager, Department of Regulation, Reserve Bank of India, Central Office, Central Office Building, Shahid Bhagat Singh Road, Mumbai - 400001. 59. The application for transition from SFB to Universal Bank shall be assessed in accordance with Chapter I of this Guidelines. The transition shall be contingent upon the satisfaction of the RBI with regards to proper governance arrangements, managerial and technological capabilities, risk management, compliance, audit and internal control functions, well diversified loan portfolio, and the viability of the business plan. Further, on transition the bank shall be subjected to all the norms including NOFHC structure (as applicable) as per Chapter I of this Guidelines and the Reserve Bank of India (Non-Operative Financial Holding Company) Directions, 2025 .”. (Manoranjan Padhy) Chief General Manager",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+  "ts": 1796543998,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "US Fed policy, Modi’s Canada visit, mutual fund flows: what’s in store this coming week",
+  "text": "A look at the key economic developments, data releases, and market events that could shape the week ahead.",
+  "url": "https://www.livemint.com/economy/us-fed-policy-modi-s-canada-visit-mutual-fund-flows-what-s-in-store-this-coming-week-11796537300701.html",
+  "ts": 1796541482,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.178
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Indian govt should pass law to utilise 25% of CSR spending in agriculture, says IDH official",
+  "text": "With the country emerging as the world’s third-largest economy, philanthropic funds are no longer available, says its country director for India Jagjeet Singh Kandal",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-govt-should-pass-law-to-utilise-25-of-csr-spending-in-agriculture-says-idh-official/article71780641.ece",
+  "ts": 1796528164,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.055
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Food safety must become predictive; reactive is too late",
+  "text": "Every lab report is a dated record of something that has already happened",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/food-safety-must-become-predictive-reactive-is-too-late/article71780782.ece",
+  "ts": 1796528087,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.054
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India's Solar Power revolution since 2014: How the Modi Government's policies turned the Sun into energy source for the country - The Pamphlet",
+  "text": "India's Solar Power revolution since 2014: How the Modi Government's policies turned the Sun into energy source for the country The Pamphlet",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPODVob0pBNTl3SEx5d01LQmUwQl92dDlpdnNXNFQ3R3V5QlBGcDFKSy15Zng2NGx3b3o2bXZnQlNwaVlaVWdvMzBUZlozSGlKa1VHb0NrZmhFNjVqbTEyQVNIb2Nhbi0wbEpKNmh4YnhUdFJOelZscUU1bzl3RGFyM2JqcmE3ZjVJVi02eTgwdWlCV25MdFRNek80RDdZNDR4cGdneWtweHVqNWg5dmhZY19BeDN6akxHMHdVT0Y2YXIxVExueW1OQmRpTGNDd0Nqd3dFMDhCR3VFN1lwek8waS1n?oc=5",
+  "ts": 1796543545,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "solar & energy"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.997
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Assam Cabinet approves Rs 1,818 crore flood aid for 55,939 families - India News Network",
+  "text": "Assam Cabinet approves Rs 1,818 crore flood aid for 55,939 families India News Network",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDdnYURvU0JqelZKcU9qOTlYVUNoNFRpYklVSG8ycHNWS3FCVFRVSXp0dVZiZWNFZXpyUmRNZ3V3MzRTMGpuYUE4U1VxTy1oSXpPdmh3cTF1dkRJcWRET3pmWFo4N2FmbGZycDIxZGQxSUlxNFI2QkVIak52VVRPRmYtVUNUX28tMXBDRUwzTmVLYmFZd0hNWGZBU1Ywam0xRlZObU9mQ3F3VFJN?oc=5",
+  "ts": 1796542691,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.989
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "Bulk whisky stuck at Indian ports as UK and India try to settle tariff row before chancellor’s Delhi trip - Malay Mail",
+  "text": "Bulk whisky stuck at Indian ports as UK and India try to settle tariff row before chancellor’s Delhi trip Malay Mail",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWFTQjVyZnBBaENBamF0NjFla0RoUlVZNUZuNHJXUzc3b2pXWVhndTNyQXBuNzViSDRlVzVmZVJSY3M1U3Ixd0pQQ3lfRnJnV3lGcnYwa2tRNW1aeTNOWU1XMHpBMmFtcS1BUzNJSWl3eVJjRXpSWElFX1E3V3VLbVpTd2hjQ09QTmhhNlhWMC02QTZxeWN6SmR2dFRFTXNTdnotMDRCSlpSZkkxSzA3LU1yMk5iY2h3bW81bW1PSFBaMXNleS1wMEJrSy1GdmM4OWptNmtUQVpYLUN6NTFfd0pkNkgwSnE4dWhqSGxMdE3SAfYBQVVfeXFMUHdQRXBIeDltZlVETkhXLXJQUWZ5SHpNQTZIMGpjNE96WE9mLWliZUE4OWIydDM1X1dfb0dRV3hrREdzZmZnNEVZUDJVTDNmY0ZNTkE0dENNTHhPNnplbUlIMExQQnk0OWphd2dycER1U0tTejRJemxfNThjdHJyc0NHT0JWQXJLcUNZVFVsRlhpRUZCQk1rSS1zcU1IbTFTbm5FbEd0REtCdmpMdkFVVVJIS1hKT3BfWklNN1Qxb0FIZ0Z4OGtGRXY3azY1RUhNMFNzUFFaSjBRV1RKYVlVTXl4X0tQMGFUWE5KOWN3UHB0cjhubTZ3?oc=5",
+  "ts": 1796541294,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.976
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Indian Oil Approves ₹16,649 Crore for Four Projects Including Green Ammonia Plant in Tamil Nadu - Kotak Neo",
+  "text": "Indian Oil Approves ₹16,649 Crore for Four Projects Including Green Ammonia Plant in Tamil Nadu Kotak Neo",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOEpRVTRFaWFVWWdGSHlMOVAwRnlJYlVGYUoxUW1WN2xSRlhDZ1dVNzl1YnFoLTZuWDgxRmkxb1Nkc0pQME9yVGo3eHBjXzEwOEpEYng5bGx1cUZpSXRvTktqOHJqa2lkZE1XNUx3QXVINkNIRUhKS3RxX281N0h1VWJydkZBb083aC16aXRveWRrLWkzMElMWFREV2VTSFFQUGZDYl9kVF8yTmtCRmVON3JkS3I?oc=5",
+  "ts": 1796539632,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.961
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Nifty Gains 0.36% for the Week but Faces 26,100 Resistance as Dalal Street Braces for Consolidation - Kotak Neo",
+  "text": "Nifty Gains 0.36% for the Week but Faces 26,100 Resistance as Dalal Street Braces for Consolidation Kotak Neo",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1NUUXl0c0tUS2NXcnhTY2pqbnk4X2RscEFXcUVBUUd1cVN4NDRvZ2xMYTJGb0Z4bE5LelVxWjBQN2lQWlpZM3M2cHpEYUVSV05IZjhJU0lsT2pNWmFEX1l0NlBMU05jYVl3bDYtbVB6cDFpUFY1ZDNQOHdCY2JYY2JBWWIwVll3ellpWmVVQ3g5SUtJSGFudURpdjIzQkE3ZkJ1cGFIRTBPT2RxREtyZjI1bG50VEhXanVSWVdtNA?oc=5",
+  "ts": 1796539155,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.956
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Investing@Prakash on Instagram: \"Plutus Advisors | SEBI Registered Research Analyst SEBI Registration No.: INH000010229 My View on Gold ? My View on Nifty ? My View on US market ? #investing #nifty #nasdaq #stocks\" - Howl.Link",
+  "text": "Investing@Prakash on Instagram: \"Plutus Advisors | SEBI Registered Research Analyst SEBI Registration No.: INH000010229 My View on Gold ? My View on Nifty ? My View on US market ? #investing #nifty #nasdaq #stocks\" Howl.Link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9nanBObTQ3Rkg3ZU10c0VIbmN1S09EcTdRNmQ4LTh4UmEyUW1MTUhvRnNIaU9TazROWjNn?oc=5",
+  "ts": 1796538120,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.947
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "FM Sitharaman nudges India Inc on wages as investment, FDI cycle gathers pace",
+  "text": "Finance Minister Nirmala Sitharaman highlighted the importance of wage growth in relation to corporate profitability. She mentioned that private investments are slowly increasing following the corporate tax cut in 2019. Sitharaman also noted the government's commitment to reform processes and improving ease of doing business.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-nudges-india-inc-on-wages-as-investment-fdi-cycle-gathers-pace/articleshow/136488189.cms",
+  "ts": 1796515200,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.935
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage - www.pib.gov.in",
+  "text": "AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage www.pib.gov.in",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XU0NtWUc3RFN1cGdxTGtoNjhTU2h0czVkWER6U1dwaWs4c0FsNmJVTVpkemRGS1dxbkhQeDdaQXk0c3U3Qy1NaEFkVmk1OHM1NXljNEZDaktRMnVHYWdERTdZemNnd1RQ?oc=5",
+  "ts": 1796534280,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "healthcare & pharma"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.911
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Cabinet approves ₹62,500 crore MPMS - DD News",
+  "text": "Cabinet approves ₹62,500 crore MPMS DD News",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRXJPRUIwRkdldnlzRTg1cGttSFFRSlJSWFdNcFdvanh0MWQzenBOYXhHMG4wNTRKWFN3eVZBeGNHMHpQRUVpM3BBMUJQQkVWRURjOU13dk55aWxhU005ai1HN090UDItNFhNRUxKd2RnV3dUMnRkUEFjQTJTYkdsb2xpTE5OSF9rUHJQaWwyRWVicXJvZFc5VDRCVkhNQmNERU9vVjZpQXVQQTNBWUZ3UFdKVHdQd0NZMFE?oc=5",
+  "ts": 1796526142,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.836
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "The New Era of Indian Agriculture and Allied Sectors - www.pib.gov.in",
+  "text": "The New Era of Indian Agriculture and Allied Sectors www.pib.gov.in",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUZxUkRCX05waVZTZThYT1g1a2h3NXFOTGlfSFFTS0lTTVBDcTl5eXhQZW03aHNzY0E2R0U1VWs3VXNzN2hYRkRpdTJWeGx6MXB0VEpPMGI2dkxzdmg5bmJnSFZhdDRKODlmLW1hb0wzbDh2N3lQQzNwaXRKWXhBbmlWY09ia2FJRXJvTW1Wd2NSMjhkcnYxTEhn?oc=5",
+  "ts": 1796506718,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.656
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Government taking measures to address inflation issue, says FM Sitharaman",
+  "text": "Retail inflation breached the RBI’s tolerance limit of 6 per cent in October and touched 6.09 per cent",
+  "url": "https://www.thehindubusinessline.com/economy/government-taking-measures-to-address-inflation-issue-says-fm-sitharaman/article71781221.ece",
+  "ts": 1796485138,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fmcg & retail"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.656
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "FM to nudge industry on salary hikes as tax cuts boost balance sheets",
+  "text": "Finance Minister Nirmala Sitharaman says fiscal deficit target will be met; is hopeful about quick resolution of UK scotch whiskey tax dispute",
+  "url": "https://www.thehindubusinessline.com/economy/fm-to-nudge-industry-on-salary-hikes-says-fiscal-deficit-target-will-be-met/article71781143.ece",
+  "ts": 1796485017,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.655
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "EVs Slashed Global Fuel Consumption Massively In 2025 - InsideEVs",
+  "text": "EVs Slashed Global Fuel Consumption Massively In 2025 InsideEVs",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzX2s1TXprZnpOTzh3M0JReHVPNnBISHJnajlxejVud2w4cmdobUhDQzA1U3Uza2NBYTlGLTBBY1VEellUbWQ5TktnZXFrbkJ0ZWRKREZKdG5pajJSVVc2NXFoVU83OUduSWctTURyUk9kS3c?oc=5",
+  "ts": 1796497310,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.569
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "RBI Monetary Policy December 2026: Repo Rate Raised to 6% and Key Regulatory Measures - TaxGuru",
+  "text": "RBI Monetary Policy December 2026: Repo Rate Raised to 6% and Key Regulatory Measures TaxGuru",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb0R4Z3Z4V3NCNmFKc3E4bmpRZWVtMUlpOHBCOFpzZG5ueUp4aXZkOTVLSUVvckpkdy00eHdPYm5VMHhaUkluQnlNNTRJc1E2WGkyS3E0R1VHWnBrOVNZVkRsbWxBd2U4RUN3WkdyRC1oaDBPWnZVNThBQXZnYkIxYzRhZkFLX3ZRUnZIU2VocGdUT1VzS3AzMnJlQ2FYVGpuNUpQWmtTcDRSUmtqNDhETnl3V3UzS3gxTW0xM3N3S3FCbkxlQ3A1SQ?oc=5",
+  "ts": 1796496787,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.564
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "LTCG, STT tax relief on 2027 Budget radar; govt examining industry suggestions, says FM Sitharaman",
+  "text": "Finance Minister Nirmala Sitharaman stated the government is evaluating suggestions regarding long-term capital gains tax and securities transaction tax. She acknowledged industry participants are seeking a reduction in the tax burden on investors. Sitharaman highlighted the importance of deepening India’s bond market while ensuring equity markets continue to grow. She expressed confidence in sustaining recent foreign portfolio investment inflows into Indian equities.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/ltcg-stt-tax-relief-on-2027-budget-radar-govt-examining-industry-suggestions-says-fm-sitharaman/articleshow/136479475.cms",
+  "ts": 1796471906,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.534
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Cochin Shipyard to invest ₹14.47 crore in three Keralam deep-tech start-ups",
+  "text": "Cochin Shipyard to acquire equity stakes in Savtoa Software Technologies Pvt Ltd, Vashishtha Research Pvt Ltd and Skeyebots Pvt Ltd",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/cochin-shipyard-to-invest-1447-crore-in-three-keralam-deep-tech-start-ups/article71780610.ece",
+  "ts": 1796471560,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.53
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally - EnergyNow.com",
+  "text": "Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally EnergyNow.com",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkp0Q2hNMmJIWS1RLTBFWUNVZnlydF9NemhEVEVhcWJzV29TX1huZGlNUUpFRFMxSkljQkY0RUxlVmxKUThDWlJHRFJXcXdVdVF5a2hINlV5NlEtSG1rR05zMGtUb2VUbEJoTUFZUERJRE1Oc1hIUmlzU3l5UEpSeG5Xc1BVNUI1TFFUekVfVGdqcDhvQ2VfOXZhbXR0OTExNGJJRF9oOHdqbUpKZGc?oc=5",
+  "ts": 1796491639,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.516
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 100.427 — -4.23% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796543866,
+  "engagement": 423,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 10.23
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 159 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796543866,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Delhi — PM2.5 daily mean up to 138 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796543866,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 92.98 — -1.00% in 30 days (rupee stronger)",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796543866,
+  "engagement": 100,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "neutral",
+  "sectors": [],
+  "pain": [],
+  "score": 2.0
+ }
+]
