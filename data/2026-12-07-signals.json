@@ -1,0 +1,940 @@
+[
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "₹20 Ki Jhal Muri ₹60 Mein Bechi — Phir Bhi 2 Ghante Mein Sold Out!",
+  "text": "₹20 Ki Jhal Muri ₹60 Mein Bechi — Phir Bhi 2 Ghante Mein Sold Out! Jahan Bagal Mein ₹20 Mein Taaza Jhal Muri Mil Rahi Thi, Wahin Ek 22 Saal Ki Ladki Ne Bina Milaaye ₹60 Mein \"Shake & Eat Jhal Muri Jar\" Becha — Aur 2 Ghante Mein Saara Maal Khatm! Jaaniye Is Smart Business Idea Ka Raaz. #BusinessIdea",
+  "url": "https://www.youtube.com/watch?v=vkvJbuexgdY",
+  "ts": 1796541988,
+  "engagement": 1384,
+  "label": "36,706 views · 0 comments",
+  "pain": [
+   "sold out"
+  ],
+  "score": 9.183
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Why I'd Pay 10 Times More for AI",
+  "text": "Start Selling 3D Printed Products in 30 Seconds with Portals. https://www.slant3d.com/portals About Slant 3D Slant 3D is working to make manufacturing lower cost and more accessible so that creators can can bring thier products to market Slant 3D's Large-Scale 3D Print Farms utilize 1000's of FDM 3D printers working 24/7 to offer limitless scalability and unparalleled flexibility. Whether it's",
+  "url": "https://www.youtube.com/watch?v=ZsdEvxZ5Zu0",
+  "ts": 1796583611,
+  "engagement": 161,
+  "label": "5,770 views · 26 comments",
+  "pain": [
+   "i'd pay"
+  ],
+  "score": 8.077
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "3 മണിക്കൂറിൽ 200 T-Shirts Sold Out! 😳 | MyDesignation Story",
+  "text": "3 മണിക്കൂർ. 200 T-shirts. SOLD OUT! 👕🔥 ഒരു ചെറിയ flea market stall-ൽ തുടങ്ങിയ journey ഇന്ന് ₹40 കോടി Series A funding-ലേക്കും ഏകദേശം ₹175 കോടി valuation-ലേക്കും എത്തി! ഇതാണ് MyDesignation എന്ന മലയാളി streetwear brand-ന്റെ story. ✨ അവരുടെ growth strategy എന്തായിരുന്നു? * Own website വഴി majority sales. * Customers തന്നെ പുതിയ designs തീരുമാനിക്കുന്നു. * Malayalam identity-യും culture-ഉം brandin",
+  "url": "https://www.youtube.com/watch?v=wcRmj1_FP50",
+  "ts": 1796576635,
+  "engagement": 67,
+  "label": "1,432 views · 1 comments",
+  "pain": [
+   "sold out"
+  ],
+  "score": 7.409
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Worth open sourcing my workout app?",
+  "text": "Hey HN, I made a workout app to generate plans and go through them at my home gym. I’ve been improving it for over 6 months now. It’s all on LAN and doesn’t need AI or anything external to run. It’s imperfect but super helpful and has saved me a boat load in subscriptions / trainers. It’s science based to build a 4 day workout with the core movement patterns and a bunch of accessory work for injury prevention (but other plans can be generated eg change workout count, time per session, etc.) There are a ton of workout apps. Is it worth spending energy to release this for free? Would anyone actually use it or is it just a waste of time? I only have the code for now so I’d need to package it in Docker and maybe make an iPhone app to make it easy for people to try? I don’t really want to host a web version and deal with people’s logins and stuff idk? Anyone could make this and many have so it doesn’t really feel worth releasing but I also know so many people struggle with workouts and flipping through the App Store it looks like hot sexy garbage with in app upsells so maybe my boring free app would be enjoyable?",
+  "url": "https://news.ycombinator.com/item?id=50784431",
+  "ts": 1796570072,
+  "engagement": 15,
+  "label": "1 pts · 7 comments",
+  "pain": [
+   "waste of time"
+  ],
+  "score": 7.306
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Any Prompt Injection?",
+  "text": "As we step into the era of AI agents, it seems like prompt injection should have become a main concern. But I feel like for the last half of the year I've noticed fewer headlines about prompt injection and much more about LLM curated cyber attacks and agent breaches. Why is there no widespread discourse on prompt injection? What are your thoughts?",
+  "url": "https://news.ycombinator.com/item?id=50787779",
+  "ts": 1796591409,
+  "engagement": 9,
+  "label": "5 pts · 2 comments",
+  "pain": [
+   "why is there no"
+  ],
+  "score": 7.014
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "How to use private apps without Play Protect nightmare? (Android)",
+  "text": "I have built a custom android app that looks at my screen and helps me be more productive. It blocks YouTube and all that, very custom to my workflow. So it has maximum android accessibility permissions. However, when I installed it, banking apps keep throwing alerts and they do not allow sending a transaction if the app has the accessibility permissions. How do I overcome this situation? How can I make sure my own app is recognized as safe in my own Android mobile.",
+  "url": "https://news.ycombinator.com/item?id=50791073",
+  "ts": 1796617620,
+  "engagement": 4,
+  "label": "2 pts · 1 comments",
+  "pain": [
+   "nightmare"
+  ],
+  "score": 6.534
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "When Should You Give Up on a Startup Idea? #saas #startup #founders",
+  "text": "\"I made the product but can't seem to find any buyers. When do you know it's time to give up?\" My very first startup was rendered obsolete within a few months of launching. I built it for me, it took off on the market, then came the copycats, the IT issues, the customers and complaints, and it wasn't worth it anymore. So whenever you're building software: first, make sure it's something you your",
+  "url": "https://www.youtube.com/watch?v=v_FJaTRle6E",
+  "ts": 1796602890,
+  "engagement": 1,
+  "label": "8 views · 0 comments",
+  "pain": [
+   "complaints"
+  ],
+  "score": 5.202
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "3 Common Problems Small Business Owners Face #shorts #digitalproductsbeginners #businessowners",
+  "text": "Are you a small business owner struggling with customer enquiries, sales and follow-ups? Here are 3 common small business problems: Getting enquiries but not enough sales. Forgetting customer follow-ups. Not tracking customer details properly. Follow Gowtham Digital Shelf for practical business tips, sales strategies and digital tools. Subscribe for more! #SmallBusinessTips #BusinessGrowth",
+  "url": "https://www.youtube.com/watch?v=hh5iHi6UUwA",
+  "ts": 1796563831,
+  "engagement": 0,
+  "label": "85 views · 0 comments",
+  "pain": [
+   "struggling with"
+  ],
+  "score": 4.358
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50787332",
+  "ts": 1796588496,
+  "engagement": 1339,
+  "label": "631 pts · 354 comments",
+  "pain": [],
+  "score": 8.092
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Making open-source models reliable research assistants for mathematicians",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50784883",
+  "ts": 1796573081,
+  "engagement": 1517,
+  "label": "887 pts · 315 comments",
+  "pain": [],
+  "score": 8.079
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "LLM UI smells and how to avoid them",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50783703",
+  "ts": 1796564171,
+  "engagement": 1543,
+  "label": "929 pts · 307 comments",
+  "pain": [],
+  "score": 8.014
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Anonymous Lean proof of resolution of singularities",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50790089",
+  "ts": 1796608738,
+  "engagement": 828,
+  "label": "374 pts · 227 comments",
+  "pain": [],
+  "score": 7.779
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "NSA weighing restrictions on AI-powered cryptography work",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50787397",
+  "ts": 1796588953,
+  "engagement": 893,
+  "label": "299 pts · 297 comments",
+  "pain": [],
+  "score": 7.674
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50790743",
+  "ts": 1796614888,
+  "engagement": 600,
+  "label": "426 pts · 87 comments",
+  "pain": [],
+  "score": 7.5
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50788769",
+  "ts": 1796597589,
+  "engagement": 574,
+  "label": "372 pts · 101 comments",
+  "pain": [],
+  "score": 7.294
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Cracking the cryptogram in a Zürich law firm's window",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50785014",
+  "ts": 1796574037,
+  "engagement": 681,
+  "label": "519 pts · 81 comments",
+  "pain": [],
+  "score": 7.254
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+  "text": "https://edc.intel.com/content/www/us/en/design/ipla/software... https://edc.intel.com/content/www/us/en/design/products/plat... https://edc.intel.com/content/www/us/en/design/products/plat... https://edc.intel.com/content/www/us/en/design/products/plat...",
+  "url": "https://news.ycombinator.com/item?id=50781892",
+  "ts": 1796543627,
+  "engagement": 628,
+  "label": "324 pts · 152 comments",
+  "pain": [],
+  "score": 6.888
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50790598",
+  "ts": 1796613571,
+  "engagement": 321,
+  "label": "131 pts · 95 comments",
+  "pain": [],
+  "score": 6.838
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "How fast can you break an elliptic curve?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50785772",
+  "ts": 1796579044,
+  "engagement": 418,
+  "label": "264 pts · 77 comments",
+  "pain": [],
+  "score": 6.793
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "\"ARR\" Stands for \"Fraud\"",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50789142",
+  "ts": 1796600732,
+  "engagement": 336,
+  "label": "170 pts · 83 comments",
+  "pain": [],
+  "score": 6.766
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50788025",
+  "ts": 1796592816,
+  "engagement": 273,
+  "label": "173 pts · 50 comments",
+  "pain": [],
+  "score": 6.477
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50790538",
+  "ts": 1796613045,
+  "engagement": 226,
+  "label": "86 pts · 70 comments",
+  "pain": [],
+  "score": 6.469
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50785178",
+  "ts": 1796575111,
+  "engagement": 295,
+  "label": "127 pts · 84 comments",
+  "pain": [],
+  "score": 6.394
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "FreeCAD 26.3 released, moving to three releases a year",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50790663",
+  "ts": 1796614312,
+  "engagement": 181,
+  "label": "91 pts · 45 comments",
+  "pain": [],
+  "score": 6.25
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50787943",
+  "ts": 1796592382,
+  "engagement": 217,
+  "label": "143 pts · 37 comments",
+  "pain": [],
+  "score": 6.235
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50790856",
+  "ts": 1796615838,
+  "engagement": 164,
+  "label": "108 pts · 28 comments",
+  "pain": [],
+  "score": 6.162
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "ПОДРАБОТКА В ЮЖНОЙ КОРЕЕ #еда",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=ct11fqcsZ80",
+  "ts": 1796551219,
+  "engagement": 4066,
+  "label": "84,850 views · 209 comments",
+  "pain": [],
+  "score": 6.016
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "₹10 లక్షలతో MILLION BUSINESS? మిల్లెట్స్‌లో ఇన్ని అవకాశాలా! #shorts #telugupodcast",
+  "text": "**Millet Business Ideas in India | Millet Processing Business | Start with ₹5–10 Lakhs | Telugu** మిల్లెట్స్‌తో కేవలం ఆరోగ్యకరమైన ఆహారమే కాదు… మంచి వ్యాపార అవకాశాలను కూడా సృష్టించవచ్చు! తక్కువ పెట్టుబడితో Millet Processing Unit ప్రారంభించి పెద్ద స్థాయిలో వ్యాపారాన్ని అభివృద్ధి చేసుకోవచ్చని మీకు తెలుసా? మన దేశంలో మిల్లెట్స్, సుగంధ ద్రవ్యాలు వంటి వ్యవసాయ ఉత్పత్తులకు Processing, Value Addition, Exp",
+  "url": "https://www.youtube.com/watch?v=MeH-nzjIFvw",
+  "ts": 1796553033,
+  "engagement": 3396,
+  "label": "106,587 views · 8 comments",
+  "pain": [],
+  "score": 5.908
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The Story of The APA: Turning Beatings Into Business",
+  "text": "Support Wrestling Bios: https://www.patreon.com/wrestling_bios Back-up Channel / RTW Highlights: https://www.youtube.com/@wrestlingbios2/ Sweet Merch: https://www.wrestlingbios.com X: https://www.twitter.com/wrestlingbios In the WWF Attitude Era Bradshaw and Faarooq were willing to protect just about anybody... as long as they got paid. When the Mean Street Posse offered The Acolytes money for pr",
+  "url": "https://www.youtube.com/watch?v=lTGjYbGWb0U",
+  "ts": 1796586331,
+  "engagement": 2091,
+  "label": "38,483 views · 177 comments",
+  "pain": [],
+  "score": 5.88
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: German Enigma Machine Walkthrough",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50788058",
+  "ts": 1796593010,
+  "engagement": 147,
+  "label": "127 pts · 10 comments",
+  "pain": [],
+  "score": 5.837
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Learnings from running an LLM honeypot network",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50787125",
+  "ts": 1796587337,
+  "engagement": 139,
+  "label": "101 pts · 19 comments",
+  "pain": [],
+  "score": 5.727
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Infinity Candle Business Idea | Permanent Candle Business Idea | Wax Free Candle Idea",
+  "text": "Infinity Candle Business Idea | Permanent Candle Business Idea | Wax Free Candle Idea",
+  "url": "https://www.youtube.com/watch?v=UDwukdIx7wY",
+  "ts": 1796574919,
+  "engagement": 1945,
+  "label": "25,635 views · 22 comments",
+  "pain": [],
+  "score": 5.724
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "WORK DAY #59 Rainy Day |New Business Ideas💡New Ghar ka Kam | Big Project, Profit, Hamza Sidhu Mahal",
+  "text": "https://aqibasorganic.com/",
+  "url": "https://www.youtube.com/watch?v=gsUjR-hOGm0",
+  "ts": 1796548261,
+  "engagement": 2534,
+  "label": "48,704 views · 131 comments",
+  "pain": [],
+  "score": 5.661
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Start a Drone Cleaning Business in India Before 2027",
+  "text": "Drone Cleaning Business in India – Discover a new business opportunity for 2027! Specialised cleaning drones are being used for cleaning glass buildings, skyscrapers, solar panels and large commercial properties. In this video, explore how drone cleaning technology works and how entrepreneurs can explore opportunities in the industrial cleaning and solar panel cleaning business. Learn about dro",
+  "url": "https://www.youtube.com/watch?v=08_Ba4h-AvA",
+  "ts": 1796562551,
+  "engagement": 1806,
+  "label": "35,200 views · 80 comments",
+  "pain": [],
+  "score": 5.558
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "पैसे छापणारे 8 व्यवसाय ! 😱 | जागा बघून व्यवसाय निवडा | Business Idea in Marathi #badabusiness",
+  "text": "पैसे छापणारे व्यवसाय ! 💰 1. मुलींच्या वसतिगृहासमोर - पाणीपुरीची गाडी ठेवा. 2. मुलांच्या रुग्णालयासमोर - खेळण्यांचे दुकान ठेवा. 3. कार वॉश सेंटरच्या समोर - सलून उघडा. 4. आयटी कंपनीसमोर - चहा आणि सिगारेटचे दुकान लावा. 5. जिमसमोर - अंड्याचे दुकान लावा. 6. उद्यानाबाहेर - आईस्क्रीमची गाडी ठेवा. 7. कोर्टाबाहेर - टायपिंग आणि झेरॉक्सचे दुकान उघडा. 8. कारखाना परिसरात - टिफिन सेवा सुरु करा. जागा योग्य असे",
+  "url": "https://www.youtube.com/watch?v=At4fhQOCxaA",
+  "ts": 1796560418,
+  "engagement": 1853,
+  "label": "159,926 views · 0 comments",
+  "pain": [],
+  "score": 5.556
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50788834",
+  "ts": 1796597991,
+  "engagement": 94,
+  "label": "66 pts · 14 comments",
+  "pain": [],
+  "score": 5.421
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Copper Scrap Business #business #entrepreneur #businessgrowth #businessideas #startup",
+  "text": "Copper Scrap Business in India. How much can you earn from Copper Scrap Business? Reality of Copper Scrap Recycling Business in India. #business #businessgrowth #businessideas #entrepreneur #startup #finance",
+  "url": "https://www.youtube.com/watch?v=MVu3sq5yyQE",
+  "ts": 1796539324,
+  "engagement": 1640,
+  "label": "30,761 views · 24 comments",
+  "pain": [],
+  "score": 5.276
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Nariyal Ke Chhilke Se ₹1.3 Lakh 🤯 #shorts #viral #business #stixio_official",
+  "text": "Nariyal Ke Chhilke Se ₹1.3 Lakh 🤯 #shorts Mandir aur thelon ke bahar jalaye jaane wale sukhe nariyal ke chhilkon se ek ladke ne ₹60,000 ki machine laga kar ₹1.30 lakh mahina ka Cocopeat aur Coir Fiber business khada kar diya! ​Keywords: cocopeat business in india, coconut husk business idea, waste to wealth business hinglish, terrace gardening cocopeat, low investment manufacturing business,",
+  "url": "https://www.youtube.com/watch?v=XjjFnNOW6us",
+  "ts": 1796557318,
+  "engagement": 1150,
+  "label": "19,250 views · 1 comments",
+  "pain": [],
+  "score": 5.196
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Claude দিয়ে ভাইরাল ভিডিও বানিয়ে ইনকাম | make money online | make money with ai | claude ai",
+  "text": "Viral Ai Video Creation Prompt : https://docs.google.com/document/d/1DgfS0lMARapxUYlvKc39L-ThAc186UR-Jl_stxVb_r8/edit?usp=sharing _____________________________________________________________________________ How I earned using Claude AI💰 In this video, I show you my complete step-by-step method to make money online with AI, from creating viral 2D animation videos with Claude to uploading them on",
+  "url": "https://www.youtube.com/watch?v=ifPDWn8xjNc",
+  "ts": 1796553328,
+  "engagement": 1195,
+  "label": "13,640 views · 317 comments",
+  "pain": [],
+  "score": 5.186
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "5 AI Tools You NEED to Know Before 2027",
+  "text": "🚀 Try BITRIX24 : https://www.bitrix24.com/~S1xdl The AI world is moving faster than ever. In this video, we look at 5 AI tools you should know before 2027, from AI video generation to AI agents that run on their own. Whether you're a creator, a professional or just curious about where AI is heading, these are the tools to watch. 💡 WHAT YOU'LL DISCOVER: MAGI-2 by Sand AI: next-level AI video ge",
+  "url": "https://www.youtube.com/watch?v=00mdyu0Zka4",
+  "ts": 1796597395,
+  "engagement": 631,
+  "label": "42,400 views · 10 comments",
+  "pain": [],
+  "score": 5.15
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Ek Dukaan, 3 Dhandhe = ₹90,000 🤯 #shorts",
+  "text": "Ek Dukaan, 3 Dhandhe = ₹90,000 🤯 #shorts Main road par ₹35,000 kiraye ki ek dukaan lekar is ladke ne andar ₹1 ka samaan nahi rakha — balki din ko 3 shift (Poha, Tiffin, Momos) mein baant kar aur packing-safai service jod kar ₹90,000 mahina ka business khada kar diya! ​Keywords: three shift shop business idea, ek dukaan teen dhandhe, commercial sublease business india, low investment business",
+  "url": "https://www.youtube.com/watch?v=ZNHgRgu_d4E",
+  "ts": 1796536696,
+  "engagement": 1409,
+  "label": "48,382 views · 3 comments",
+  "pain": [],
+  "score": 5.146
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "OpenAI OpenWorks Pays Up to $8,000 a Month to Teach AI",
+  "text": "OpenAI’s OpenWorks partners can earn up to $8,000 a month teaching AI to small businesses. The pilot is running in 20 U.S. communities. If you’re selected, you’ll help local restaurants, shops, or manufacturers use AI on a project they choose. Here are 4 things to know before you apply. 1. Plan for at least 4 full days a month helping local businesses, plus 1 monthly workshop. 2. OpenAI pays par",
+  "url": "https://www.youtube.com/watch?v=NZVoN2ZSN-Q",
+  "ts": 1796575525,
+  "engagement": 724,
+  "label": "12,722 views · 90 comments",
+  "pain": [],
+  "score": 5.043
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "16-Year-Old AI Millionaire Meets Putin! #shorts",
+  "text": "Meet Raul John Aju, the young Indian entrepreneur behind AIRealm Technologies and ThinkCraft. From building an AI startup at 16 to meeting Vladimir Putin! : AI Startup | Indian Startups | Young Entrepreneur | Business Ideas | AI Technology | Startup Stories | Business Case Study. : #ai #artificialintelligence #aistartup #entrepreneurship #businessideas #indianstartups #startupstories #young",
+  "url": "https://www.youtube.com/watch?v=pIPoQcrckwA",
+  "ts": 1796541752,
+  "engagement": 1080,
+  "label": "18,514 views · 13 comments",
+  "pain": [],
+  "score": 5.008
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Are PRs still the right way to review AI written code?",
+  "text": "PR's were created before AI. They assume the person who opened it wrote the code and understands it, but that isn't always true anymore! I'm wondering how you guys are dealing with them now, and whether the concept of a PR should be updated for modern times? If you have opinions or ideas, hit me up, I'd love to chat :) (@DavidEstrine on X)",
+  "url": "https://news.ycombinator.com/item?id=50780860",
+  "ts": 1796530094,
+  "engagement": 111,
+  "label": "29 pts · 41 comments",
+  "pain": [],
+  "score": 4.964
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "And that’s on being freelance #fy #relatable",
+  "text": "And that’s on being freelance #fy #relatable",
+  "url": "https://www.youtube.com/watch?v=jnAxZTnYNuo",
+  "ts": 1796582713,
+  "engagement": 581,
+  "label": "6,247 views · 2 comments",
+  "pain": [],
+  "score": 4.957
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Gemini invented a birthday to start a business",
+  "text": "An AI was given $1,000 and three days to start a real business. Then an online form asked for its date of birth. Source Andon Labs, \"Make Me a Million-Bench\" (December 2026): https://andonlabs.com/evals/mmm-bench Fifteen businesses run by AI agents with real money, watched by the researchers the whole time. The company names shown on the cards (ACME & CO., GLOBOCORP, MEGACORP) are made up for th",
+  "url": "https://www.youtube.com/watch?v=Ue2c4OHfvVE",
+  "ts": 1796576407,
+  "engagement": 624,
+  "label": "27,464 views · 10 comments",
+  "pain": [],
+  "score": 4.948
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Use Claude Code Free & Unlimited - Make AI Websites, AI Agents & Automations, Claude Business",
+  "text": "Claude Code is free now! Claude Code has 2 parts - the AI model which is the brain and the Claude Code application which is like the body. When we pay for Claude Pro, we pay for the AI model. But we can use the Claude Code application for free with a different free AI model. In this video I will show you how to install claude code and Ollama, select the right free AI models for your computer, sta",
+  "url": "https://www.youtube.com/watch?v=DuywcnHq-mE",
+  "ts": 1796564068,
+  "engagement": 721,
+  "label": "19,767 views · 44 comments",
+  "pain": [],
+  "score": 4.934
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "One shop VS Franchise 🔥 - 5 years. #business #franchise #shorts #shopping",
+  "text": "One Shop Sells Products. A Franchise Replicates A System. 👑 Don't just build a shop that needs YOU. Build a system that works WITHOUT you. 🚀 Are you building a shop or building a system? Be honest 👇 Comment \"FRANCHISE\" if you want to scale like this 💬 Save this 🔖 Share this to a food business owner who needs to see this 🤝",
+  "url": "https://www.youtube.com/watch?v=4wxanzmJNv8",
+  "ts": 1796563423,
+  "engagement": 659,
+  "label": "37,807 views · 1 comments",
+  "pain": [],
+  "score": 4.866
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India Basmati survey: Govt & Trade differ on acreage, agree on higher crop",
+  "text": "The reports assume significance amid the government’s concern over price rise in domestic prices of non-Basmati rice and also its plans to put curbs on their exports",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/india-basmati-survey-govt-amp-trade-differ-on-acreage-agree-on-higher-crop/article71783549.ece",
+  "ts": 1796560560,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages",
+   "msme & exports"
+  ],
+  "direction": "headwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 9.128
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Auto dealers cautious on December sales due to high base, RBI repo rate hike",
+  "text": "On monthly retail sales passenger vehicles and two-wheelers recorded best-ever November, mainly led by rural sales",
+  "url": "https://www.thehindubusinessline.com/economy/auto-dealers-cautious-on-december-sales-due-to-high-base-rbi-repo-rate-hike/article71785746.ece",
+  "ts": 1796618926,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fmcg & retail",
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.469
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "ET Analysis: The EMI paradox in RBI’s rate hike - Longer tenure or higher monthly payment?",
+  "text": "Rate hikes are intended, among other things, to restrain demand. If a home loan borrower continues paying the same EMI because the tenure is extended, there is no immediate squeeze on monthly disposable income. But a longer repayment period could constrain future spending, achieving the demand restraint over time rather than immediately. The pain is merely postponed. The borrower stays in debt longer and pays more interest over the life of the loan, though the tenure could shorten again when interest rates fall. There is also a group of borrowers who cannot so easily push the pain into the future.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/et-analysis-the-emi-paradox-in-rbis-rate-hike-longer-tenure-or-higher-monthly-payment/articleshow/136508192.cms",
+  "ts": 1796583395,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.14
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Milma cuts 500 ml milk pack by 50 ml, price unchanged, to help dairy farmers",
+  "text": "Dairy farmers in Keralam are facing an unprecedented crisis, mainly because of a shortage of cattle feed, Minister Bindhu Krishna says",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/milma-cuts-500-ml-milk-pack-by-50-ml-price-unchanged-to-help-dairy-farmers/article71783516.ece",
+  "ts": 1796554467,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 6.872
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "CBIC set for major customs warehousing overhaul from Jan 1",
+  "text": "India is preparing to reform its customs warehousing framework by mandating electronic tracking of bonded cargo. Proposed changes include a minimum solvency requirement for public warehouses and duty-linked transit insurance. The revised system aims to enhance trade logistics and strengthen the supply-chain infrastructure. Warehouse operators will need to comply with new digital management and reporting requirements. These reforms are effective from January 1 next year and will focus on accountability.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/cbic-set-for-major-customs-warehousing-overhaul-from-jan-1/articleshow/136496230.cms",
+  "ts": 1796545768,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance",
+   "logistics",
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 6.791
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "RBI's jumbo hike makes economists lift their India peak rate forecasts",
+  "text": "The RBI’s surprise 50-basis-point repo rate hike to 6% has prompted economists to raise their terminal rate forecasts to 6.50%, signalling a potentially prolonged monetary tightening cycle. BofA Global Research, Capital Economics and Axis Bank expect further rate increases amid persistent inflationary pressures, elevated expectations and robust economic activity. Higher borrowing costs could moderate household spending and economic growth.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-jumbo-hike-makes-economists-lift-their-india-peak-rate-forecasts/articleshow/136515113.cms",
+  "ts": 1796619184,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.271
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "FM gets budget’s wish list from Gen Z: better-fitted schools, better teachers in schools, beyond AI skilling",
+  "text": "For the first time, Finance Minister Sitharaman held pre-budget consultation with ‘Yuva’, comprising of youth representatives from various sectors",
+  "url": "https://www.thehindubusinessline.com/economy/fm-gets-budgets-wish-list-from-gen-z-better-fitted-schools-better-teachers-in-schools-beyond-ai-skilling/article71783396.ece",
+  "ts": 1796573167,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "education",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.845
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "State-level curbs on non-subsidised fertilizers limit farmers’ choices: FAI",
+  "text": "Global shortages, State bans threaten availability of speciality and organic fertilizers",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/state-level-curbs-on-non-subsidised-fertilizers-limit-farmers-choices-fai/article71783371.ece",
+  "ts": 1796546843,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.601
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Organic chamomile export to Germany fetches over 70 pc higher price for Chhattisgarh produce",
+  "text": "The development is expected to open new opportunities for organic agricultural producers and exporters in Chhattisgarh",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/organic-chamomile-export-to-germany-fetches-over-70-pc-higher-price-for-chhattisgarh-produce/article71783235.ece",
+  "ts": 1796540289,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.54
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "ITGS 2026: Telangana readies 51 industrial parks for launch: Deputy CM",
+  "text": "The Government aims to make Telangana a 3-trillion economy by 2047, with its Telangana Rising 2047 vision",
+  "url": "https://www.thehindubusinessline.com/economy/itgs-2026-telangana-readies-51-industrial-parks-for-launch-deputy-cm/article71786140.ece",
+  "ts": 1796629200,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.164
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "SEA’s Bhopal Declaration sets 2047 vision for regenerative vegetable oil sector",
+  "text": "The declaration sets out SEA’s long-term vision of making regenerative agriculture an integral part of India’s vegetable oil value chains",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/seas-bhopal-declaration-sets-2047-vision-for-regenerative-vegetable-oil-sector/article71786135.ece",
+  "ts": 1796628800,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.16
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Bernstein calls RBI rate action \"too aggressive\", sounds caution over slowdown risk for India",
+  "text": "Bernstein's main concern is that monetary policy needs to account not only for the inflation visible today but also for the economic consequences of tightening tomorrow. It says a more measured approach by RBI could have served the economy better than another aggressive rate increase.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/bernstein-calls-rbi-rate-action-too-aggressive-sounds-caution-over-slowdown-risk-for-india/articleshow/136518584.cms",
+  "ts": 1796628547,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.158
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Diageo India bets on FTA-led demand, steps up push for ₹1,000 crore Johnnie Walker",
+  "text": "The FTA is expected to narrow the price gap between imported Scotch and premium Indian whiskies, potentially bringing international brands within reach of a wider base of aspirational consumers",
+  "url": "https://www.thehindubusinessline.com/companies/diageo-india-bets-on-fta-led-demand-steps-up-push-for-1000-crore-johnnie-walker/article71784808.ece",
+  "ts": 1796623806,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 3.114
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India's cotton imports set to hit record as El Niño slashes output",
+  "text": "India's cotton imports in the 2026/27 marketing ‌year, ⁠which began on October 1, are likely to rise 32% ⁠from a year earlier to a record 9.5 million tonnes",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-cotton-imports-set-to-hit-record-as-el-nino-slashes-output/article71785916.ece",
+  "ts": 1796622606,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 3.103
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Clean-tech bets backfire as investors navigate AI ‘Recalibration’",
+  "text": "The S&P Global Clean Energy Transition Index trades at about 17 times forward earnings, well below its average of 21 times over the past five years",
+  "url": "https://www.thehindubusinessline.com/economy/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration/article71785667.ece",
+  "ts": 1796614776,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.03
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "CAIT urges govt to formulate national trade policy",
+  "text": "CAIT expresses serious concern over unfair and unhealthy business practices adopted by certain large foreign-funded e-commerce companies",
+  "url": "https://www.thehindubusinessline.com/economy/policy/cait-urges-govt-to-formulate-national-trade-policy/article71783768.ece",
+  "ts": 1796563996,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ecommerce & d2c"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.56
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Southern Railway splits ₹757-crore Tambaram–Chengalpattu fourth line project over land acquisition hurdles",
+  "text": "Kalpataru Projects International Ltd is lone bidder for constructing Guduvancheri to Chengalpattu broad-gauge fourth line",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/southern-railway-splits-757-crore-tambaramchengalpattu-fourth-line-project-over-land-acquisition-hurdles/article71783734.ece",
+  "ts": 1796560963,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.532
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 100.427 — -4.23% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796633120,
+  "engagement": 423,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 10.23
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 170 µg/m³ (3 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796633120,
+  "engagement": 3,
+  "label": "3 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 8
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 92.98 — -1.00% in 30 days (rupee stronger)",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796633120,
+  "engagement": 100,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "neutral",
+  "sectors": [],
+  "pain": [],
+  "score": 2.0
+ }
+]
