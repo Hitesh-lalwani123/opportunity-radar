@@ -1,0 +1,1382 @@
+[
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Is learning a waste of time?",
+  "text": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes. They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin. It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn't seem all that far fetched when looking 5-10 years into the future) what's the point in learning these things? If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won't just be made obsolete by a smarter computer? The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road. Now I'm not so sure. And I don't know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something? How am I supposed to know what to invest my time into career-wise when things are changing so quickly?",
+  "url": "https://news.ycombinator.com/item?id=50797973",
+  "ts": 1796665056,
+  "engagement": 2014,
+  "label": "740 pts · 637 comments",
+  "pain": [
+   "waste of time"
+  ],
+  "score": 12.347
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Apple rejected app and went non-responsive, what to do?",
+  "text": "We are a small company building invoicing and bill management software for other small companies. We build this for European market, limited to few selected countries. Software is simple. Not going to link here to avoid self promotion. In a nutshell: you can create an invoice or receive a invoice or receipt. We've built companion apps for android and ios. Other than giving users ability to see their content it allows users to take a photo of accounting document that will be processed and uploaded into their account. Important clarifications: - users can create free account that is only limited to number of documents right from the app with no payment required (so registering a new account outside of the app is not required). Other than that they get full access to everything paying users have. - users can delete their account from the app. - users can not manage their subscription from the app, there are not upsell notifications and when users reach limits the app simply says \"You've reached your limit\". No callouts to go to website, pay for service etc. - we are not locking any other content or services behind paywall as the only content users have in the accounts is the one they've created. Android app has been accepted within ~week with no issues raised. With Apple we have been in the review-rejection loop for over month and a half. First the app has been rejected under 3.1.1 - Business - Payments - In-App Purchase guidelines. Here is the reasoning: We noticed that the app includes or accesses paid digital content, services, or functionality by means other than In-App Purchase [...]. Specifically: The app accesses digital content purchased outside the app, such as paid membership, but that content isn't available to purchase using In-App Purchase. We've appealed to that decision saying: - this is companion app - the app is usable for free and we do not upsell or lock any content, businesses use it to work with their own documents - we ask to be reconsidered under guideline 3.1.3(f): a free stand-alone app acting as a companion to a paid web-based tool, with no purchasing inside the app and no calls to action for purchase outside of it. After submitting an appeal we got rejected, this time under 3.1.3(c) - Enterprise Services: We noticed in our review that the app offers enterprise services that are sold directly to organizations or groups of employees or students. However, these same services are also available to be sold to single users, consumers, or for family use without using In-App Purchase. [...] But when providing access to an individual user, consumer, or for family use, you should use In-App Purchase. We've appealed. Gist: \"Only registered businesses (companies, or sole traders with a company ID) can issue invoices, so the service has no consumer or family use.\" Which again was rejected under same 3.1.3(c) with Apple pushing the same narrative of \"family can buy your app\". Hitting a dead end there we've filed an appeal to the app review board which was over a month ago. Not hearing from them at all for two weeks we've filed another appeal. Another two weeks go by. No answer. So last week we've appealed in app store connect to which we've got a reply: You already submitted an appeal on the Apple Developer site, the App Review Board will contact you directly once they've completed their investigation. So now that we are in a limbo — app store connect communication is being rejected saying that we need to wait for review board. Review board is not reaching out to us (all communication from Apple had a response within day or two). This has been nothing but frustrating. It feels like Apple is silently waiting for us to cave in and give them their 30%. Frustration is multiplied by the fact that there are apps like Hey or Basecamp operate under similar premise yet are measured differently. Is there anything else we can do? Somebody we can talk to?",
+  "url": "https://news.ycombinator.com/item?id=50796383",
+  "ts": 1796657321,
+  "engagement": 25,
+  "label": "3 pts · 11 comments",
+  "pain": [
+   "is there any",
+   "frustrating"
+  ],
+  "score": 11.741
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: The missing search feature for Messages that Apple refuses to build",
+  "text": "We all know searching the messages app on macOS is a frustrating experience. Looking for a link that was sent 3 months ago? Or wish you could bookmark a message? Impossible. Messages is 14 years old and is central to user's lives in the Apple ecosystem as almost all iPhone/iPad/Mac users send messages using this app across their personal and professional lives. Yet, to this day, search is unusable. Type a search term, and the entire UI is locked. And then it crashes. And it almost never finds anything relevant. I built Tedu (Pronounced thaedu, Tamil for search or find) to specifically solve all these problems. It's fully local, your chats never leave your machine, and all search data and processing takes place right on your Mac and stays there. I think it's pretty slick and has the potential to vastly improve the UX for people. The beta will run until I am satisfied with the state of the app for an App Store 1.0, so try complicated searches and let me know what works and what doesn't. Thanks!",
+  "url": "https://news.ycombinator.com/item?id=50800511",
+  "ts": 1796676762,
+  "engagement": 10,
+  "label": "6 pts · 2 comments",
+  "pain": [
+   "frustrating"
+  ],
+  "score": 7.025
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Widget Remote for Roku",
+  "text": "I am a Rubyist that has taken the opportunity to experiment with “vibe coding” (I don’t love that term) iOS and Mac apps for a while. This is the first one I’ve thought worth sharing with the world. None of the existing apps in the App Store appeared to address the issue I was having and were overpriced. That issue is every time I started using the official app it’d make me wait for it to re-scan my network for my television. I then asked myself: could I take this software and turn it up to 11? The main feature/improvement arrived with making it a home screen widget instead of having to open the app to use it. This greatly reduced the friction in starting/stopping the TV. I then iterated further by adding a Live Activity with a few useful buttons. No need to even leave the lock screen. As capable as Opus 5.5 is (the main model I’ve used for this app), I found the “vibe” of “vibe coding” to be far from true. To get this working well I ended up pulling in some Swift skills from Paul Hudson’s GitHub, and buying an MCP called “SwiftFairy” that does some more aggressive checking and correcting of the code. The biggest lesson has been that Opus skills in Swift is not as good as some of the web based languages and I wonder if that’s what is holding back the creation of more “native” or “Mac Assed” apps in the Apple ecosystem. Finally it’s been an opportunity to learn all the bureaucracy and pain of actually launching something in the Mac App store. I can now see why people avoid this. There are some CLIs for App Store Connect and I spent 4 hours getting my Meta Muse setup with its own Apple ID to have access to Apple’s app ad platform. It has surprised me to learn how many existing apps in this space are somewhat expensive annual subscriptions. Clearly they’re gaming the App Store search and placement. Would be happy to answer questions about my process and also if there is a way to DM on here I have free download codes I’m happy to share with my only ask being that you leave an app store review in the Mac App Store. If I can’t DM you here find me on X (mzagaja) https://x.com/mzagaja/status/2130108305674576369",
+  "url": "https://news.ycombinator.com/item?id=50803236",
+  "ts": 1796693956,
+  "engagement": 5,
+  "label": "1 pts · 2 comments",
+  "pain": [
+   "overpriced"
+  ],
+  "score": 6.552
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Selling AI coloring books on Amazon: Worth it or waste of time?",
+  "text": "Discover how AI can help you create children's coloring books and explore an online business through Amazon KDP. In this Worth It or Waste of Time episode, the creator compares online income opportunities before demonstrating Amazon product research, AI-generated coloring book illustrations using TEAMily AI Artifacts, and self-publishing through Amazon Kindle Direct Publishing. The revenue calcu",
+  "url": "https://www.youtube.com/watch?v=DEd1BlAB20w",
+  "ts": 1796644960,
+  "engagement": 25,
+  "label": "1,385 views · 0 comments",
+  "pain": [
+   "waste of time"
+  ],
+  "score": 6.495
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Has Anyone found any method to make LuaLaTeX Templates compile faster?",
+  "text": "I have developed accessibile LaTeX templates for some USA university dissertation but it takes a lot of time for the pdf compilation and requires overleaf paid plan. Is there any way to make that compile faster?",
+  "url": "https://news.ycombinator.com/item?id=50805328",
+  "ts": 1796715363,
+  "engagement": 1,
+  "label": "1 pts · 0 comments",
+  "pain": [
+   "is there any"
+  ],
+  "score": 5.605
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "K Rammohan Naidu cites aircraft shortage, ATF price hike for airfare surge - FlipItMoney",
+  "text": "K Rammohan Naidu cites aircraft shortage, ATF price hike for airfare surge FlipItMoney",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZVhOdnlEc0lkcEdfUWlDWkVQQ29XbVduS1lQQXFfSWFmT1NSQ0RVX05CRFpvV3JmWnBTVUQ3YUJuUmEwQmpvNHlWTm9rVUhaMUwxNmZ6TkxaRTloUGVqWEVJY1VNNm5namNScXlBT1FKMl91Ym42bVNsTUdPbFZpS2ZheVEzSkxPdW1Ob1dYeFhTTEkyeTNxR3lfWXRta3M5WkE?oc=5",
+  "ts": 1796724866,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.971
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Over 30,000 Complaints Expose Pakistan’s Mobile and Internet Problems - ProPakistani",
+  "text": "Over 30,000 Complaints Expose Pakistan’s Mobile and Internet Problems ProPakistani",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUs5dkVvUlV3X21tNWlzWHprdmNQY0dCVGE4N1BpQ3pDVVRIMjBBa0dsM2wtQlE1N2R4LS0zVkZiaEU3UGV3X2FDSXFUY25XUjJPRjUyTXg3V1FyQXlPME82TWl3UGJXVldnLXZtY1U1Y1FmNWZLeUpicEtLR09Kanhtd1pobTZJVmNWb2YwUXZaSjFLOWZvQkNLWjZ1Qk5MRkJFaDJR0gGrAUFVX3lxTFBicEJoOS1fMUJSZ1dsMDI4WTBLOHQ3cjQyVFNwczhjV0R5VUp1cU9LTVdPMzFyZGZQeXdULTZjcFVwVU84LS1QVldxLVRiM0stVWhnSGdmdzFES0xEb1Boczh3cWFvbFZoR0IyaWxWN0xBZ0Y4dUJ0OTFxQWppTlByZHF0YlBmNjV5VXZFRHFKbzFRWnhlWXJNOXNRYmNTbnVTOXE0SXQyaXdBZw?oc=5",
+  "ts": 1796724100,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.964
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "This Shopify Seller Keeps Selling Out of Stock — A $39/mo Micro-SaaS Idea #shorts",
+  "text": "\"However, marketplace connect doesn't seem to be syncing inventory as I keep receiving orders for items that aren't in stock on shopify... This has happened several times now and has resulted in my seller status on eBay tanking as I have to cancel the orders.\" — Shopify Community seller, 5 Apr 2025 Source: https://community.shopify.com/t/marketplace-connect-not-syncing-inventory/406378 Shopify Ma",
+  "url": "https://www.youtube.com/watch?v=jVwwvi68PF0",
+  "ts": 1796723200,
+  "engagement": 0,
+  "label": "8 views · 0 comments",
+  "pain": [
+   "out of stock"
+  ],
+  "score": 4.955
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "CMG Raises $10.3M to Tackle US Ammunition Shortage With Modular Plants - Israel Defense",
+  "text": "CMG Raises $10.3M to Tackle US Ammunition Shortage With Modular Plants Israel Defense",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xblJLbURCVWdqaVBSU0ozTG9VanRueEdRcDVOeTdLMXRUemM5cWczLU5PMHh3OWVoWmhZUGs3X2dJVFU5Q2xoQ0RUa3psZi1kZ3E4alNyeHU?oc=5",
+  "ts": 1796720423,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.93
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Popular cereal brands recalled nationwide after choking complaints - WSB-TV",
+  "text": "Popular cereal brands recalled nationwide after choking complaints WSB-TV",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHBXN2VmWDVSZGV5eUNNVG5pSC1peXA4Ykc0VVNiZDNFaUhWYno4clZ4ODB1U00ydFRmVlVxZ2xiMXRrUmkwcmZkRU1LT0VoXzQ1RmZ5VTQ2Qjh1NXpGZlVsUTVJT0V6VFp3ZUJ6OHJGZnpsbUdRRGdBQWNDZVVTRUp6U2Z6YTluNDRyMnh0bmQ3a0Z6VWNKWGg5UFIyb2hud1E0bmlzUG1OOW5EOHlmaTFWc1lLc1dkak9DMVlTSFlLdU9VSmfSAdoBQVVfeXFMTXlHaEFHYnZZaFh1SEpCc3JBTWtrTlVHYXdLSzI0RFUzbWkzT2J0Q1hUaDNWOFRGVUZpOWdkdEdCN2haYjFqc19SY1B0V2wyeEpVRVg3SUo4cEVpUUs4MXR5NWNpcGdiNHJ3VGkyREpCYkVJcUFCdXNaRkR4cFYtbU1Vai1IUDNtQ2tITkM4X1FCYThqekR1cXU4bldmUy1CelY2aFpKeVNkYWV6X3k0cE5oMG15Nm9lM1NXZFFoMGpJVkpMZ1pRSThNMFVyeUlaMEs0ajZ4M0owVFE?oc=5",
+  "ts": 1796720185,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.928
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Brokerage complaints down 25%, but questions raised over 'effectiveness' of investor risk profile survey items - 머니투데이",
+  "text": "Brokerage complaints down 25%, but questions raised over 'effectiveness' of investor risk profile survey items 머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GSGp5TGJ4bjdLbVJxNEJuNG15T3hhcnl3dlZUTldpU3hibnFwT0RGLVZYLWltcHhqTG1wYzBTdDU4WFNETFNtLWp5aEpaYXhkRHBCMkNEcmNlM0lXaVJ6b1FwX1RZOG9rYWl6ZA?oc=5",
+  "ts": 1796714523,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.875
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Volvo Infotainment Class Action Includes 3 States - Car Complaints",
+  "text": "Volvo Infotainment Class Action Includes 3 States Car Complaints",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR2t3Q01KRG1wTXFpS0J5dGRxaEtoYWU0S1M0OUxkUjd0M2RHOFpTZTFPenhyNXFtUzMwOERGZFVLV3hjYmdrbm5oSjkyNFBBSDQ0T0Q0cGVIN1pXVlZ6RUljMDlEZWc3VlQ0TENpTXQ1TnNRMnFudkFTcVc3TDdlV05kSE5vVXRCNmdZM3FiNA?oc=5",
+  "ts": 1796701090,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.751
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "GM, Ford Race to Avoid Chip Shortage as AI Demand Strains Supply - GuruFocus",
+  "text": "GM, Ford Race to Avoid Chip Shortage as AI Demand Strains Supply GuruFocus",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWU3QUJiOTdjYlhMYm5iUHpnU2dvdkZObzJqS0ZMU0F6SWtDNDFzMlpPWXlLaHpTZGIxcnJhVWdsT3JnMUEtRFR2eEY2ekJYNXhlc0hLNmJKU01sd3F0QlZsbV9DTGZjdUJhOHFJTEZvcDczdlUwX0hIMkt5U1lVT243QzRaZ3loRUdheTBLVWotWUpodzZGMnZ3TnVGTXpZT1I0VA?oc=5",
+  "ts": 1796698792,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.729
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Post recalling 22 varieties of cereal, including Walmart brand, because of choking, dental injury complaints - Food Safety News",
+  "text": "Post recalling 22 varieties of cereal, including Walmart brand, because of choking, dental injury complaints Food Safety News",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb1huT0NLTlRER3l5akNnOUhXal9uTkJJQnhQQy1XVF91MG5OVXloOTQxTjFXQXF0RnFlbHA2aWFEN3JwRk5fSkJTM29YLTkwRUhySDBoSlpsZWRPYVdfUWc1RE9wd0N6bC11Q3dzcklzTkFxb29vRFZlQUgzSlJEdXozOGhJcnVoTnBJOGRweGp5UjBGalFycHJseHd4QnJURGl2VlFmTUI3T08tUG9tdERyaHJNeHhieTRtQ1RBNW02eF9xaG1jRW1EY0VyNERiWjBwdUJrREpzOE9TX3c?oc=5",
+  "ts": 1796695362,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.698
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Steal your next SaaS idea from 200 G2 1-star complaints #shorts",
+  "text": "Free Chrome extension (100% local in browser): https://chromewebstore.google.com/detail/dgfgaddhngnclkginkklpjfnmncpgldl Extract 20 pages of G2 or Capterra reviews cleanly and paste them directly into Claude or ChatGPT to find top churn triggers and product gaps. #shorts #microsaas #indiehacker #g2 #claude #saas #chromeextension #reviewpulse",
+  "url": "https://www.youtube.com/watch?v=26i4oG3GuJ0",
+  "ts": 1796641227,
+  "engagement": 1,
+  "label": "4 views · 1 comments",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.678
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Japan sets AI adoption targets for sectors facing labor shortages - 毎日新聞",
+  "text": "Japan sets AI adoption targets for sectors facing labor shortages 毎日新聞",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwcGY4YmxERVoxZDFoQjJBRDdFWXQzdnVld1RXWnRKV3o3b1pWZjlWQVpUc3lOQjVCcXp2WGREM3RnY1pVQThubU4xRVJpYWltZjdFQXpuRFN4Y3ZjMlZqUTUtNnY0TEJDaDlrdHhuaG45UQ?oc=5",
+  "ts": 1796691614,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.663
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "1,715 consumer complaints addressed in Nov - Business Recorder",
+  "text": "1,715 consumer complaints addressed in Nov Business Recorder",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeFAtY2s1NTVNblBGVjZ2d0xiVk4yOVduMTV3ZGtURDA5ZTV1UFlfRnJmNTdmYnhBbkNEWS1QSlRyYTQzMkV0bEFzM2tQVVZsQlB1YUk3YW1wNnp4Y3BvekhMN2hjMVkwQmh3WWE0SmVleThjZDM1aWJSQUxrR1Fnb3FFVzk3Q0df0gFWQVVfeXFMTzNKbXltQW5KMXNHSTFTUEtMMExDVFZGUmk1cEtabXNmemRsbS1mQ01jZ1FWaUprS3VaN2JDQUQxQVlTVWFSMGZhcjV5MXlHc1NTX1dlZWc?oc=5",
+  "ts": 1796688735,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.636
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Holy cow! Dairy shortages threaten India's festive and wedding feasts - The Economic Times",
+  "text": "Holy cow! Dairy shortages threaten India's festive and wedding feasts The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSk95ZHJfVy16SG9WQ1o4VVNKaVZYOEREb3MtSEVtVTVnS2tHcDBWdDhqelVkbF93WEFlRTh3VFBnNEhTb3N0S0xIXzBnb1hsUVFCRGpJakF6ekxENFRlbzFzQ0J5a0t1RjFIWVRNakYzX0VHYU10VEpOZHpHZ3liYlRFSHJPOUxJQVVaMGdOVHFnY2xlWGZYQnBrSmpFMW5SZk5YYi12MThULVptaXA3ODhkeERSNTJrT3JzbWdwMjZJcTFMMnA4ZTF4NWtQemJzeG9xbVo5eGpSeFBXTVlkV05ZTk42cWkzdG83ZGdxdjVWU0dnUXBIV0lUenlOTmtZeS1aQzRXcVRSbjVXdF9OcFVjaUFJbXFEOU1DeNIBogJBVV95cUxOQUg0RWtkZ2tqWG9iTFFpRDdyeWRDUjA4dkZpSmtXc19yWk5XS3ZNMkREb25PQUgxR054OEh6UFlXQVFCNkZ1ZklmV2E0aGI1X1EzSEZXeFFKSTBOeVJHVEdXcHNrdTFzWEQ1SDFoZXBGV0R1NVdmOTV5NWpQeGY2NHpFX2J2QjFUWE5BVmhWbVoxVW1TS1Q3SWdfd0NYcjd1RVg5amxBdXhxTmU1Ql9sUHk1M0NZRzVvbnhTOXRweDl2WFNCMDBoQTFQeklwN1ZDRVpuNzUySk1KWDg0VHpYYzl3TGllakxRODRpVXctRWdYcnFwaE1KdXg2VkdfZ1FrSWxHbm95VlV3Ql9lWmhWMXVnMnFSQzBRdnVEYzAtZW4wZw?oc=5",
+  "ts": 1796688000,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.629
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "CHECK YOUR PANTRY: POST RECALLS CEREALS NATIONWIDE FOLLOWING CHOKING COMPLAINTS - Arundel News Network",
+  "text": "CHECK YOUR PANTRY: POST RECALLS CEREALS NATIONWIDE FOLLOWING CHOKING COMPLAINTS Arundel News Network",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSkVWbGVLeXBaa3ZQVkc4Q3FPNDluQjVSaVoyblBLU2EzTVNqWXZvVVhUbDYxbjY0bzJNaFpLWkVXcHNha1Y1cHppV2QzR0doZ3Z1SmZjeldqS2o0NUhOQkZ6S0tQSE0xT2lCRC1hMkFFa1pFNi1LVG4tMTZhcTJWZEhHMWFGVG9ucXVmUEtPN3d6dVlJUDc2bDNudllVbEY1RzZxa2F2QWV3RnkzRlFtNERIY1lJNzFFN1kwWjd5RU1BZFBvTkZ2VTdFYU9vTTQ0eWFIcWdzOGRQcWZzOTNfVG91cHlPWXFGb1N2ME92OA?oc=5",
+  "ts": 1796683140,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.584
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "CFPB ombudsman report finds rising untimely responses to student loan complaints - JD Supra",
+  "text": "CFPB ombudsman report finds rising untimely responses to student loan complaints JD Supra",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbWMxNk9wZkhwX04tbVhOZ3Z0VmdLZ1FWSkZWZUNVV1cwbHNWTDNnUzlPTmJrYlNqbjZsUnNUeGpUdzc1c3NiY3JFSFlDdlVHMDg0X0ZhME9KdC1lc042QjYwVjVaMUpEWWlVc0lLTzY4eWdySGRpS1dKX2ZxR1lyam1Idw?oc=5",
+  "ts": 1796672930,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.49
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "TSMC chipmaking equipment shortage: what suppliers say - NeoTeo",
+  "text": "TSMC chipmaking equipment shortage: what suppliers say NeoTeo",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRU95WXE5bDI5RGhtQldua0dLNU9EMVZQVWRTeTM1OVBzNnBaZWhVNXEzSTlUYVpFOWZuazZIZWRwV1dsNmxMSEZpcy1HUkFoaTJzWnJLU1ViZFFyQld3c0pRYkpxTEl4T3lmT3dJRWhVeVNwS2RqdmdVdW5jaFJoS2tyWlpDUVFZbG5wNWpR?oc=5",
+  "ts": 1796665117,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.418
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Is there any further upside left in Modexus stock after today's 36% rally? - TradingView",
+  "text": "Is there any further upside left in Modexus stock after today's 36% rally? TradingView",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNemZyZ1BjdDNwY3BiOVRfcnpJeDAwZDBxbGhGY2dtT2QxQmpTVS1NeGNuMkdabkkzWW12NDJuSnU4dG5MZ2tXRW8tZERrZFlJZnpXWlcxM3ZIR25ybUMwUTdvUDY1bG53RzR3SGdhcWZkS1RPWDdkRnFsQXlUOFhtYThIYVlUS2d4Um5Sd3JyZkdJbVJDTG84X25rQWVScl9Ycmt6QWhYS1dLVkRwSldCLTBlWmFVRkFXeVUtQWRTMTk2UjVtNjBGWQ?oc=5",
+  "ts": 1796664103,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "is there any"
+  ],
+  "score": 4.408
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "InFocus: Nigerian telecoms consumers’ complaints about poor services, 75m compensation claims - ConsumerConnect",
+  "text": "InFocus: Nigerian telecoms consumers’ complaints about poor services, 75m compensation claims ConsumerConnect",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oazdFNjN5d2hLdlhJMXdldW05SHFjWTdneWI5azd2d3ZOak5sR3R5c1Q0SFNycUVJd3dpRXJfLTRORVA1dVB4R2QwVmhFZw?oc=5",
+  "ts": 1796661946,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.388
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Apple Reportedly Investigates MacBook Pro Eye Strain Complaints - Wisevoter",
+  "text": "Apple Reportedly Investigates MacBook Pro Eye Strain Complaints Wisevoter",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXNIREJXRmVYUVVzQ2dnWEpEWE1lUW1tal8yMTJqMlFKLTV0TVByY3R3MC03d3l6UmVkaU5QajZHM2t1TG9qNmhGRF9IN1RFLV9hTWxBQkdwRXRZeHg1ZDlMS2JvUUNrck9TNU9PQ2gzUWI0clhSLWNzN1lKbjBhSHJXV3JPejdkbHhYSHdDTS1sdw?oc=5",
+  "ts": 1796661240,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.382
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Online shopping complaints cross 19 lakh in 5 years, 5.11 lakh recorded in 2025 alone - News9live",
+  "text": "Online shopping complaints cross 19 lakh in 5 years, 5.11 lakh recorded in 2025 alone News9live",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkdMSlBKMmhTQUNqTjA0a2FhT0gzdVNsNXExUGc1Smc4OU9FRUZsZksxQkRWc2JJMzR2TGhBcTYzR3VHZUVmSzlMTkVqSUJad1RVU2hfWE5NdUdhbG9PV3FyWXBvQmlYWG9jQ2VyamlGRi1tRGJOQXBMN0syWUg2SFFHUVF3MGQ4a2Ffb3RiQktiQUVVMEVXYUYycUxKZHR5RHNIOTRxZWYtUHpHU3Y5bzVrQjI3eXhjNHlpRjRnODVxQdIBxwFBVV95cUxPdVFiWTl6ME9YdTE1X3ByREhWbUU1MWEzaTNjRXBRVlFxcjlWR3EzczdmTDl0ZDBuOEJkRmdEM0pVNFJNSlJNMS1zOTNVUE1kNzg5eGdVTzJ6c2t3eTkyMUNJdkltS1FENWtzZEQzYTI5Q0dycWRKOUY3bHhqaFdFQW5Da1BhQVBnUU5FR3JyUDdKaE5mSF9zTU40bGtiVEhYREp3OFVBa3BDVTc5NXhVVVFyRG5SOE16Q3JQd291cnk3SnB5NDVR?oc=5",
+  "ts": 1796658283,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.354
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "The Chick-Fil-A Employee Behavior Some Customers Complain About In The Drive-Thru - Yahoo",
+  "text": "The Chick-Fil-A Employee Behavior Some Customers Complain About In The Drive-Thru Yahoo",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXFHWlNVWWxaaDIxNGRIeVBXbUZpSnMwX1YxY2dfdnpPVEd2TURBdGJsd3R5OWtNd3Qwdm9qNEFQMnlic3dFMnp5UmlZZmt4Rzl6Mko0bFZLM193S09LVHRTVE4tOTFJV3FVUDlQWFlTZUwyZ1JaaFJEdEpITkJ2dmpiRUNrajd5TnNralljai1fbndUckItNVE2T1RRajh4V3JzUWFlMA?oc=5",
+  "ts": 1796649000,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "customers complain"
+  ],
+  "score": 4.268
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Thank You HN: Six Years of Mathematics",
+  "text": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this year I completed my Master's in Mathematics with Distinction. I've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied: https://susam.net/msc-maths.html Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!",
+  "url": "https://news.ycombinator.com/item?id=50798828",
+  "ts": 1796669169,
+  "engagement": 1329,
+  "label": "1075 pts · 127 comments",
+  "pain": [],
+  "score": 7.952
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Tesla and SpaceX end talks over merger",
+  "text": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5...",
+  "url": "https://news.ycombinator.com/item?id=50794287",
+  "ts": 1796645530,
+  "engagement": 1524,
+  "label": "358 pts · 583 comments",
+  "pain": [],
+  "score": 7.876
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "They are vibecoding in the field",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50797510",
+  "ts": 1796662854,
+  "engagement": 1210,
+  "label": "578 pts · 316 comments",
+  "pain": [],
+  "score": 7.796
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "So all software is free as in money now?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50792816",
+  "ts": 1796633026,
+  "engagement": 1501,
+  "label": "589 pts · 456 comments",
+  "pain": [],
+  "score": 7.744
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+  "text": "https://agus.red/writeups/tcp-port-hijack/",
+  "url": "https://news.ycombinator.com/item?id=50800677",
+  "ts": 1796677586,
+  "engagement": 934,
+  "label": "636 pts · 149 comments",
+  "pain": [],
+  "score": 7.663
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "text": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output. This is not to say workflows don't matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability.",
+  "url": "https://news.ycombinator.com/item?id=50796504",
+  "ts": 1796657946,
+  "engagement": 1054,
+  "label": "378 pts · 338 comments",
+  "pain": [],
+  "score": 7.607
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50802204",
+  "ts": 1796686446,
+  "engagement": 814,
+  "label": "334 pts · 240 comments",
+  "pain": [],
+  "score": 7.602
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Small acts of kindness matter more than you think (2023)",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50797321",
+  "ts": 1796661874,
+  "engagement": 821,
+  "label": "381 pts · 220 comments",
+  "pain": [],
+  "score": 7.383
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+  "text": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach. According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses. What caught my attention was this statement regarding DoorDash's disclosure: DoorDash advised that they had shut down the unauthorised access and had \"directly notified affected users as required\". I've searched my email history and found no such notification from DoorDash. Curious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself. Also curious how much legal latitude companies have in determining which affected users qualify for direct notification under the \"as required\" language.",
+  "url": "https://news.ycombinator.com/item?id=50795410",
+  "ts": 1796652415,
+  "engagement": 886,
+  "label": "560 pts · 163 comments",
+  "pain": [],
+  "score": 7.375
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50793627",
+  "ts": 1796640380,
+  "engagement": 938,
+  "label": "564 pts · 187 comments",
+  "pain": [],
+  "score": 7.323
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Critical Vulnerability Chain in TeamViewer Clients",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50793983",
+  "ts": 1796643317,
+  "engagement": 856,
+  "label": "556 pts · 150 comments",
+  "pain": [],
+  "score": 7.255
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50803268",
+  "ts": 1796694188,
+  "engagement": 541,
+  "label": "261 pts · 140 comments",
+  "pain": [],
+  "score": 7.248
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ten years ago I asked HN for help",
+  "text": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly applied to jobs in fields where I wanted to work, and within a couple of months I was applying to anything that would take me. I had a few offers early on, maintenance jobs in Java and PHP paying around 30k€ a year, barely enough to pay rent and eat. I turned them down and was starting to regret it as the as the rejections piled up. I asked HN what to do, and most people said roughly the same thing: take any job, and see a doctor. I took the first part seriously. It took +250 applications, but in 2018 I came back to say things had gotten better: a job, my own tiny place, I'd lost weight and was exercising. Getting a job and putting my life back on track helped a lot, but it didn't cure the depression. Last year I finally followed the 2nd advice and sought medical help. I was diagnosed with ADHD and mild depression, and I'm being treated for both. I should have done it sooner. I read so much about ADHD overdiagnosis that I convinced myself getting assessed would just be looking for an excuse. It's easy to be nice to someone whose story has already worked out. In 2016 mine hadn't, and people still took the time to write thoughtful replies, some with practical advice and some just offering to listen. A few offered to talk privately, and I took some of them up on it. I think about those conversations more than I expected to. Today I'm a staff engineer, and a lot of my time goes into hiring and mentoring junior developers. The junior hiring problem was already there in 2016. Someone in my 2018 thread pointed out that a lot of companies didn't have the bandwidth to train new grads and would rather hire someone with four years of experience. AI has given companies another reason to avoid hiring juniors, but the reluctance itself isn't new. I don't buy that junior developers are no longer needed. The juniors I work with get things done with AI tools faster than I ever could at that stage. They can also go the wrong way faster, and catching that is increasingly what mentoring looks like: helping people use the tools without outsourcing the learning that makes them good engineers. If you're hiring and have the room, AI is a reason to get more juniors, not an excuse to stop. I ended my 2018 post with \"be kind when you can\", and I still stand by that. I know this is survivorship bias talking, and not everyone's story turns out like mine. I don't have a formula. I just know that talking to people made a difference for me. If you're somewhere tonight feeling stuck and worried about what comes next, reach out to someone. It doesn't have to be a big speech or even a coherent explanation of how you feel. I did it ten years ago, and people answered. Some of them stayed with me for 10 years.",
+  "url": "https://news.ycombinator.com/item?id=50805617",
+  "ts": 1796717854,
+  "engagement": 419,
+  "label": "343 pts · 38 comments",
+  "pain": [],
+  "score": 7.202
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50799662",
+  "ts": 1796672994,
+  "engagement": 589,
+  "label": "371 pts · 109 comments",
+  "pain": [],
+  "score": 7.141
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50799160",
+  "ts": 1796670684,
+  "engagement": 536,
+  "label": "370 pts · 83 comments",
+  "pain": [],
+  "score": 7.021
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50800830",
+  "ts": 1796678441,
+  "engagement": 472,
+  "label": "288 pts · 92 comments",
+  "pain": [],
+  "score": 6.961
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Finding a zero-day RCE in Zoom's custom video codec",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50803168",
+  "ts": 1796693575,
+  "engagement": 295,
+  "label": "219 pts · 38 comments",
+  "pain": [],
+  "score": 6.612
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "NEW EARNING APP TODAY | Earn Money Online | MONEY EARNING APPS | NEW EARNING APP WITHOUT INVESTMENT",
+  "text": "NEW EARNING APP TODAY | Earn Money Online | MONEY EARNING APPS | NEW EARNING APP WITHOUT INVESTMENT App 👇🏻👇🏻 https://youtube.com/post/UgkxSNFIBQ7qbpOpEZqiYbDGIxm5ZUY_KjPz?si=nzu2LnF8joXupE9D https://youtube.com/post/UgkxSNFIBQ7qbpOpEZqiYbDGIxm5ZUY_KjPz?si=nzu2LnF8joXupE9D Want to know how to earn money online for students? In this video, I'll show you one of the best work & earn platforms where",
+  "url": "https://www.youtube.com/watch?v=lh3m3VE7kKo",
+  "ts": 1796705188,
+  "engagement": 3190,
+  "label": "2,231 views · 2,176 comments",
+  "pain": [],
+  "score": 6.395
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: A map of where your savings would last a lifetime",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50798894",
+  "ts": 1796669429,
+  "engagement": 262,
+  "label": "104 pts · 79 comments",
+  "pain": [],
+  "score": 6.265
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Jersey Mike’s Vs. Subway",
+  "text": "Wish you could have bought into Jersey Mike's 15 years ago? Brands at that same early stage are growing right now. Franzy is the Zillow for franchising, where you can browse thousands of brands, compare real numbers from the disclosure documents, and build a short list that fits your goals and budget, all at no cost to you. Viewers of this channel get early access to Franzy's free report on the To",
+  "url": "https://www.youtube.com/watch?v=-8C0SLykaaA",
+  "ts": 1796679301,
+  "engagement": 3668,
+  "label": "108,940 views · 496 comments",
+  "pain": [],
+  "score": 6.252
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "New Business Idea Unlock 😂💡 | Funny WhatsApp Chat #shorts #business #funny #comedy",
+  "text": "😂 Ek normal conversation se nikla sabse funny business idea! Doston ki funny WhatsApp chat, momos, chutney aur business planning ka alag hi level hai. 💡🤣 This video is created for entertainment purposes only. The conversation is fictional and intended as comedy. Aise hi funny WhatsApp chat videos ke liye Typing Tales ko subscribe karo! ❤️ Hashtag #FunnyChat #WhatsAppChat #TypingTales #Comed",
+  "url": "https://www.youtube.com/watch?v=O4ABuTR2xzA",
+  "ts": 1796711438,
+  "engagement": 2083,
+  "label": "27,088 views · 21 comments",
+  "pain": [],
+  "score": 6.157
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Send this to a freelancer who works too hard 😂",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=qHlY1rNwFdI",
+  "ts": 1796668747,
+  "engagement": 3166,
+  "label": "101,837 views · 10 comments",
+  "pain": [],
+  "score": 6.052
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50803387",
+  "ts": 1796695403,
+  "engagement": 156,
+  "label": "128 pts · 14 comments",
+  "pain": [],
+  "score": 5.968
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Beyond the Theorem Economy",
+  "text": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles. In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, without shying away from the hard questions we face as a profession. He’s a very good writer too.",
+  "url": "https://news.ycombinator.com/item?id=50802424",
+  "ts": 1796687779,
+  "engagement": 157,
+  "label": "97 pts · 30 comments",
+  "pain": [],
+  "score": 5.904
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "5 YouTube Videos That Will Completely Change Your Life #SelfImprovement #MakeMoneyOnline",
+  "text": "Stop scrolling mindlessly before bed! If you watch just one of these 5 high-impact YouTube videos every single night, you will master AI monetization, fearless sales, Gemini workflows, wealth building, and content clipping. Save this video and binge-watch these 5 game-changing resources: 1. Sam Altman (OpenAI CEO) on Raj Shamani's Podcast: An in-depth masterclass on understanding Artificial Inte",
+  "url": "https://www.youtube.com/watch?v=GeL3aDdhhEY",
+  "ts": 1796646635,
+  "engagement": 2595,
+  "label": "26,333 views · 4 comments",
+  "pain": [],
+  "score": 5.709
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "가맹점에 비법 다 퍼주던 3평 토스트집",
+  "text": "31년 전 난방도 안 되는 3평 가게에서 병든 남편을 대신해 식빵을 굽던 창업주가 있었습니다. 생계가 막막한 이웃들에게 비법을 조건 없이 알려주다 브로커들이 설치자 직접 세운 본사가 어떻게 가맹비 0원 원칙을 지키며 전국 800개 이상 매장을 일궈냈는지 반전 실화를 담았습니다. [참고 자료 및 출처] • tvN '유 퀴즈 온 더 블럭' (2021.02.24 방영, (주)이삭 김하경 대표 출연분) • tvN STORY '백억짜리 아침식사' 및 조선일보 보도 (2025.03.28, 창업·상생 경영 인터뷰) • 공정거래위원회 가맹사업거래 정보공개서 ((주)이삭 공시 자료) • 한국공정거래조정원 '착한 프랜차이즈' 선정 자료 및 (주)이삭 공식 연혁 #지식쇼츠 #역전실화 #한국기업 #성공스토리 #경제이야기 #비",
+  "url": "https://www.youtube.com/watch?v=tk1N8_54COY",
+  "ts": 1796632212,
+  "engagement": 3056,
+  "label": "106,181 views · 96 comments",
+  "pain": [],
+  "score": 5.689
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "TCAR CONHECEU UM NEGÓCIO MILIONÁRIO DE ALUGUEL DE IPHONES E DECIDIU VIRAR FRANQUEADO!",
+  "text": "🌐 Conheça a LU: https://www.allugator.com/ Quanto rende uma franquia de aluguel de iPhones? Será que realmente vale a pena investir nesse modelo de negócio? 📱💰 Neste vídeo, o Tiago TCAR conhece de perto a operação da LU, uma empresa especializada em aluguel de iPhones, smartphones, computadores, PlayStation 5 e outros produtos tecnológicos. Durante a visita, ele descobre como funciona o sistema",
+  "url": "https://www.youtube.com/watch?v=ATFNXLMyhJY",
+  "ts": 1796655617,
+  "engagement": 1895,
+  "label": "61,387 views · 106 comments",
+  "pain": [],
+  "score": 5.574
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "3 official portals every student, freelancer, and young creator in India🚨",
+  "text": "3 official portals every student, freelancer, and young creator in India should have bookmarked: → MyGov Tasks: Enter creative challenges (logos, posters, reels) for cash prizes. → AICTE Portal: Apply for verified, stipend-based internships across industries. → GeM (Government e-Marketplace): Register as a seller and list products directly for government buyers. All direct links are right here",
+  "url": "https://www.youtube.com/watch?v=UdGEOqZh470",
+  "ts": 1796647086,
+  "engagement": 2037,
+  "label": "28,716 views · 3 comments",
+  "pain": [],
+  "score": 5.545
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Meta's own AI is helping a man sue Meta",
+  "text": "A small business owner says Meta locked him out of Facebook because of his own Meta AI agent. Then the agent got to work. Sources 404 Media, Jason Koebler, \"A Man and His Muse AI Agent Sue Meta\" (Nov 17, 2026): https://www.404media.co/a-man-and-his-muse-ai-agent-sue-meta/ Meta, \"The Future Is for Everyone: Muse for Small Business\" (Sept 29, 2026): https://about.fb.com/news/2026/09/introducing-mus",
+  "url": "https://www.youtube.com/watch?v=cm7kdJdcbq8",
+  "ts": 1796662827,
+  "engagement": 1578,
+  "label": "34,183 views · 66 comments",
+  "pain": [],
+  "score": 5.514
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Truck Parking Yard Business in India | Highway Business Ideas Telugu",
+  "text": "Trucks ki parking space tho paatu security and basic facilities provide chesthe, daani chuttu oka business ela build cheyochu? Ee video lo Truck Parking Yard business model, location selection, transport companies ki monthly parking passes and dhaba, mechanic shop rentals lanti revenue options gurinchi simple Telugu lo explain chesanu. Ports, factories, markets and city outskirts daggara truck mov",
+  "url": "https://www.youtube.com/watch?v=EpchPciVoFI",
+  "ts": 1796696175,
+  "engagement": 1011,
+  "label": "23,656 views · 7 comments",
+  "pain": [],
+  "score": 5.513
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Paisa Kamane Wala App 2026 | Mobile Se Paise Kaise Kamaye | New Earning App Today | UPI Earning App",
+  "text": "Paisa Kamane Wala App 2026 | Mobile Se Paise Kaise Kamaye | New Earning App Today | UPI Earning App 📲 App Link 👇👇👇 https://tinyurl.com/Movie-clubx Kya aap bhi mobile se paise kamana chahte ho? 🤔 Ghar baithe online earning ka easy tarika dhoond rahe ho? To ye video aapke liye hai! Aaj is video me main aapko ek new UPI earning app dikhaunga jisse aap apne phone se seedha UPI me paise le sakte ho.",
+  "url": "https://www.youtube.com/watch?v=eUjiXs0youg",
+  "ts": 1796628089,
+  "engagement": 2348,
+  "label": "2,956 views · 1,195 comments",
+  "pain": [],
+  "score": 5.468
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "3 AI Business Ideas You Can Start With Your Phone!",
+  "text": "3 AI business ideas you can start this week! No big investment or laptop needed. Just your phone and AI Fiesta. 1. AI Product Photo Studio – Create professional product photos and video ads for Instagram sellers. 2. Old Photo Restoration – Restore faded family photos and turn them into personalised gifts. 3. AI Study Material – Create revision notes, flashcards and quizzes for coaching centre",
+  "url": "https://www.youtube.com/watch?v=_OZSlnean9A",
+  "ts": 1796657043,
+  "engagement": 1591,
+  "label": "17,428 views · 143 comments",
+  "pain": [],
+  "score": 5.466
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Har Bus Sirf Gopal Ke Dhabe Par Kyun Rukti Hai? 🚌 | ₹40,000 Ka Ek Idea | Business Kahani",
+  "text": "Highway par 10 dhabe… sabka khana ek jaisa, daam bhi ek jaise. Phir bhi har bus sirf Gopal ke dhabe par kyun rukti hai? 🤔 Ek raat Gopal ne dekha — bhookhi sawariyan bina khaaye aage nikal gayi… kyunki toilet ganda tha! 🤢 Gopal ne apni saari bachat ₹40,000 laga di. Biwi gussa 😠, Balli paaji ne mazaak udaaya 😂… pehla hafta zero customer. Phir aathve din ek car ruki… aur 1 bus → 3 bus → roz 8 bus! 🚌🚌",
+  "url": "https://www.youtube.com/watch?v=7wcvEQKcNoc",
+  "ts": 1796643927,
+  "engagement": 1845,
+  "label": "41,663 views · 1 comments",
+  "pain": [],
+  "score": 5.447
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "All in One Juice & Sugarcane Cart Business | Automatic Cooling System (No Ice) | Start Your Juice",
+  "text": "All in One Juice & Sugarcane Cart Business | Automatic Cooling System (No Ice) | Start Your Juice Shop juice business idea, small business ideas in india, low investment business idea, high profit business idea, startup business ideas india, street food business ideas, mobile juice cart business, juice shop setup cost, beverage business ideas ganne ka juice machine, juice cart ka business kaise",
+  "url": "https://www.youtube.com/watch?v=5WAyV-xBV94",
+  "ts": 1796633572,
+  "engagement": 2087,
+  "label": "69,099 views · 21 comments",
+  "pain": [],
+  "score": 5.437
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle",
+  "text": "OpenAI is paying up to $8,000 per month for AI integration experts to help small businesses modernize their operations. This program is designed to bridge the gap between complex technology and the practical needs of local companies. If you have the expertise to implement automation and software solutions, this initiative provides a clear path to get paid for your services while solving real-worl",
+  "url": "https://www.youtube.com/watch?v=kbmVuZqhg00",
+  "ts": 1796655619,
+  "engagement": 1385,
+  "label": "31,764 views · 56 comments",
+  "pain": [],
+  "score": 5.356
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Start small, think big! 💰 Discover business opportunities under ₹5 lakh.",
+  "text": "Looking to start your own business with a low investment? Explore 14 franchise business ideas in India under ₹5 lakh, including food, retail, education and delivery businesses. Investment figures are approximate and may vary by location and franchise requirements. Franchise Business Ideas Business Ideas Under 5 Lakh Low Investment Business Best Franchise in India Small Business Ideas Business Ide",
+  "url": "https://www.youtube.com/watch?v=Krya75lF2NE",
+  "ts": 1796625929,
+  "engagement": 2030,
+  "label": "156,194 views · 7 comments",
+  "pain": [],
+  "score": 5.347
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "these have been FLOODING my feed... #sidehustle #krea #entrepreneur #losangeles #roblox",
+  "text": "these have been FLOODING my feed... #sidehustle #krea #entrepreneur #losangeles #roblox",
+  "url": "https://www.youtube.com/watch?v=r-x_CiUWIYs",
+  "ts": 1796624916,
+  "engagement": 1778,
+  "label": "31,408 views · 51 comments",
+  "pain": [],
+  "score": 5.246
+ },
+ {
+  "source": "google_trends",
+  "origin": "trends/IN",
+  "title": "श्रेयस अय्यर",
+  "text": "Related news: कप्तान होता है टीम का दादा, कोच नहीं: गांगुली से रोहित तक सबने मनवाई अपनी बात; क्या गंभीर के दौर में गिल का...",
+  "url": "https://trends.google.com/trending/rss?geo=IN",
+  "ts": 1796727000,
+  "engagement": 1000,
+  "label": "1000+ searches",
+  "pain": [],
+  "score": 5.191
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The Dark Side of China’s AI Gold Rush: Studios Pay to Make Shows—Then Never Get Paid",
+  "text": "Chinese short-video giant Kuaishou has begun a new round of sweeping staff cuts that one employee estimates could affect as much as 20% of staff. The cuts started in November and span several departments, including its main app, international operations, safety, and monetization. Sina Tech’s BUG column revealed the cuts on December 2. Join this channel to get access to perks: https://www.youtube.",
+  "url": "https://www.youtube.com/watch?v=iZJUQyEGud4",
+  "ts": 1796666422,
+  "engagement": 936,
+  "label": "23,786 views · 85 comments",
+  "pain": [],
+  "score": 5.184
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The DARK side of the car rental business #turo #sidehustle #businessowner ss",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=B-zqBR3kZzY",
+  "ts": 1796659601,
+  "engagement": 1016,
+  "label": "21,980 views · 31 comments",
+  "pain": [],
+  "score": 5.178
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Budget FY28 likely to push supply chain resilience, boost domestic manufacturing",
+  "text": "In Budget FY27, the government had slashed basic customs duties on a range of items to address the inverted duty structures and spur domestic manufacturing of textile, footwear and marine sectors besides critical minerals and solar inputs.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/budget-fy28-likely-to-push-supply-chain-resilience-boost-domestic-manufacturing/articleshow/136540489.cms",
+  "ts": 1796670310,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "solar & energy",
+   "manufacturing",
+   "textiles & apparel"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 9.266
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Syngenta to cut global workforce by 2% in response to farming downturn",
+  "text": "Farmer demand depressed by high ​diesel, fertiliser costs; jobs cut in Switzerland, Belgium, Scotland",
+  "url": "https://www.thehindubusinessline.com/companies/syngenta-to-cut-global-workforce-by-2-in-response-to-farming-downturn/article71786734.ece",
+  "ts": 1796641996,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "oil & fuel",
+   "jobs & gig work"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 9.004
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India's silver economy grows, but senior care is out of reach for most people",
+  "text": "India's rapidly ageing population is creating ​a lucrative new market for housing, healthcare, food and travel as companies target affluent older people",
+  "url": "https://www.thehindubusinessline.com/economy/indias-silver-economy-grows-but-senior-care-is-out-of-reach-for-most-people/article71789882.ece",
+  "ts": 1796702114,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages",
+   "real estate & construction",
+   "healthcare & pharma",
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 7.36
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Call for nationwide initiative to prevent juvenile fish procurement for fishmeal production",
+  "text": "The association has appealed to fishmeal manufacturers, exporters, fishermen’s associations, fishing boat owners and raw material suppliers across India’s coastal states to actively support the initiative",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/call-for-nationwide-initiative-to-prevent-juvenile-fish-procurement-for-fishmeal-production/article71786554.ece",
+  "ts": 1796640802,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "msme & exports",
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 6.792
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+  "text": "Reserve Bank has issued certain instructions on matters related to disclosure of interest rates on loans extended by banks. Further, certain instructions on disclosure of interest rates have been issued specifically in microfinance loans to all regulated entities (REs). It has been decided to review these existing instructions and issue a harmonised regulatory framework on disclosure of interest rates on loans by REs. 2. Accordingly, the Reserve Bank has today issued the following draft Amendment Directions for public comments, which propose to amend Directions on Responsible Business Conduct issued by the Department of Regulation, RBI: Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Sixth Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks - Responsible Business Conduct) Sixth Amendment Directions, 2026 Reserve Bank of India (Local Area Banks - Responsible Business Conduct) Sixth Amendment Directions, 2026 Reserve Bank of India (Regional Rural Banks - Responsible Business Conduct) Sixth Amendment Directions, 2026 Reserve Bank of India (Urban Co-operative Banks - Responsible Business Conduct) Sixth Amendment Directions, 2026 Reserve Bank of India (Rural Co-operative Banks - Responsible Business Conduct) Sixth Amendment Directions, 2026 Reserve Bank of India (Non-Banking Financial Companies - Responsible Business Conduct) Fourth Amendment Directions, 2026 Reserve Bank of India (All India Financial Institutions - Responsible Business Conduct) Fourth Amendment Directions, 2026 Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026 3. The comments / feedback on the draft Amendment Directions may be submitted by the regulated entities and members of public / other stakeholders on or before December 29, 2026 through the following channels: the ‘ Connect 2 Regulate ’ section on the website by following the corresponding hyperlink provided against each document in the page where they are hosted; or by email with the subject line ‘Feedback on (full name of the draft Amendment Directions (including the type of Regulated Entity))’. (Brij Raj) Chief General Manager Press Release: 2026-2027/1672",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+  "ts": 1796728086,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.4
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Kerala Exporters Forum seek waiver of detention, demurrage charges at Cochin Port",
+  "text": "The Kerala Exporters Forum has urged the National Shipping Board to intervene after delays in container evacuation led to additional costs for importers.",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/kerala-exporters-forum-seek-waiver-of-detention-demurrage-charges-at-cochin-port/article71790905.ece",
+  "ts": 1796725092,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.373
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s EV sales cross 10% of overall vehicle retail for first time in November",
+  "text": "November records an all-time monthly high of 3.45 lakh units says FADA",
+  "url": "https://www.thehindubusinessline.com/economy/indias-ev-sales-cross-10-of-overall-vehicle-retail-for-first-time-in-november/article71790529.ece",
+  "ts": 1796716804,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fmcg & retail",
+   "ev & mobility"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.296
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Agrograde introduces AI-powered defect detection system for fresh produce",
+  "text": "It aims to address quality gap by generating a standardised report that buyers and sellers can refer to during procurement and pricing discussions",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/agrograde-introduces-ai-powered-defect-detection-system-for-fresh-produce/article71790368.ece",
+  "ts": 1796716370,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai",
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.292
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s wheat planting trails 10% even as rabi sowing deficit narrows to 7%",
+  "text": "Oilseeds gain on higher mustard coverage; maize sowing slips into positive territory",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-wheat-planting-trails-10-even-as-rabi-sowing-deficit-narrows-to-7/article71787750.ece",
+  "ts": 1796707589,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.211
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Telangana draft textile policy targets ₹10,000 cr investment, aims at 90,000 jobs; apparel units to get extra support for hiring women",
+  "text": "The Government has identified over 40,000 acres across multiple locations in the State for phased development specifically for the textiles and apparel sector",
+  "url": "https://www.thehindubusinessline.com/news/national/telangana-draft-textile-policy-targets-10000-cr-investment-aims-at-90000-jobs-apparel-units-to-get-extra-support-for-hiring-women/article71790038.ece",
+  "ts": 1796705804,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel",
+   "jobs & gig work"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.194
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Prices of key pulses likely to be range-bound on weak demand, imports",
+  "text": "Changes in NAFED and NCCF tender policies, including the removal of the 30-day stocklifting extension, also affecting market sentiment",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/prices-of-key-pulses-likely-to-be-range-bound-on-weak-demand-imports/article71787323.ece",
+  "ts": 1796656118,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages",
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.734
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series III due on December 08, 2026",
+  "text": "In terms of GOI notification F.No. 4(5)-B(W&M)/2021 dated May 12, 2021 (SGB 2021-22 Series III - Issue date June 08, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable. Accordingly, the next due date of premature redemption of the above tranche shall be on December 08, 2026. 2. Further, the redemption price of SGB shall be based on simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA). Accordingly, the redemption price for premature redemption due on December 08, 2026, shall be ₹12,746/- (Rupees Twelve Thousand Seven Hundred and Forty-Six Only) per unit of SGB based on the simple average of closing price of gold for the three business days i.e., December 03, December 04, and December 07, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1665",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144",
+  "ts": 1796728086,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+  "text": "RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. — In exercise of the powers conferred by clause (a) of sub-section (2) of section 6 and section 47 of the Foreign Exchange Management Act, 1999 (42 of 1999), the Reserve Bank of India hereby makes the following amendments to the Foreign Exchange Management (Debt Instruments) Regulations, 2019 ( Notification No. FEMA.396/2019-RB dated October 17, 2019 ) (hereinafter referred to as 'the Principal Regulation'), namely:- 1. Short title and commencement (i) These Regulations shall be called the Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026. (ii) They shall come into force with effect from the date of their publication in the Official Gazette . 2. Amendment to Schedule 1 to the Principal Regulation (i) In paragraph 1 of Schedule 1 to the Principal Regulation, the existing sub-paragraph B, shall be substituted by the following: “B. Permission to individual persons resident outside India including Non-resident Indians (NRIs) and Overseas Citizens of India (OCIs) - Repatriation basis (1) An individual person resident outside India including an NRI/OCI may, without limit, purchase any of the instruments permitted to be purchased by an FPI in terms of sub-paragraph A of paragraph 1, on repatriation basis. (2) An NRI may subscribe to National Pension System governed and administered by Pension Fund Regulatory and Development Authority (PFRDA), provided such person is eligible to invest as per the provisions of the PFRDA Act. The annuity/ accumulated saving will be repatriable. Provided that individual persons resident outside India including NRIs and OCIs, may offer such instruments as permitted by the Reserve Bank from time to time as collateral to the recognized Stock Exchanges in India for their transactions in exchange traded derivative contracts as specified in sub-regulation 2 of regulation 5.” (ii) In paragraph 2 of Schedule 1 to the Principal Regulation, the existing clause (2) shall be substituted by the following: “(2) The amount of consideration for purchase of instruments by an individual person resident outside India including an NRI/OCI on repatriation basis shall be paid out of inward remittances from abroad through banking channels or out of funds held in any repatriable deposit account maintained in accordance with the Foreign Exchange Management (Deposit) Regulations, 2016.” (iii) In paragraph 4 of Schedule 1 to the Principal Regulation, the existing clause (2) shall be substituted by the following: “(2) The net sale/ maturity proceeds (net of applicable taxes) of instruments held by an individual person resident outside India including an NRI/OCI, may be: a. Credited to the NRO account of the NRI/OCI concerned where the instruments were held on non-repatriation basis b. Credited to the NRO account of the person concerned where the payment for the purchase of the instruments sold was made out of funds held in NRO account, or c. Remitted abroad or at the investor's option, credited to his SNRR/NRE/ FCNR(B)/ NRO account, where the instruments were purchased on repatriation basis.” (Dimple Bhandia) Chief General Manager Foot Note: - The Principal Regulation was published in the Official Gazette vide G.S.R.No.796(E) dated October 17, 2019, in Part II, Section 3, Sub-section (i) and amended, vide: Notification no. FEMA 396(1)/2021-RB [Foreign Exchange Management (Debt Instruments) (First Amendment) Regulations, 2021] dated October 13, 2021 , published in the Gazette of India [Extraordinary, Part III–Section 4], vide Gazette ID CG-MH-E-21102021-230591 dated 21.10.2021. Notification no. FEMA 396(2)/2023-RB [Foreign Exchange Management (Debt Instruments) (Second Amendment) Regulations, 2023] dated October 16, 2023 , published in the Gazette of India [Extraordinary, Part III–Section 4], vide Gazette ID CG-DL-E-21102023-249619 dated 20.10.2023. Notification no. FEMA 396(3)/2024-RB [Foreign Exchange Management (Debt Instruments) (Third Amendment) Regulations, 2024] dated August 02, 2024 , published in the Gazette of India [Extraordinary, Part III–Section 4], vide Gazette ID CG-MH-E-10082024-256254 dated 07.08.2024. Notification no. FEMA 396(4)/2025-RB [Foreign Exchange Management (Debt Instruments) (Fourth Amendment) Regulations, 2025] dated September 29, 2025 published in the Gazette of India [Extraordinary, Part III–Section 4], vide Gazette ID CG-MH-E-01102025-266586 dated 30.09.2025 Published in the Gazette of India [Extraordinary Part III - Section 4], vide Gazette ID CG-MH-E-04122026-278413 dated 04.12.2026",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+  "ts": 1796728087,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Global airline industry's net profit may fall to $13.9 billion in 2027: IATA",
+  "text": "The total passenger traffic is projected to grow 3.1% next year",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/global-airline-industrys-net-profit-may-fall-to-139-billion-in-2027-iata/article71790836.ece",
+  "ts": 1796724142,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.164
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Diwali lifts two-wheeler sales 46% while truck rentals stabilise and EV sales hold firm: Shriram Mobility Bulletin",
+  "text": "Vehicle sales trends reflected mixed sequential movement in November, led by strong festive demand in two-wheelers",
+  "url": "https://www.thehindubusinessline.com/economy/diwali-lifts-two-wheeler-sales-46-while-truck-rentals-stabilise-and-ev-sales-hold-firm-shriram-mobility-bulletin/article71790674.ece",
+  "ts": 1796721508,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.14
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "India may cut taxes to bring more foreign money into corporate bonds: Report",
+  "text": "India is contemplating tax incentives aimed at foreign investors in corporate debt to enhance capital attraction. Policymakers are working to make Indian corporate bonds more appealing to global money managers. Recent measures have already eased foreign access to equity and debt markets for overseas investors.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/india-may-cut-taxes-to-bring-more-foreign-money-into-corporate-bonds-report/articleshow/136552634.cms",
+  "ts": 1796716271,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.091
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Siemens sees India entering a ‘very strong’ investment cycle",
+  "text": "The optimism comes at a time when India is trying to broaden the drivers of economic growth beyond public infrastructure spending",
+  "url": "https://www.thehindubusinessline.com/economy/siemens-sees-india-entering-a-very-strong-investment-cycle/article71790417.ece",
+  "ts": 1796716107,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.09
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "CBIC asks officials to release seized scotch cargo provisionally imported from UK based on bond",
+  "text": "The cases wherein bond with securities (including bank guarantees), has already been executed, such securities (including bank guarantees) taken for the provisional release of such seized consignments, will be returned",
+  "url": "https://www.thehindubusinessline.com/economy/cbic-asks-officials-to-release-seized-scotch-cargo-imported-from-uk-based-on-bond/article71790065.ece",
+  "ts": 1796715081,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 3.08
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Second indigenous Diving Support Craft commissioned into Indian Navy",
+  "text": "It is purpose-built for a wide spectrum of diving and underwater missions in coastal waters",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/second-indigenous-diving-support-craft-commissioned-into-indian-navy/article71790047.ece",
+  "ts": 1796707087,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "telecom & internet"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.006
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "India’s CSR directed over ₹2 trillion into social spending—has it worked?",
+  "text": "Under India’s mandatory CSR law, corporate spending has grown past ₹2 trillion since 2014, yet funds remain disproportionately concentrated in prosperous, highly industrialized states rather than regions with acute developmental needs.",
+  "url": "https://www.livemint.com/economy/india-csr-spending-poor-states-regional-inequality-maharashtra-bihar-11796648577307.html",
+  "ts": 1796706307,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.999
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Domestic pharma chiefs call for special fund to reimburse local innovations",
+  "text": "Less than 1% of eligible Indian patients have access to most innovative therapies – despite India having one of the largest chronic disease burdens, report says",
+  "url": "https://www.thehindubusinessline.com/economy/domestic-pharma-chiefs-call-for-innovation-fund-to-reimburse-local-innovations/article71787899.ece",
+  "ts": 1796660518,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "healthcare & pharma"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.575
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India targets $2 trillion exports in next 5 years: Commerce Secretary Rajesh Agrawal",
+  "text": "India’s exports reached a record $863.1 billion in 2025-26, Agrawal says",
+  "url": "https://www.thehindubusinessline.com/economy/india-targets-2-trillion-exports-in-next-5-years-commerce-secretary-rajesh-agrawal/article71788095.ece",
+  "ts": 1796659762,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.568
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "E-way bill generation falls 17.7% in November after hitting four-month high in October",
+  "text": "November's decline followed a festive-season surge in October, when e-way bill generation rose 10.4% month-on-month to a four-month high; tax experts attribute the fall to Diwali-related timing rather than a slowdown in goods movement.",
+  "url": "https://www.livemint.com/economy/e-way-bill-generation-falls-17-7-november-four-month-high-october-diwali-festive-season-11796655143378.html",
+  "ts": 1796659732,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.568
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Power Ministry proposes NLDC to carry out power market functions",
+  "text": "The move assumes importance as the Central Electricity Regulatory Commission has already proposed Grid India to act as the sole market coupling operator",
+  "url": "https://www.thehindubusinessline.com/economy/power-ministry-proposes-nldc-to-carry-out-power-market-functions/article71788156.ece",
+  "ts": 1796657924,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "solar & energy"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.551
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "163 passengers arriving in Chennai from London on British Airways flight find their baggage missing",
+  "text": "Airport sources said the baggage could not be loaded due to weight restrictions and conveyor belt-related issues at London Heathrow airport",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/163-passengers-arriving-in-chennai-from-london-on-british-airways-flight-find-their-baggage-missing/article71787319.ece",
+  "ts": 1796654828,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.522
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 100.751 — -3.92% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796728015,
+  "engagement": 392,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 9.92
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 164 µg/m³ (3 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796728015,
+  "engagement": 3,
+  "label": "3 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 8
+ },
+ {
+  "source": "weather",
+  "origin": "open-meteo",
+  "title": "Cold alert: Ludhiana (Punjab farms) — 1 of next 14 days (peak 5.6°C min on 17 Dec)",
+  "text": "Forecast window 08 Dec–21 Dec. Who is affected: winter wear, heaters and geysers, cold-related illness, frost risk for crops.",
+  "url": "https://open-meteo.com/en/docs#latitude=30.9&longitude=75.85",
+  "ts": 1796728015,
+  "engagement": 1,
+  "label": "1 alert days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "textiles & apparel",
+   "cooling & appliances",
+   "healthcare & pharma",
+   "agriculture"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Patna — PM2.5 daily mean up to 130 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796728015,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 92.73 — -1.27% in 30 days (rupee stronger)",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796728015,
+  "engagement": 127,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "neutral",
+  "sectors": [],
+  "pain": [],
+  "score": 2.27
+ }
+]
