@@ -1,0 +1,1575 @@
+[
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Can One Tool Fix 4 Everyday Freelance Document Nightmares?",
+  "text": "🚀 Try TheBestPDF and simplify your everyday document tasks: https://thebestpdf.com/?utm_source=youtube&utm_medium=video_description&utm_campaign=Krrishx11 Ever received a six-minute client voice note, spotted a typo in a finished PDF, or had an important file rejected because it was too large? As a freelancer, these small frustrations can eat up valuable time and completely interrupt your workflo",
+  "url": "https://www.youtube.com/watch?v=PS6aDyA8_KA",
+  "ts": 1796709481,
+  "engagement": 54,
+  "label": "3,758 views · 17 comments",
+  "pain": [
+   "nightmare"
+  ],
+  "score": 6.789
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: How can new LLM benchmarks be funded?",
+  "text": "There's a lot of talk about new (and more) benchmarks for LLMs being required for better model evaluation, safety testing, etc. Inference for benchmarks is fairly expensive, especially if you're just an individual. What funding sources do/should exist for this?",
+  "url": "https://news.ycombinator.com/item?id=50807491",
+  "ts": 1796733970,
+  "engagement": 4,
+  "label": "2 pts · 1 comments",
+  "pain": [
+   "should exist"
+  ],
+  "score": 5.909
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Has AI changed how much you enjoy building software?",
+  "text": "I’ve been a reader here for years, but never a writer. So I’m sending this out like a bottle in the ocean. Maybe like as self-therapy, and maybe because I’d like to know if anyone else feels this way. I’m a 20+ year SaaS veteran and currently Head of AI at a vertical B2B SaaS company in Europe. I’m neither an AI worshiper nor a skeptic; I’m trying to be pragmatic about it. But lately, I’ve been enjoying software less than I used to. Maybe I’ve hit an AI hangover. Maybe I’m just tired. Either way, AI seems to have taken something away from the work for me. I’m trying to get back to those states of flow, but they don’t feel the same. I noticed it recently while reviewing an application built by someone without a technical background. They’d made impressive progress and had clearly put effort into learning how to use AI agents well. I took the review seriously: mapped the architecture with C4 diagrams, tried to understand the decisions, and used Claude to check some of my assumptions. I found a data-modeling issue that could compound over time a kind of ratchet effect. It wasn’t a crisis; only one customer was testing the product. I sent a report explaining why I thought it should be fixed before bringing on more users, while it was still relatively easy to address. They asked their agent about it, and it said the issue wasn’t a blocker. So they decided to leave as is. A few years ago, I would have been frustrated. I’d have gone to a whiteboard and tried to explain, step by step, what could happen and why it mattered. This time, I felt almost nothing. I just replied, “Well, okay. Good luck.” I don’t think it’s simply that I’m getting older. I found myself thinking: what’s the point? Even with a plain-language explanation in the report, they didn’t seem to understand the risk or at least didn’t trust my judgment over the agent’s. Has anyone else found that AI has changed how much they enjoy building or reviewing software? Is this an AI hangover, ordinary burnout, existential crisis or something else? I’d be happy to hear your story. Knowing I’m not alone might help me make sense of this and accept it.",
+  "url": "https://news.ycombinator.com/item?id=50808884",
+  "ts": 1796740556,
+  "engagement": 3,
+  "label": "1 pts · 1 comments",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 5.737
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: spwn – local preview environments for agents",
+  "text": "I've been using this to setup local preview environments for my agents. Especially when I started doing more tasks in parallel, I was frustrated that each agent had to take over the local env. There were more and more cases where one agent would interfere with another and I was less confident in the code running. So with spwn, you can have 1 env per task where the agent can validate and run e2e tests. On bigger projects, you can control how many resources are used by setting the max number of running environments, then each agent needs to request a lock. It's a WIP, but it solved a problem I was having.",
+  "url": "https://news.ycombinator.com/item?id=50813350",
+  "ts": 1796758549,
+  "engagement": 1,
+  "label": "1 pts · 0 comments",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 5.181
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "BTS concertgoers file complaints over LED screen failure - Bangkok Post",
+  "text": "BTS concertgoers file complaints over LED screen failure Bangkok Post",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjNHRDdmbE5mTEZlSVF6ejAtamtpazJfSElnMDVWdUxnLVhxZlAza1RScUVYTDRvTnZYX3J3NGF4LTNDRE1LTDBQbVllUHJQdDkyUXdSQXlOZHZHb1I1a0NnMXhWU3pCV05XVzBKZWZHQ3lKTkx0OUJxLUhvRERSUERnMHhaY0VGTVhnUkxic1JmbTQzRTZvNkRTeHA5OWR2aWh1QkVXTmtRcWhwQy1DQ2JiTldOeDR4Ti1UWg?oc=5",
+  "ts": 1796815620,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.987
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Ofcom parcel review to examine delivery and complaints rules - Direct Commerce Association",
+  "text": "Ofcom parcel review to examine delivery and complaints rules Direct Commerce Association",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEVUpQTTV1QlJ4ZTNCZGRxSzRlQ3ZWbHNIczFSS1F3cmpob3FGMjc0RHpBSUtoMnYwVHdoS3E3ZFQ4UHZoQl9OZVdiRW5XQWtNSUpvSU5jb0FmQUVtX09hd0hEZVJGbDcxTDAzSmZDdnl1NUtOY1VWb0xR?oc=5",
+  "ts": 1796814172,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.974
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Ofcom reviews parcel delivery rules after persistent customer complaints - Retail Gazette",
+  "text": "Ofcom reviews parcel delivery rules after persistent customer complaints Retail Gazette",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVgxSUFHRE9NbVA5LVNMUXZycXVmU01xVVBfMHBaMno4V3V5S2FIanlRMDlPWEJlSk1iMkZMRTFkYWk3RjNreThmRWpxS0JtZm5rUWw3dmVlRFlBVFoyU3o4VUpnWExJajlrSlN4MFRob1Z4TzRzbEVoOE5RNlh1cA?oc=5",
+  "ts": 1796805530,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.894
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Disabled Passengers Report Barriers To Making Public Transport Complaints, Ncat Study Finds - DM News",
+  "text": "Disabled Passengers Report Barriers To Making Public Transport Complaints, Ncat Study Finds DM News",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLU9wSTVFY3FnU0NDeFNubGhzVGpJQnNuV1JHWUl3X0hnTmlsNHozUUlMRl91b0RobHh3cTBBcGZpWVNkRGZtR2MwRFdLQzNSX25USHVTemlwVEFtblRERWNwOHVQNWdyWkRBUW9NSEJNNTluay1QeGFfMjJGQU54UTBGd2oxUW95akdWcG9zcEVJcDV5cGFoSHQ1a3VHclhxMl93WlQxWVdkbkt1azZJOS1B?oc=5",
+  "ts": 1796804678,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.886
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Over Half of Fitness Center Consumer Complaints Involve PT Contracts; 9 in 10 Related to Cancellation Disputes - news.sbs.co.kr",
+  "text": "Over Half of Fitness Center Consumer Complaints Involve PT Contracts; 9 in 10 Related to Cancellation Disputes news.sbs.co.kr",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sb2oyeTYxUWJpZm80cFF4OGExY3RocVV5M2NGSm9zT0VKZmJFYmJGYzNIQm5kQXRGWTZyZExCRVRHb1RNWXZZZTNwVFhyX1BxbzdwOXdraXRVZGNOV0dGX3RsX040ZVBzMlRsMDFB?oc=5",
+  "ts": 1796797899,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.823
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Inside Woolworths' day from hell as CEO answers questions for first time: Customers complain about being left out of pocket over cancelled orders - as supermarket says 'no timeline' for end of online shopping total shutdown - Daily Mail",
+  "text": "Inside Woolworths' day from hell as CEO answers questions for first time: Customers complain about being left out of pocket over cancelled orders - as supermarket says 'no timeline' for end of online shopping total shutdown Daily Mail",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkVCVjNINW9UeEVXOG5sVUtFMl9ZbXQ5M1pLRERlUERlTjJUVHRYUExUNFdKNk9aWGJGaTd1cDFZV0ZvUXRqc24xQTh1VDQzbUxSRmhpYkx3Nzl3ZENWRWhEUUpTcG1kVVo2U0pEaFhPRmJhVGwxQzhTdlZiTDhoZWFHRlRONE51QzJkMkZld9IBlAFBVV95cUxPdzRiUmtCM3Z3YzhnTUo5aE9wcHhFMFVVUHZLYWtZVnBBUDFYa0RWN0ZvTFFYNTBza0IyOVhKUXQ3cXk5Vmd3Z3FwZXBXQlFORnV3cmQtLXFKVzluaHVvUGJYZUxJa081eW5XemFtaUJGNXZxUnVsZVYwai13aGV0S1BzU1NNS3R2cmtjNS10WGFuRTU4?oc=5",
+  "ts": 1796795906,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "customers complain"
+  ],
+  "score": 4.805
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Amul Clears The Air On Butter And Ghee Shortage, Dairy Giant Blames Local Supply Bottlenecks And Rules Out - Free Press Journal",
+  "text": "Amul Clears The Air On Butter And Ghee Shortage, Dairy Giant Blames Local Supply Bottlenecks And Rules Out Free Press Journal",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTEFRa0lYQjZmcVJ6emdCWGFsbFVNSGNYNG9EVnlzWDlwR09EbEtCVDBwaFllclhCTDRZaldtZlVyVzVXdmdwdDRDUFpiTjVnRlQ3dVk2ZzJ0TU1Wd2g2cnI1Snh1ckVDSlU0SmxqUTRsUnBEZHd4VzJKX2lVQjZnb1R6azhCRGpLUE92ek5GS212VlVVa0NhZ1FWUGpSMEFVRVdiUEpRaFI1d0gyREdtRDJ1a01HUm5zaEhuX2JoV1B5YW9wSC11NngwaEVHWlVGRGpIdzVBcm40Z0phajVUQW95M2hxR1NPUkVQSVFpSDVHUHBE0gH0AUFVX3lxTE9MQVFrSVhCNmZxUnp6Z0JYYWxsVU1IY1g0b0RWeXNYOXBHT0RsS0JUMHBoWWVyWEJMNFlqV21mVXJXNVd2Z3B0NENQWmJONWdGVDd1WTZnMnRNTVZ3aDZycjVKeHVyRUNKVTRKbGpRNGxScERkd3hXMkpfaVVCNmdvVHprOEJEaktQT3Z6TkZLbXZWVVVrQ2FnUVZQalIwQVVFV2JQSlFoUjV3SDJER21EMnVrTUdSbnNoSG5fYmhXUHlhb3BILXU2eDBoRUdaVUZEakh3NUFybjRnSmFqNVRBb3kzaHFHU09SRVBJUWlINUdQcEQ?oc=5",
+  "ts": 1796791815,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.767
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Consumer complaints cannot be filed against consumer courts: Punjab Consumer Commission - Bar and Bench",
+  "text": "Consumer complaints cannot be filed against consumer courts: Punjab Consumer Commission Bar and Bench",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWUlCTGlnTkdMUjRVb19JdnFnSzRhSThNRVdoX3pSNzR0Ti1xWlVzQ1l3UTRGRDFnVE1HNWFDZFoySmhQbmNTcUtlZ2RoUGtSTzBWV3ZQSkJHaEpMd3JBMHJCUWNUdE9tNU9jckZCSjVWOEVMU0tmanlVVTN0ekhDMksyUklPYlFtcnNaYkM1Sy1LX1VmNi1HXzBkSXJYa19kNnAtZ0dSMXFmTElDWGhBUFJ1cDAtTVZyaG1hajJXeTYtMmVQUUtqaWtn0gHXAUFVX3lxTE13V0xpVm03al9tMWVQLVI4M213d0hQVDZVSXp5b2tRNDhxVk5neUJaTFRLWUxnaDlVbzhBcmlIR2dKRUFlZjRGSGdLQ1g3U2J2MjBnYy02S1pIUWd5M25OdFMwOTRYSWFQaWt4cHBCMXlCb1o2NUZnal9pRjFsUzY0OF9lNEliUXZmN2dpVEh1QldST0lPdmpoZ3IyOWdoWG1PQXB1NnRvUF92Z3lqaC1QVjJFcjYtTXFnR2tjWWI4OXRVVzNCUjA5QVYwbmdzc01DSzRqRms0?oc=5",
+  "ts": 1796787688,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.729
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "'Refund? Not a Chance': Half of Gym Complaints Involve PT; Over 90% of PT Cases Concern Refunds or Penalties - 뉴스1",
+  "text": "'Refund? Not a Chance': Half of Gym Complaints Involve PT; Over 90% of PT Cases Concern Refunds or Penalties 뉴스1",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NODhkalcwaFVXOWsycTlxazJFYUo3RXpJS3JIMmloOGd0SEtlZnRnNDZPUG5HVnktNVpqUFhVMFNNYUZ4bU5EcWZpa0I5NFN4NnQ2Rw?oc=5",
+  "ts": 1796785507,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.708
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Nine in 10 Gym PT Complaints Involve Refunds, Penalty Fees - Seoul Economic Daily",
+  "text": "Nine in 10 Gym PT Complaints Involve Refunds, Penalty Fees Seoul Economic Daily",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2FNN2ZjNW91d2JnWU9VUFdBTnNPV1VzVWx6RnAxSzRCaXd0TkhlN3BKd2hMaHFuVzZHWVgxVzNnNExGdHZSLUpReEdqZ2pPaVpqbFB0SnVhLW9RQnhjdEtoMFB3OGgtaWwtc3c0TF93Szd5YlBMZXhHUlVjc2l1UGY5Z2VjclAwRndsQkZ0TkcwY2s5MUVMZlg3U0tfR3Y1?oc=5",
+  "ts": 1796785272,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.706
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "A bowl of Pho Thin in Hanoi costs 100,000 VND; customers complain it's expensive, but the restaurant is still crowded. - Vietnam.vn",
+  "text": "A bowl of Pho Thin in Hanoi costs 100,000 VND; customers complain it's expensive, but the restaurant is still crowded. Vietnam.vn",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWRzRnJiTG5xRWRtOHNfbTFiS09uS3RHTVdiQ1R6ZGdjdXNKV3R5SEFZakh1UHNjYWFlTTdRTXo5eVdhcmg0Vnl3Qk5UaDRQdmtIWGZrX3cwOVF6ZXZkRXRhU2YtWTBCelgzSWpObU5oS21TQ05nbm5sRFhMejJyT0VNN0dnekZMMzdMNFRXRDFSdEhtVWc4MzBtbw?oc=5",
+  "ts": 1796780753,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "customers complain"
+  ],
+  "score": 4.664
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "12 Frequent Complaints About Ninja Blenders To Know Before Buying - Tasting Table",
+  "text": "12 Frequent Complaints About Ninja Blenders To Know Before Buying Tasting Table",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcW03Qm0zcm9PVXZqSTdtUGFuOFBBRF80VEdEczAtQVpqZzkzNW1RSUVvMUd4UjJHRExrWGJkY0JpYkhtQVBDcS1weDZrc0NIWHJYMGFwcnBiYVV2UlNkbE5ONHJYSFQ4dnFkVHlKbEZmemFaT1JVVm1kN2RyUmtsOXRBVHJ0WGExNHdxMTZsdVFMdlhLSWc?oc=5",
+  "ts": 1796764800,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.517
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "20 Complaints in One Day Can Pick Your SaaS Idea",
+  "text": "Skip the brainstorm: find 5 places where real buyers complain, then collect 20 of their complaints in one sheet. Results vary, but repeated problems point to ideas worth testing. Full videos on the channel: @RecurringRichTV For education and entertainment only. Not business, legal, tax or financial advice. Revenue examples are hypothetical unless a source is named, and most startups fail; result",
+  "url": "https://www.youtube.com/watch?v=7XIEWbq1vv0",
+  "ts": 1796760000,
+  "engagement": 0,
+  "label": "26 views · 0 comments",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.472
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Nationwide Holiday announced on December 9 amid Gas Shortage, Flu Outbreak - Pakistan Observer",
+  "text": "Nationwide Holiday announced on December 9 amid Gas Shortage, Flu Outbreak Pakistan Observer",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1U5WWJLdDVwVUJWRDZRSVVteWNNTHpPZFBCa001c2UyXzZmMEFfTGRpa1dpU25oRmtuUDNiSEdXQUdQTC12M1Q1UXpvUVE4ZVZIWXE2a3hVTjZhZlJoUmg4R2VGRHVqWkE2RDh1MWg2V2x1czVNYXJvdTl1T1NJZE9CVXFEWkpOSDJRTVpHQ2pHZjI0ZHltSnFZYVFfbEk?oc=5",
+  "ts": 1796753018,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.407
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Cereal recall affects multiple brands after choking, dental injury complaints - Scripps News",
+  "text": "Cereal recall affects multiple brands after choking, dental injury complaints Scripps News",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVlUcnNWemxXUHFDdnFWYnhTX2w1eldScFhzNm1ZYWFGSEtaV3ZZenNvX3RaMjdMUlBVaGlnTEhjdkc0RXh0bkt3aGhJZ2NPRUdUa1FvMHFmWWYteUgwUE5NczNETzd6eGtSdzRPaWZtWWFIcG9CcnppUmhyUURmWWE4UWc5UVFudVFNaVk3UTNYTnM3dlJvcjZYamo1QmJjWVl2QlBvZS12UzF4V0JMMUlMWlN3Z1Bq?oc=5",
+  "ts": 1796752999,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.407
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "More than 1,000 complaints about heating have been filed with the ombudsman ᐉ News from Fakti.bg - Bulgaria - Fakti.bg",
+  "text": "More than 1,000 complaints about heating have been filed with the ombudsman ᐉ News from Fakti.bg - Bulgaria Fakti.bg",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeXRhNDhuVDg2U3Y1UjNUSE9sVmtPbV9xbklDMlRmZVowZjJXRGs0YXR0LTZmdFlfM1lTVGVtTm02Z1JsQTVWSTk1SHdiWmdVc25Pak9VWm9OQUR0UDFOcFE0QXNEbFVPdEUzZEFzSG5JMGZGdHN4bFh5VjdlRXdrSldnU0FJZkl1ZFlPYkRuVDFaYlFsWlVMNi1wUXd2dWhVYmtLZHhURXo1Uk9FM2VNVFlEMkRXQQ?oc=5",
+  "ts": 1796744940,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.333
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "GPL urges customers to report spike in bills as complaints mount - News Room Guyana",
+  "text": "GPL urges customers to report spike in bills as complaints mount News Room Guyana",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWJMVlp1UFdhdUFIUXJMS0FxeHNZdDVBWmNSTy1mQzRFNUNkX3lTWmxYSUJSTk5xbDJ2aHhYY05GeHBmWENiWXp5SUtBOHBFYzFHTXlHbS11VmZmTnl2UXFqcGlYMmF4Z3U4ODlYOUxaTmxSLUljaGs3SFE3UVItQ253eUNLck04aGxxcUoxc285TFFrLVlkZWt3YTA?oc=5",
+  "ts": 1796742343,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.309
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Where consumers and businesses can lay complaints in South Africa: government bodies, agencies and institutions - IOL",
+  "text": "Where consumers and businesses can lay complaints in South Africa: government bodies, agencies and institutions IOL",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV2FQWUFQX1ZtVkdteFVYSTQ5QjVIbC1HeHp1UGt3Mi04alFPZHhKd1FVNjE1SlM3cUhlZ0Q0dndRbklqUUNWV2Jodmw0dnNLbV9VLWMwMzFJaWJKZ2JuTjZ3NlBSVWVSZkRyM1ZjZlZkMlQ2ZUotZ0xPbEJ1WjRDSENkbjBFaGhQSEM5STRlSnNDcy1lYkkxR3hGdWlWZU5iaWE2SHg4UzRrV1hMVy1fWC1nUEpwMkktR3d3MHdWTTZvMURUSmlHUFN2aVJWei1HZUI0aGRDMl9yMVZ1RmEtUWln?oc=5",
+  "ts": 1796735220,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.243
+ },
+ {
+  "source": "google_news",
+  "origin": "news/US",
+  "title": "Uber Delivery Growth Tests Its Ability to Offset Driver Shortages - cwibc.co.id",
+  "text": "Uber Delivery Growth Tests Its Ability to Offset Driver Shortages cwibc.co.id",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYalhyejNybHluWkJ5SjlZZ1VNeUFfYUJmTmREamxjd1d0Wnkzcy1lZVZOMUJHWDljdXdaRnVxdmFQTVNuQ0xlOC1NVDFGRFlTZFRWX0Zwd254ZFNUbjlHSk04T01TV2F3dElmMg?oc=5",
+  "ts": 1796734952,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.24
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Residents are required to provide electricity and water meter readings in order to file complaints. - Vietnam.vn",
+  "text": "Residents are required to provide electricity and water meter readings in order to file complaints. Vietnam.vn",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2NPam10ODhVM05EdHpnYzgzcFp4Ql9ubmpaM0o1VXFhRjc3SVd4ODc3VXo0M1VKekpoamxDQ1VxNnZKV3pWNi0za0IxbG5GN3RBdlBtQ3pncHNzT1UyUW40Zy1FcEJIcnJQbFRkT09iMkZQRFl4aHBPbG9FTi1VbDhyQmJlb0xJLXc?oc=5",
+  "ts": 1796732363,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.216
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Nano Banana 3",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50810966",
+  "ts": 1796749435,
+  "engagement": 2148,
+  "label": "1114 pts · 517 comments",
+  "pain": [],
+  "score": 8.372
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50809071",
+  "ts": 1796741333,
+  "engagement": 2085,
+  "label": "905 pts · 590 comments",
+  "pain": [],
+  "score": 8.266
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: I'm burned out",
+  "text": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up. I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before. So, I don't know, it feels pointless. What's the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad. How's everyone else coping with this? Any strategies, anything that you're doing differently? And anyone that can relate to what I'm saying?",
+  "url": "https://news.ycombinator.com/item?id=50808749",
+  "ts": 1796739902,
+  "engagement": 1961,
+  "label": "931 pts · 515 comments",
+  "pain": [],
+  "score": 8.189
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The EU is sneaking Chat Control through the backdoor",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50810882",
+  "ts": 1796749181,
+  "engagement": 1722,
+  "label": "930 pts · 396 comments",
+  "pain": [],
+  "score": 8.139
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "I am curious about the anti-AI motivations",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50812260",
+  "ts": 1796754327,
+  "engagement": 1048,
+  "label": "194 pts · 427 comments",
+  "pain": [],
+  "score": 7.669
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Local LLM development is here?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50806994",
+  "ts": 1796730209,
+  "engagement": 1084,
+  "label": "394 pts · 345 comments",
+  "pain": [],
+  "score": 7.481
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Anneal – Formal verification for Rust programs in Lean 4",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50818064",
+  "ts": 1796787024,
+  "engagement": 640,
+  "label": "398 pts · 121 comments",
+  "pain": [],
+  "score": 7.459
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "State of AI, 2026",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50810899",
+  "ts": 1796749216,
+  "engagement": 825,
+  "label": "491 pts · 167 comments",
+  "pain": [],
+  "score": 7.373
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50813672",
+  "ts": 1796759850,
+  "engagement": 669,
+  "label": "371 pts · 149 comments",
+  "pain": [],
+  "score": 7.253
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Vega",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50813095",
+  "ts": 1796757550,
+  "engagement": 628,
+  "label": "430 pts · 99 comments",
+  "pain": [],
+  "score": 7.166
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50811208",
+  "ts": 1796750379,
+  "engagement": 547,
+  "label": "189 pts · 179 comments",
+  "pain": [],
+  "score": 6.956
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50818663",
+  "ts": 1796792886,
+  "engagement": 328,
+  "label": "170 pts · 79 comments",
+  "pain": [],
+  "score": 6.818
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Life has seven secrets but I can only remember one at a time",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50810573",
+  "ts": 1796747772,
+  "engagement": 474,
+  "label": "278 pts · 98 comments",
+  "pain": [],
+  "score": 6.783
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Plasma physics progress towards fusion energy",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50810109",
+  "ts": 1796745897,
+  "engagement": 416,
+  "label": "162 pts · 127 comments",
+  "pain": [],
+  "score": 6.63
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50814250",
+  "ts": 1796762377,
+  "engagement": 324,
+  "label": "202 pts · 61 comments",
+  "pain": [],
+  "score": 6.523
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: How do I make less mistakes?",
+  "text": "I make a lot of mistakes, overlooking small things that can lead to big issues. So I slow down and then everything takes too long. It's across my entire life, not one area. Had anyone dealt with this? Not sure where to look.",
+  "url": "https://news.ycombinator.com/item?id=50808369",
+  "ts": 1796738384,
+  "engagement": 356,
+  "label": "100 pts · 128 comments",
+  "pain": [],
+  "score": 6.398
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Micahs About To LOSE his License, Ken’s New Business Idea & Evan Bullied In Highschool || LWO #248",
+  "text": "In today’s episode the boys hear Ken’s million dollar business idea, Micah is one ticket away from losing his license, and someone tries racing Ryan with a cop right behind him. Evan is officially the new ad guy, Ryan shares his experience at the VFW, and the boys reminisce on getting bullied and shoved into lockers growing up. Then we get into Ben’s dad’s car getting robbed, Micah’s stolen Papio,",
+  "url": "https://www.youtube.com/watch?v=2t0MQysG3Qs",
+  "ts": 1796742021,
+  "engagement": 5321,
+  "label": "197,027 views · 504 comments",
+  "pain": [],
+  "score": 6.267
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "งานเสริม #ชาลี #เบสคำสิงห์ #jin",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=cSZ9spD4bPY",
+  "ts": 1796790630,
+  "engagement": 1985,
+  "label": "37,392 views · 33 comments",
+  "pain": [],
+  "score": 6.033
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "여어- 슈사장 식사 많이 잡쉈어?",
+  "text": "🔥 어떤 사업 아이디어가 합격했을까? https://bit.ly/4zMJQP4 🔥 모르면 놓치는 창업지원사업 모아보기 https://bit.ly/4jcXUeQ 창업으로 돈 벌고 싶다면? 아이디어만으로도 지원 가능한 모두의 창업! 📸 instagram : / moneycomics4848 🗳️ Wepoll : https://wepoll.kr ▶︎ 주식은지금 라이브는 매주 월 저녁 7시에 진행됩니다. #슈카 #사업 #장사 #창업 #강원창조경제혁신센터 #소상공인시장진흥공단 #모두의창업 #강원도 #싸이버보부상 #싸보 #루시아 #니니",
+  "url": "https://www.youtube.com/watch?v=Sg0VPa-cIi0",
+  "ts": 1796722228,
+  "engagement": 4272,
+  "label": "246,662 views · 200 comments",
+  "pain": [],
+  "score": 5.932
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Google ke 5 FREE AI Tools jo sabko pata hone chahiye 🤯 #shorts",
+  "text": "Google ne 5 powerful AI tools bilkul FREE kar diye hain — design, coding, marketing aur ideas, sab ₹0 mein. 🔗 Saare links: 01 Google Stitch (UI design + code) — https://stitch.withgoogle.com 02 Google Opal (no-code AI apps) — https://opal.withgoogle.com 03 Pomelli (brand marketing posts) — https://labs.google/pomelli 04 Google Antigravity (AI agents code editor) — https://antigravity.google 05 Mi",
+  "url": "https://www.youtube.com/watch?v=k6Aa_jB0C6I",
+  "ts": 1796736207,
+  "engagement": 2711,
+  "label": "29,087 views · 475 comments",
+  "pain": [],
+  "score": 5.745
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "business idea 🔥🔥 #school #funny #latent #anime #lilyash #lilyashedit #manhwa #animation #money",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=3ceE3kIYY1I",
+  "ts": 1796732813,
+  "engagement": 2734,
+  "label": "37,262 views · 18 comments",
+  "pain": [],
+  "score": 5.72
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "قبطان فريلانسر: قرارات مصيرية في قلب المحيط | بودكاست بترولي",
+  "text": "حين تكون مسؤولاً عن سفينة وسط المحيط، فإن قراراً واحداً قد ينجي جميع أرواح الطاقم أو يسبب كارثة لا تُحمد عقباها. في هذه الحلقة من بودكاست «بترولي»، نستضيف القبطان «مجدي الحربي»، لنتعرف على كواليس عالم البحار والملاحة، ونستمع إلى قصص وتجارب عاشها خلال سنوات عمله في قيادة السفن. يأخذنا في رحلة بين المحيطات، ويحكي عن مواجهاته مع الأعاصير والأمواج، ومواقف كادت أن تنتهي بغرق السفينة، وقصص غريبة مع الكا",
+  "url": "https://www.youtube.com/watch?v=2c6DwD3JMeY",
+  "ts": 1796757935,
+  "engagement": 1934,
+  "label": "89,808 views · 131 comments",
+  "pain": [],
+  "score": 5.712
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The Intel 8087 chip: logarithm algorithms",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50819142",
+  "ts": 1796797727,
+  "engagement": 106,
+  "label": "78 pts · 14 comments",
+  "pain": [],
+  "score": 5.692
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Building a networking switch ASIC chip",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50818230",
+  "ts": 1796788794,
+  "engagement": 93,
+  "label": "79 pts · 7 comments",
+  "pain": [],
+  "score": 5.474
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Have a Startup Idea? Start Small, Build a Prototype & Test It! | TNPL | Sidd Ahmed",
+  "text": "One of the most exciting things about entrepreneurship is identifying a problem and thinking about how you can solve it. In this conversation, a student shares an idea for an app that helps students prepare for their 10th standard public examinations by simplifying previous years' question papers and identifying important questions, all at zero cost. I absolutely love this kind of thinking! If",
+  "url": "https://www.youtube.com/watch?v=thnwx-oDce4",
+  "ts": 1796728534,
+  "engagement": 1765,
+  "label": "44,945 views · 16 comments",
+  "pain": [],
+  "score": 5.376
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "नौकरी के साथ Business कैसे शुरू करें? 🔥 | Job vs Business #shorts #business",
+  "text": "नौकरी के साथ Business कैसे शुरू करें? 🔥 | Job vs Business #shorts #business ------------ 🎊Call or WhatsApp - +91 7575008734 / +91 63588 63696 WhatsApp Link :- https://wa.link/9s0imt ------------ Ajmera Fashion Limited., G-1, Ground Floor, Surana 101, Sahara Darwaja, Ring Road, Surat, Gujarat - 395002 Address Link :- https://g.co/kgs/UfpiFvH Email - info@ajmerafashion.com ------------ ✅Fol",
+  "url": "https://www.youtube.com/watch?v=8wnKuawncz8",
+  "ts": 1796722227,
+  "engagement": 1769,
+  "label": "43,348 views · 4 comments",
+  "pain": [],
+  "score": 5.319
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Earn in Dollars from home #earnfromhome #earnonline #freelancing #earnonline #student",
+  "text": "earn from home , international clients, earn online , freelancing platform, less competetion freelance platform, international clients , student #earnfromhome #earnmoneyonline #freelancing #student",
+  "url": "https://www.youtube.com/watch?v=ZHDtxea8Nwc",
+  "ts": 1796731808,
+  "engagement": 1541,
+  "label": "22,888 views · 64 comments",
+  "pain": [],
+  "score": 5.312
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50818260",
+  "ts": 1796789102,
+  "engagement": 77,
+  "label": "67 pts · 5 comments",
+  "pain": [],
+  "score": 5.283
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What is your personal infosec setup?",
+  "text": "With all the recent breaches and lots more to come, what are you all doing for your personal security? I'm using 1password and putting 2fa on every important account, but not much else. What else should I be doing?",
+  "url": "https://news.ycombinator.com/item?id=50807868",
+  "ts": 1796735996,
+  "engagement": 116,
+  "label": "54 pts · 31 comments",
+  "pain": [],
+  "score": 5.214
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Things to bedazzle p39 #smallbusiness #starrycreations#trending #fyp #new @bystarrycreations",
+  "text": "Pictures are from pinterest #bedazzling #bedazzled #new #fyp #viral #trending #diy #money #sidehustle #teen #job #sparkle #shiny #cool #starrycreations",
+  "url": "https://www.youtube.com/watch?v=jHksI-v4Vag",
+  "ts": 1796745638,
+  "engagement": 1080,
+  "label": "32,913 views · 15 comments",
+  "pain": [],
+  "score": 5.193
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What are the best resources/examples for writing well",
+  "text": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers. Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems. For anyone that doesn't want to write like Claude, and needs to be able to present information in a comprehensive and understandable way, what are the books / courses / sites / etc. that you would recommend ? Short of going into education, and with the knowledge that 'reading a lot' and 'writing often' all help improve, where should we look to learn the 'old ways' ?",
+  "url": "https://news.ycombinator.com/item?id=50820868",
+  "ts": 1796812198,
+  "engagement": 57,
+  "label": "15 pts · 21 comments",
+  "pain": [],
+  "score": 5.188
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How You Started an Egg Farm With Six Chickens",
+  "text": "How to start an egg farm business as a side hustle, from six backyard chickens to fresh eggs for the neighbors, a farm stand, a pasture coop and a barn of hens selling to grocery stores. Small business ideas and how money works. #shorts #eggfarm #chickens #farm #business #sidehustle",
+  "url": "https://www.youtube.com/watch?v=7spiQPpOBSw",
+  "ts": 1796732275,
+  "engagement": 1250,
+  "label": "33,293 views · 0 comments",
+  "pain": [],
+  "score": 5.171
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "반짝 고매출보다 꾸준한 매출이 중요한 이유 #닭동가리 #프랜차이즈 #창업",
+  "text": "안녕하세요. 인싸맨입니다.☺️ 대구의 대표적인 외식 아이템인 치킨에 🍗 80년대 포장마차의 감성을 입힌 프랜차이즈 ‘닭동가리’ 2022년 대구 수성못에서 첫 매장을 오픈하고, 2023년 가맹사업을 시작해 어려운 경기 속에서도 50개 이상의 가맹점으로 성장한 브랜드였습니다. 📍 치킨과 포장마차를 결합한 브랜드 콘셉트 📍 다양한 안주 메뉴와 조리 과정의 표준화 📍 가맹점 평균 매출과 중위값을 활용한 데이터 관리 📍 개별 가맹점의 마케팅 지원과 실제 손익 관리 📍 공급 품목 관리와 투명한 창업 비용 안내 \"가맹사업은 시소와 같다고 생각해요.\" 본사와 가맹점 어느 한쪽의 성장에만 집중하는 것이 아니라, 서로의 성장이 서로에게 도움이 되는 구조를 만들고 싶다는 안대규 본부장님의 말씀도 기억에 남았습니다.",
+  "url": "https://www.youtube.com/watch?v=4qKYhWdcl7s",
+  "ts": 1796786434,
+  "engagement": 597,
+  "label": "51,989 views · 0 comments",
+  "pain": [],
+  "score": 5.16
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "What Does Ajinomoto Have to Do with Nvidia? 🤔",
+  "text": "🤯 What does Ajinomoto have to do with Nvidia and AI chips? Here's a fascinating business story! Ajinomoto's specialized ABF (Ajinomoto Build-up Film) technology plays an important role in semiconductor packaging. From food seasoning to advanced technology, this story reveals how one company's innovation can create opportunities across entirely different industries. Business lesson: Never limit",
+  "url": "https://www.youtube.com/watch?v=gNYV_P6-aNY",
+  "ts": 1796731226,
+  "engagement": 1246,
+  "label": "25,776 views · 7 comments",
+  "pain": [],
+  "score": 5.159
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "This Mobile Chicken Farm Is a Genius Business Idea #shorts #usabusiness #usa #businessidea",
+  "text": "This Mobile Chicken Farm Is a Genius Business Idea #shorts #usabusiness #usa #businessidea #MobileChickenFarm #ChickenFarming #PoultryFarming #FarmingInnovation #SolarFarming #SustainableFarming This innovative mobile chicken farm is changing the way chickens are raised! 🐔🌱 Instead of keeping chickens in one place, this system moves them to fresh grass every day. It runs on so",
+  "url": "https://www.youtube.com/watch?v=RYL7OKwfavY",
+  "ts": 1796740637,
+  "engagement": 1005,
+  "label": "41,443 views · 4 comments",
+  "pain": [],
+  "score": 5.097
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Make ₹5,000–₹10,000 Per Video With Under 1,000 Followers! 💸 #Shorts #UGCCreator #MakeMoneyOnline",
+  "text": "Think you need lakhs of followers to land high-paying brand deals? In this video, I break down how you can start making ₹5,000 to ₹10,000 per UGC (User-Generated Content) video—even if you have fewer than 1,000 followers. Follow this exact 2-step outreach system to land your first paid brand deal within 7 days: 1. Pitch Founders on Product Hunt: Visit ProductHunt.com to discover newly launched s",
+  "url": "https://www.youtube.com/watch?v=5ktE8OGCjFg",
+  "ts": 1796733032,
+  "engagement": 1034,
+  "label": "15,425 views · 6 comments",
+  "pain": [],
+  "score": 5.046
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Доверили Claude и ChatGPT бизнес на 30 дней. Разгребаем последствия",
+  "text": "🅿️ КУПИТЬ Claude НА PLAYEROK — https://bit.ly/timurka0712 💙 ПРОМОКОД 0% НА СТИМ — TIMUR 🎁 Как создать ИИ-агента (видеоурок + воркшоп): https://t.me/claude403guide_bot?start=vending2_desc 📢 Мой Telegram-канал: https://t.me/+fCA8mv2cQEA3ZTQ6 ☕ ИИ в ваш бизнес и инвестиции в вендинг: https://t.me/ai_vending_bot?start=yt2 🤖 Telegram-канал Эдгара про вендинг: https://t.me/+bCLmaIXsaRo0ZjYy 📈 Гараж",
+  "url": "https://www.youtube.com/watch?v=Vklq69dWjhc",
+  "ts": 1796745048,
+  "engagement": 846,
+  "label": "29,526 views · 93 comments",
+  "pain": [],
+  "score": 5.018
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "We Are All Playable Characters",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50820041",
+  "ts": 1796804708,
+  "engagement": 51,
+  "label": "21 pts · 15 comments",
+  "pain": [],
+  "score": 5.005
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Zero kharcha aur aur cafe ki sale double, kaise?",
+  "text": "Desi business idea stories jo inspire karti hai humko",
+  "url": "https://www.youtube.com/watch?v=hAU4piq7HSo",
+  "ts": 1796713205,
+  "engagement": 1244,
+  "label": "30,367 views · 2 comments",
+  "pain": [],
+  "score": 4.991
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The Next Big Internet Opportunity | Varun Jha - Raj Shamani #shorts #startup",
+  "text": "In this Episode, Varun Jha explains why the next big consumer internet opportunity is helping people decide what to choose, not just giving them access. (future of consumer internet, next big startup idea, consumer internet startups, decision making platforms, product discovery apps, recommendation platforms, internet business opportunities, AI recommendation systems, startup opportunities, futur",
+  "url": "https://www.youtube.com/watch?v=M0hcxRMGapo",
+  "ts": 1796745021,
+  "engagement": 739,
+  "label": "12,906 views · 4 comments",
+  "pain": [],
+  "score": 4.924
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Cabinet clears Sagarmala 2.0 with Rs 8,873 crore outlay; Rs 20,000 crore boost for Northeast & more",
+  "text": "The Union Cabinet approved the Sagarmala 2.0 scheme with a financial outlay of Rs 8,872 crore. This scheme aims to improve port-led economic development, among other objectives. Financial assistance will be provided to state governments and Union Territories to support coastal infrastructure. Additionally, a Rs 69,725 crore package for shipbuilding was approved to enhance domestic capabilities. Various measures have been implemented to support shipyards and protect shipbuilders against financial risks.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/cabinet-approves-sagarmala-2-0-with-rs-8873-crore-outlay-for-10-years/articleshow/136588191.cms",
+  "ts": 1796811669,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics",
+   "real estate & construction"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.551
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "ITGS 2026: Telangana to strengthen logistics efficiency with digital integration, inks MoUs",
+  "text": "The initiative aims to reduce logistics inefficiencies, improve transparency and strengthen Telangana’s competitiveness as a manufacturing and export destination.",
+  "url": "https://www.thehindubusinessline.com/news/national/itgs-2026-telangana-to-strengthen-logistics-efficiency-with-digital-integration-inks-mous/article71794259.ece",
+  "ts": 1796794369,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "logistics",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 7.39
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Residential rooftop solar capacity crosses 20 GW led by AP, UP, Maharashtra",
+  "text": "Government encourages banks to adopt villages in tier-1 & -2 cities to push loan disbursement for installations",
+  "url": "https://www.thehindubusinessline.com/economy/residential-rooftop-solar-capacity-crosses-20-gw-led-by-ap-up-maharashtra/article71790814.ece",
+  "ts": 1796746042,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates",
+   "solar & energy"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 6.943
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "PLI-MD 2.0 eases entry into medical devices manufacturing sector - Lokmat Times",
+  "text": "PLI-MD 2.0 eases entry into medical devices manufacturing sector Lokmat Times",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGpOSkMwUDE4djFyM3VmSkpqVS1XMGN2ZG5USTgxbTBoeERtZmh4UXZTVzBsQnZjc3pfZnlSUGp1c0FVVW5ZRUFIVGRFNEhVMkI3SHd0azBqZGI4Rlh3SG95Yy1VWWoyN1h5ZlpBNGVQSWJBZVhHbmR0UFJlNGxCa2Zxa3JIN1o0d0wxQm5kdXBoTm5GUk5mQkViSGpVbTNSQ1VSbHBYY3B4bXZwdkVN0gG0AUFVX3lxTE9yRjF5bDhXcFNmclRwU3VNRFVtMzR1NGhWMlRjN2FueVlDNHhZWVNmYWltbG9rMjZwbVhiVzdPLVZVVGRlNHJpenVBWE5maXFNaTVlMlhPMlR4UHNJSkQyUDhoSDBtcVIxRENDM1o4c2tsaEduenpMcUdsRDI4bXVPSnlQaml3dFlDcW8tVjRpZWIwNWN1a3RXYmlSTGlOTmZaYjNvMXNMQXVCbVhITThGcVFvRQ?oc=5",
+  "ts": 1796737139,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "healthcare & pharma"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 6.26
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "PM Surya Ghar ULA model gains momentum led by Andhra Pradesh, Odisha",
+  "text": "The ULA model has facilitated over 5.52 lakh installations, with Andhra Pradesh and Odisha accounting for the bulk of the installed capacity and subsidy beneficiaries.",
+  "url": "https://www.thehindubusinessline.com/economy/pm-surya-ghar-ula-model-gains-momentum-led-by-andhra-pradesh-odisha/article71794455.ece",
+  "ts": 1796801042,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "solar & energy"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.252
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "NaBFID, MIGA tie up for $1 billion clean energy push",
+  "text": "Under the agreement, MIGA will provide a guarantee covering loans that international banks extend to NaBFID",
+  "url": "https://www.thehindubusinessline.com/money-and-banking/nabfid-miga-tie-up-for-1-billion-clean-energy-push/article71794131.ece",
+  "ts": 1796790262,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.152
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Insurance reforms at risk? IRDAI may soften commission curbs after industry pushback - India Today",
+  "text": "Insurance reforms at risk? IRDAI may soften commission curbs after industry pushback India Today",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUW02X3ZRMkJ5X1cySWd0VkRJWmtTT3ZxS0NSbmhIMmZPU0FkQnNMLWtobGtiQnZMenhqdk4xdk9uR2RzaHpKaDZHeUtRYzZMaVJCci1WWDZia2tBSnRWUUptOUNUc2VERlo3Y1ZrQVN1bE9zQVhYdE1IOHpYeE1RZXhqT2dKMWgzSnJXYVR3Vjg4eE1PcE5OWndlc0o3ekdra2g2ZElSaEhVVVJ2YjNxRUI4ZGZtUUF0RTJqNDZrNjdJUjBiRjBZalpJdG83UHdaT3l3eW4xRi1PYnpnSnfSAeMBQVVfeXFMTjQxTHhiVTJYVEI5THFfZnFuMDdYQVFrb0VoRzNsems3VTEwNkN2X2VNVk9BOHpiWklPS19FRjctNU5IYWhzNlppUjFZMFNkZ2ljWVJOTVdXVVg3N1lJZXR3RGh6bTZ2S1VlRHR2NzlyT3psZjNLcF9DMGZQZ3FSODU2ZURFS1RLbV93em5uZEpISlRyY01RaU1fUTJscF9LNTJFNkZFMHJIU1k5dW5xNVFfR0xSS0lYY0Qtb1NGSmExNVdqZDRsUENKVDBxNGE4LU9Yb3doU1FGcXBibmZMZy1mUG8?oc=5",
+  "ts": 1796812907,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.962
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "TRAI New QoS Rules: Relief on Long Outages, 5G Slicing Norms from 2027 - Sandesh",
+  "text": "TRAI New QoS Rules: Relief on Long Outages, 5G Slicing Norms from 2027 Sandesh",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmZSRWlUaWx3SjNYMGhvSjFVNzhRbmRvV1AzdmNhMzVNV0pDZlRtZHZZQ2o0djJ1ZWhWLVFoVldsVDhPUUlVTk5jWWkySjlONFd0SlR6cEJ6SUFhZVFqR2F2bGxVdy1XMXhnVzlpc0RmdlVCVFFBcHBYUUJpazdHX015Q21JaHhESkowa25kdHoxZmRpNHR0R3d4UFVvY2o3ZUNIVlh4dVVBZ3c2WVhZSE9oRWNJOGFKakhCd19kc0hUaGE0N25DZnZSYkE2elBncHdTdV9n?oc=5",
+  "ts": 1796811253,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "telecom & internet"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.947
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Beyond the Factory Floor: Why PLI 2.0 needs demand-side support alongside supply-side incentives - Moneycontrol.com",
+  "text": "Beyond the Factory Floor: Why PLI 2.0 needs demand-side support alongside supply-side incentives Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPejllVmx2eHE3SlYzMkEySGpGYmlOai1FOUp2NmFqVWU0Mmt0TEQ4cUtvcHdLcTd2dTVLZWtoemFLVXZUS19MVmFVeDYzczhsQWdhWUhCbUZFSlRUdzZGM3RsdGxMcXdaWU55Z0JWUVUxY1hBMnR3cVg5UFNpMzJ3a09MRmxJb1BsZlNidmZiZEprSmpRVWU5UGEtS0xFZGdhRGVkRnc0WklVbmJua2pVTlNlSjFJdDc0VU9GY0xMX25IN1o5QVhGalo0c2NQaE1qZHVETUdLdDFnUllTMWtzUm9QajFWZ9IB6wFBVV95cUxNcTFHaW1la2JvVUpYVW1RTU5Ba01EWjM5MU9SdmNqVU1sQjdEVG9YMGVYZTJrbEhUQi1DLURvaC1oczB1YWxfbFk1X0VPZVpBQnZpenk3YURXODYtc3A5TUhpRXdhMWdNdUh5TWludE5ibmxJN2ZEbTJXeUkzeTg0YU9BSTAwRzdYTEFTdFVqd0JINVZIeUowRnRrOXFubHdGYndqQmhqTG9neFQ1RVNIbDM1SmpYN3JrX19qdVMzNmdBdkFDb2lxeXpoVkhScjJKQmlwdVpTemZtMG9OWlp0eGJRakM4cFp4dUtj?oc=5",
+  "ts": 1796797721,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.821
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Delhi Govt Offers Rs 5 Crore subsidy for drone manufacturers - Trak.in",
+  "text": "Delhi Govt Offers Rs 5 Crore subsidy for drone manufacturers Trak.in",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fMVJlbllYdEFqaHc4YmJGR01KaEUtdnZaZms1ZmhFaDZyV1IwX2lwNXRtaDJoc2gtLTNTQlROQVYzOVd5Q0hobERaWlp4U1pqaXpLRjFJSVh5QWFzRThfRlhadERmS2NmUUlkVTd4cGVxMWkxTkdGWA?oc=5",
+  "ts": 1796797160,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.816
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Tamil Nadu remains India’s most established integrated textile manufacturing hub – SIMA - Apparel Views",
+  "text": "Tamil Nadu remains India’s most established integrated textile manufacturing hub – SIMA Apparel Views",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVGprQ2VBUVdNMWdFVU9pN0xOejM3VUg5T0JpRl9LMUhlODQ2eV9tNVNfUUVocDVpeU4yRUd2Y1NaS2ZSaDZVZ0dvRzZ1ZUFJRi1jOGFjWDQydFE5a0hDemJBS2hDdjU3SEpLenQ2WlVIZ1FrWDVFMEtCdW1NalhUT1RyN29Pd3JWa0hxOGFjdHpsSzQ5dkRqUGtPdUxOd0dNRDRaZEJOdks4bWtxT1FzUk1PSQ?oc=5",
+  "ts": 1796791510,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "textiles & apparel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.764
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Most Indian kharif crops’ prices rule above MSPs at mandis in November due to lower output",
+  "text": "Rice prices, currently on the higher side for the past several weeks, may not come down as average paddy (common) variety gets sold at over ₹3,000/quintal",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/most-indian-kharif-crops-prices-rule-above-msps-at-mandis-in-november-due-to-lower-output/article71792126.ece",
+  "ts": 1796747991,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.761
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "A New Push for Construction Equipment Manufacturing - www.pib.gov.in",
+  "text": "A New Push for Construction Equipment Manufacturing www.pib.gov.in",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55Wl9yYzRTQ2dkVEFtUFhWYnVobExhM2xpM25oS3FuSVlGNjlpMVBoZW5XcTdmRF9GV3dCdVQwZUJoUVVjdXNDckVHTllfdVo2M3M3blkwTXBDWlhHMVcwcnRsOUpGdVY4?oc=5",
+  "ts": 1796789700,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.747
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "RBI proposes uniform loan interest rate disclosure norms for banks and other regulated entities",
+  "text": "The RBI wants banks to publish the current minimum and maximum interest rate linked with all loan products as well as the maximum average percentage rate if available. Besides, lenders would need to publish the minimum, maximum and weighted average rate for the preceding quarter.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-proposes-uniform-loan-interest-rate-disclosure-norms-for-banks-and-other-regulated-entities/articleshow/136565096.cms",
+  "ts": 1796740576,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.692
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s agtech sector needs to move beyond farmer reach to deliver impact",
+  "text": "Aggregation through farmer collectives, involvement of large agribusiness companies as anchor enterprise and strengthening of digital public infrastructure are critical to scale up agritech businesses",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-agtech-sector-needs-to-move-beyond-farmer-reach-to-deliver-impact/article71791917.ece",
+  "ts": 1796739795,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.685
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "RBI's New Loan Rules: Banks may soon have to reveal how your interest rate is calculated, what makes it change & how frequently it is reset",
+  "text": "The Reserve Bank of India has proposed new rules requiring banks to clearly disclose fixed and floating loan interest rates in sanction letters and other key borrower documents. Banks will also have to display loan interest rate details on their websites, mobile apps and digital lending platforms. The proposed norms are expected to take effect from April 1, 2027, with public comments invited until December 29.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-new-loan-rules-banks-may-soon-have-to-reveal-how-your-interest-rate-is-calculated-what-makes-it-change-how-frequently-it-is-reset/articleshow/136564183.cms",
+  "ts": 1796739577,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.683
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Govt cuts diesel by Rs4 per litre, keeps petrol unchanged for Dec 9 - The Express Tribune",
+  "text": "Govt cuts diesel by Rs4 per litre, keeps petrol unchanged for Dec 9 The Express Tribune",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3lHZ1FfX19iS3JWSWg5eWlHU0lISHd5TmpoN0ZXZnY0enAwSG40NXF4c1ZxbTFjajNnSTRtcWtpTnBHZDY2SGVkdnU2QVhNUjRMVWg2eHhsQ21ScjhOemRiRnpTajBxTjV0N1RpaE1aUlFjLUEzX3p2NURuVzNQVDJabG1yaWZwMU1xRkN4UklaSG54OU16dGdBVTBJYklOZFNCU0V30gGuAUFVX3lxTE92S1AxR05kMkx1REw0R1NDUFd4Rjg3UGo1bEVBMDBQM2ZTQWhCeDBLV2pNVkZfWlJ2MFY3SGRUTlJoWThaWjhvVzhpZ1pVT3ZDWXdEeEMybnlsMFh1N3dMdGtaSnBkcW1qcGpfYWZ0X2dRUzJjbVJZMVZxRjJ2QU1wZFRkWkJmdzNjSVJTNWlxVmczeERsTzVtYWhkalJ6MWFqaGF1d0FGWU5qREFkUQ?oc=5",
+  "ts": 1796751173,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.39
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "PM E-DRIVE Scheme - pib.gov.in",
+  "text": "PM E-DRIVE Scheme pib.gov.in",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMVVhEUGV5emQ5aWR3MGNfcXhybDFsMl9yQ1Y4OGlEVG1pN0hPdnBQX1dlZnEtV2JMY2M3MVhhQ0dMdVM2VkZQRnplTGNVdllidmNERW90bzB5YWpGTU1QRE9meHk?oc=5",
+  "ts": 1796742774,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.313
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "South Indian Bank and Federal Bank raise deposit rates as RBI hikes repo - BusinessLine",
+  "text": "South Indian Bank and Federal Bank raise deposit rates as RBI hikes repo BusinessLine",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYjNfTkl0QUhZcVZJNkltWVhKVURaUEx2OWpWMTd4VHBRMnkxdXNuZWVOWlFwaW13dVA1U1ZYeWRJdUNMc1hsSlpUTHNDNTVxallPSWxJYmtsRzhLSndFUXE4NFgtNDhfTk9LS1hCWjQyLVdId2Mxb3hGbXBJU1JDbmgzV19jWnI1UTFuUS1ad2Iwc25VU0EtU001UmpUTEYxOU4wSGlzT0tzOWEzYlhLOUlKZnZ0MkRlYTNkMEdJSWMyWFJVLVdSUkdKeG9KN2R5N0hwNWVhMW1Malp0dWo1R9IB5wFBVV95cUxQSlRQOUVVRnhPWEJhWFNtNzU3bHh6bjVoNG81dS1namVjUzJMejlNTDZsVEZoRTVOWTUtV2loSXVlZzIydmlfcHNNZU55VlRyMFlhWDBtb2pEc3gtTjlKX29EbTV5a2Z6MVBfbWc4WlppZzhNSlEzOGFEby1jenQ1ZUlrdnZscHZMRHp3M1JUSVZoeHVLSDNrTDI0S3F5enIya0tFcERmVi14ZkRkZEt2d19hNmNtYUV6blVLb2cxdzJhOF9EemxLSGFWc3pLZFoxWHBVVFNLRFRFVEVadHpzMHRKTndCOU0?oc=5",
+  "ts": 1796742129,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.307
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "IRDAI may review insurers' investment rules, consider gold ETFs and commodity derivatives to boost returns - Livemint",
+  "text": "IRDAI may review insurers' investment rules, consider gold ETFs and commodity derivatives to boost returns Livemint",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ2pmeFBTUVNUR1BITklQbXRCQklyektUV3FacEtlSUxqeHN4cHZidWs4aEFhdDJ3eVQ3NFNiNlQ4RUtLNTZFYzlDQjVGUDlZSW1wYUVVOEtEVVpPUHdON1N0QlNidFdqZEpDUFpNMkhBUnEwTG9Mb1lIa0E2bTByaVhTeUhlbE1XT3JtY2hMaWMwSzhoaWtRZklQTkprZ2xjZFp4WWRraTRMdGhTWk1SekJZU19PZ2YyVEFuaTlNdDdRYjRvTkx0N2tWMy05V3ZUTmJ0bGF3RGZQTFNaZGdCdDVQb0VzZ2hpbTlEOS1KbVRBR2Z2SzhYZ1dvZGZPZnlnTVHSAYcCQVVfeXFMT3o2T0ZQRWZLMmwwLVh5bTF4OXU5ZWVTaGJ6eXdQVzdLNTZiQUgwNEhFT0ZreEFRcllnS3RjdDZQX0NCLVJRNFQ3OWc3U0tYb0hadjJFU01meHFVSXRrSjA4SmNLc1hHM3BTY2pTNlpnWl9aYy1QTmZORmlzTkRfZjQtSXVFdkszeXhXbDYyUHdWZndpblRfc2dTQk5KUmtaSUxHRVhDNm5ERV9wc3Nualpad2N6enRrdlZUbXNTdDVLanlzbzJkdG9hV0dLWW5BUmtiTXU1VFJGSkQyelRGX3VhQjA1bTZiYW1sX3FXNmF0OVBqY18zSEtzMDBrVUpnTnRIa2tjdHM?oc=5",
+  "ts": 1796741357,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.3
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Reserve Money and Money Supply for the fortnight ended on November 30, 2026",
+  "text": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on November 30, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1679",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64157",
+  "ts": 1796817145,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
+  "text": "The Reserve Bank of India (RBI), through a press release dated May 25, 2026 , announced the constitution of the Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) Committee to assess the opportunities and risks arising from Quantum Technology for the financial sector and to recommend a roadmap for quantum readiness. 2. The Q-SAFE Committee, after extensive deliberations with diverse stakeholders, has submitted its report and the same is being placed on the RBI website for public feedback. 3. The Q-SAFE report presents the SETU framework acting as a bridge to guide the financial sector’s transition towards the quantum era. The SETU framework is founded on four guiding principles comprising eight pillars and supported by twenty-one recommendations. The recommendations translate the Committee's assessment into a set of institutional, technical, policy and ecosystem-level measures. The report envisions a financial ecosystem that embraces technological innovation and its benefits while preserving trust, strengthening resilience, and mitigating emerging risks. 4. Members of the public can submit their feedback on the report by December 22, 2026, through email . (Brij Raj) Chief General Manager Press Release: 2026-2027/1676",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+  "ts": 1796817145,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Despite lower crops output, India’s agri-GVA set to grow at 1.2% in FY27: ICRA",
+  "text": "Livestock, forestry and fisheries are expected to cushion the impact of declining crop production",
+  "url": "https://www.thehindubusinessline.com/economy/despite-lower-crops-output-indias-agri-gva-set-to-grow-at-12-in-fy27-icra/article71795124.ece",
+  "ts": 1796815465,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.186
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India targets $10 billion in spice exports by 2030",
+  "text": "Spices Board Secretary MS Manivannan said value addition will be the key differentiator in achieving this export milestone over the next 4 years",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/india-targets-10-billion-in-spice-exports-by-2030/article71794980.ece",
+  "ts": 1796814018,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 3.172
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India Inc’s next hurdle is finding places to invest, not raising funds: S&P",
+  "text": "Unlike previous investment cycles, growth is increasingly being funded through internal cash-flow generation, with the exception of the infrastructure sector",
+  "url": "https://www.thehindubusinessline.com/markets/india-incs-next-hurdle-is-finding-places-to-invest-not-raising-funds-sp/article71794605.ece",
+  "ts": 1796812030,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.154
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "ADB raises India’s growth forecast by 10 bps to 7.1% for FY27",
+  "text": "Strong domestic demand and robust export growth the key growth drivers: ADB",
+  "url": "https://www.thehindubusinessline.com/economy/adb-raises-indias-growth-forecast-by-10-bps-to-71-for-fy27/article71794766.ece",
+  "ts": 1796808682,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 3.123
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Asia Pacific to outpace global growth in 2027 as AI spending lifts output, Mastercard says",
+  "text": "The report, published December 8, forecasts global real GDP growth of 3.5% in 2027, up from 3.2% in 2026",
+  "url": "https://www.thehindubusinessline.com/economy/asia-pacific-to-outpace-global-growth-in-2027-as-ai-spending-lifts-output-mastercard-says/article71794606.ece",
+  "ts": 1796808172,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.118
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Indian shoppers lead Asia Pacific in embracing AI, but few trust it to pay",
+  "text": "Just 20% of respondents in India would allow an AI shopping agent to pay without approval, compared with 5% in Australia and 4% in Japan",
+  "url": "https://www.thehindubusinessline.com/economy/indian-shoppers-lead-asia-pacific-in-embracing-ai-but-few-trust-it-to-pay/article71794565.ece",
+  "ts": 1796806492,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.103
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Banks are raising deposit rates. Can you still beat inflation? - The Indian Express",
+  "text": "Banks are raising deposit rates. Can you still beat inflation? The Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeWZWdndSWFZCNUFBYzZIVUxwUkVGaS1vaWJBSmpxZmRwTFZNS1hmR0hqRk95ZEFwcTI1TFRCcGNIZHJSWFhMb3oxRDQ3dlAwR2NOZmNZLXpSM1NyM1dZcVB0Y3h5ak9DWlZHUXRtOTFUT1ZXS2pXdjZlWDF2bmE0Z1I0ek9zaGlhT1VqNGxRNVRKQ3BLOERhbm0xODhlWWRNRUZyOWVycWpmcW9obkQwRVpzMmUxUERMcTFMQUtYUFlhRHdqcGpMX3JBTDNheThuWFlz0gHaAUFVX3lxTE5SQ2o3amdZUW1rNTV4Rm1xUE9ITldBRi1PeGxmcVNfZG03clhsNFB1a053N3Ytdjd0Z1FIOE1iZlMyM280TkFBSGI2MXBkbDhycVZZaUNjTzlsTkJoSjhyU0lxd1dPX3BROG1ia1NQdldUX0gwX0VWVDdSaFhHZTBXbG4weWU5TFZUdGZwTk1VcUo5X29aZHpPZkQxbW1lSzFqUFZBX29PN0ZaOG02UkYtdmpOTlRwZnV5eUtiNzE3Nk9FN2xscjVKampkd1JQYTJjR2w4MlJsUFNB?oc=5",
+  "ts": 1796815406,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.985
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Retail inflation likely to rise to 6.3% in November, remain above RBI’s tolerance limit - Moneycontrol.com",
+  "text": "Retail inflation likely to rise to 6.3% in November, remain above RBI’s tolerance limit Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNDJxOVM1U2x3NDRzc0lHT2hkMWNCVndwRXQxVTMxSTAtU1VZNkZlWGN4UkxiSkp4NXp4Sm9NenlSV3hMX05TclFMWExlbm43YUNRVk9hZUZKdDg2VHFGNGljejRvdEw1S0xsOWpIMGc1V3pSRTAteUQzWDNJYURpc3VTQ18xSmNPM2ViOUFWaGMtSFdNVWhncnYtbURjM1NIWXBhN0tCQmNJTk1EdmRzcmF0b1F1Q21PaU9TZ3FpWkNvQlRGSDYxcmVQTzhlcXo4V3A2M1ZmWk9waUg0cl9abkl1VEQ1YXg1WWl0QmROUmhka2tmN0pmYXA3NjU?oc=5",
+  "ts": 1796815365,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fmcg & retail"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.985
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "India-US trade deal: What's left to settle, and why the Section 301 probe matters - India Weekly",
+  "text": "India-US trade deal: What's left to settle, and why the Section 301 probe matters India Weekly",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNTRSVnFmWWhIZlhOMEVBb1FfN1NESlZIOGQxaFo1eHpjSzVTQTQ3WS1VZDQ5Y0w2dHJQd3pqOFQzbHBQTGI2ckt4RzJGLV85WFFwb3RuY0ZNMURDQ2dFdVMydmREWlJRTkE3akRscE40MGF6TktSQW4xU2w1ZVF2MWxwYw?oc=5",
+  "ts": 1796814961,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "headwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.981
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Centre approves Rs 20,000 crore initial outlay for Northeast development schemes, additional Rs 10,000 crore possible - ANI News",
+  "text": "Centre approves Rs 20,000 crore initial outlay for Northeast development schemes, additional Rs 10,000 crore possible ANI News",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbTFFZENpV3E1R3plZHdFc1RsVjBVRy1PdWRxMzE4bWVjdW9aVkNyTG5uSFdLVnY0Y25kdThrMWpwelU3Z1ZLbXhfSnRibDVRYnZXVXM2V2pkVmhMWmdiaVNfVG5oU0Y3NW9BcjZxZV9ZUlpuVUMyS0hWcUpPMUlBQUI5d1ZxRDVtOVNhXzFsTXlNTV9ucktQX2phVDRNbjMtRGt1U3NBODJmSHpaa0R4YXRhNjNKWm1UZFpEOEp1LXNBOXJJZTZrOHlxMEVLTlJNYlJVZTZXMEZfTVFHamdCbklXM0hfRmt0elVtUncyQ2NqcW5yVlc2LVR30gGAAkFVX3lxTE9LSDVUTjBBeFd1bkFpelpIbWRXQ0dJMkxwb2NSWDlkckpmQ3VqZzdFRHI2UXVKN0lFd2V0MjVhc1F4U3JBVXJ4RW11YW9HVU1GTURGMlpCWmFiRk4yRHVzU2ZtaEphVUFtZ2o5aVhnS210WEpCMjJSQnBXbXhzTkpWMFpodHNzeDR0aFc1Y2hVLUdya29iYmM3QW1jVlFMZUN1SUw5aEpXTkllMG9Bc3lzYjIxN084Nlp6d2lLSGRUc1dGa0ZPT2ZIZ2EyVnRGWHgwdmEydEc2SUJ1NVVmU3hjMVowOUFLOGJFUXdTbkJYNVVKdGxycWxzem5XNzRVVnc?oc=5",
+  "ts": 1796814120,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.973
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Rs 8,872 crore for Sagarmala 2.0, new national heritage policy and railway expansion: Key Cabinet decisio - The Times of India",
+  "text": "Rs 8,872 crore for Sagarmala 2.0, new national heritage policy and railway expansion: Key Cabinet decisio The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNaFJsYWxZRG1ITWhSeDEzX2lJWVcyeXA1REZWZ1NkaHdWTVhmXzRPZUY4Qml1U2tUZVV3RXM2bER0Yll1Y1FYUzVOOXdJeTU1N0szcW9udHZSLUt5T1RlUmhnWjdzVXZFbnRUeHF3aUE5RFVyUDRGYmtqbmpkZUtLa3BaUFd2cGNoNmlSVVNxbTl2bUUtZXMtNmtkMlhLZ0hyY0dCR3JfcDBNbFdXVVdJYnJEYXlQNldwRkU0NnJ0M2lEYXF5d1VSLVlKWl9qMmxSdmtlVkFtX0NvV2lWbkk3ODU5dTR2eFY2cElwUVJON1ZQWWlPX04wQTRHYjB0QzRCcWN4UVRoT1VTZ1hBVkVKVmNyMVFPUzMwNFHSAZ8CQVVfeXFMTmtVUVY2cktVLTJwZ1RQVFpQWjBXZE9idjUwZnVhUG4zb1BqMWtkRjhubkNXVy1aZnNNY3BPdThfLVN6cXk1OTVxaGVhcnl3dWxyMVBHNXNPdzM3d1gtRkVkVUVTczR5SGl5M1d5NDNJVWpVTmhKb1EtQ0xtdW1iZXVCdm9CSUYyQWEtaktmUzhJTjVlV0pRZm1aazhzSlNlYm9YV0xkdDhXZUNZUHF6YnlmQ09Nby1QRG5jdWVQZHhXTU5jUEpneW9pMzFfZFpGY3FsczI5WExQUzdtSmJpVTIwUGJuTFBrclZ2Tnp1VHBKakwwdV9yVkNiME1UNUZKbzVkaUM2SV9IMGJOMzcwVWdwb2o1S1ZWNVBLX3A4Sjg?oc=5",
+  "ts": 1796813700,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.969
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "SpiceJet owes employees around ₹400 crore in unpaid salaries, PF and TDS",
+  "text": "Employees cite 21 months of pending TDS deposits and 14 months of PF contributions",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-owes-employees-around-rs-400-crore-in-unpaid-salaries-pf-and-tds/article71791742.ece",
+  "ts": 1796791688,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.966
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Rupee ends flat, forward premiums slip with focus turning to Fed decision - The Economic Times",
+  "text": "Rupee ends flat, forward premiums slip with focus turning to Fed decision The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTjlNamw1aUhCMHVZcEZiNlcxNE8wR014djlzM1YxY2c1U21HOHlNMHJCbzZjdmRtWnp0VVVSWFNLSEhCbU9yc3hwcVhDRlliWTV5ekU4cTdSQ3N3ckdRVUFpVXRJTEUxNE5zSDRzcWo0ZV9IdFJ0RkJ4ZDJ5eHZTX3NWU2trY0t6R0VKV2ZMaTJ4czVlbm9YdVNVbk5LWWFTQUpPYUdaOC16Sy12TmlBR0R2MTlWbEpZQ3FWTDBkUGR5YThqcXNaRDk5UWpkeHZuT2g5RjVIQ3lETFBZNG1QRE14Z3p4TDBQM1hrMGZLa3JFZ9IB6wFBVV95cUxQRmc2WEJLVDA4c3VMY1poc2FnWFBPeXV3RDJub2d4ZTFUT3FqZzhBbEdTaDl5VXFZS0M0R3FYOWVMU0VVQ1Z5QmZaX2w0OW4xQkYwZUFuWWJnLUY1QnNkN2xPTU0tSjVsSkhLNkxidTY2SDZ6M0NQLVRacGJqaTdKUWtxaHp6QVluVHlGTjZFZEp4RnE0dnlXNHVSNWR2QkJacDMtMjYtRlJKN1YzSzBCR0Q0VENkTTl5aC1EVE4wRTNham1aRkJ0MTEyWXFCVU1Nc0hzS2h6S3dIb3RHTlRleGRzZ0trYUE4V0tj?oc=5",
+  "ts": 1796812446,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.958
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+  "text": "Debt rose more than $16 trillion ‌year to date through September, led by borrowing in China and the United States",
+  "url": "https://www.thehindubusinessline.com/news/world/global-debt-hits-record-372-trillion-as-ai-sovereigns-compete-for-cash/article71794013.ece",
+  "ts": 1796788635,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.937
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "From periods to diapers for parents: Niine targets Rs 1,000 crore revenue, plans Rs 200 crore fundraise - ET Retail",
+  "text": "From periods to diapers for parents: Niine targets Rs 1,000 crore revenue, plans Rs 200 crore fundraise ET Retail",
+  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPcnZ1Y3dIQzdEZzRkOXMxUVI0clFKNl80V0ZNdDBNUThKMjJXRUtKSllMM0dTZjgxMlRVOVJvZHZMTHBNa0l0WU0wYTlZZ3c4clJpRktzMzFHQkNRMjNBblhoRHhwa1pwT2xRZjl1dC1haWxwN1ZOY1dGRGJhc05ReGVQVUkzcHVJaDByUEVHTUh1enVCT1VqQVdsc1NtR2tNOWlyRVFna0ZwRUVvMFdoNzd1UFRqVXNyOTE5OWNzcTAtRTN4TkY5X1JJa1NLOUpsLW1zellyY0lqT0d0QXdJQlY4LWxkQnRGQ05sR2ZRMFZZeXplbEtQaEN5MGYzbHM2WE0xeWVNRkJ0eFAxbWR4YmJqa2rSAZoCQVVfeXFMTjNaS19DQXl5dmFGTTNSSTZ6U3BRbTZvUnN6Wi04Mjd4UjREb0dud2kxTklJN1p3QU1JN0tESXBORkViN2NyTl9rdWZfWmNhU2pqQlozamNjV1Q5d1lmcGFndXMzbG5NQ2VBdVVrbktIT3dRRDREd18wV3hlR1pLV0hEeVRQMmdjWDI1V3FRaENiRzk5Q1VlZXRoeF9mU2RseXlTY05VU1R0ZUIxX0hwNEtjSmwzZkFlRGRZZFRENk4zRDRvRDB4YmRyS2ZPSzkzVjJxTEQwcmx5aWxQMU9uTm9Edmx1X3R3b3JHQWsxb25YVFJYYlc3OVYwcjI5RkU3WnlVSWxTR3hvSmVYSVJNdFVhRmZqNnNOSGRB?oc=5",
+  "ts": 1796809356,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fmcg & retail"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.929
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "India likely to conclude trade deal negotiations with US soon: Is New Delhi seeking a discounted tariff? | What we know",
+  "text": "Foreign Secretary Vikram Misri says India and the US are working to conclude trade negotiations in the coming days. A proposed 17% tariff rate could give Indian exporters an edge over Asian rivals, but key issues remain unresolved.",
+  "url": "https://www.livemint.com/economy/india-likely-to-conclude-trade-deal-negotiations-with-us-soon-is-new-delhi-seeking-a-discounted-tariff-what-we-know-11796786856726.html",
+  "ts": 1796787744,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.929
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Cabinet Approves Sagarmala 2.0 With Rs 8,872-Crore Outlay For 10 Years - NDTV Profit",
+  "text": "Cabinet Approves Sagarmala 2.0 With Rs 8,872-Crore Outlay For 10 Years NDTV Profit",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkN4VV9XMkN4aTJMcjRlY1lXdDdTNVpmQ0FUYzlSM0hKQVlkQ1JPaVl6SW95SU90MXNSQ0Y3dkxXX1JsUFc3ZFpjdGZMX1NTaUs2TVUzM3VBX1JyYmczRHdwLVJqbmlabnVlZ1czNHdUekthaU9jR0ZmeEdBVEpqV1RldE9aZ1J3TjI4Z3hOblRsR3VKN0dXTlQ3eTJqTGRfVmhVZzJLcjBJNy1IbWs5TkluWDJxZnVjY0pkS0VSWTBqNlhyZTc40gHPAUFVX3lxTE1TLXRpdGt5SkhJbXplMk9yOWJwOTBPbFplLWlqWkw3REczNDBkRW1SLUk5ZmhXUnBQSjB3Y0VtXzlHcktYamU2T3hBRWR0WG9ILU5NQTVkUENQTVdybkhaUnVmeWhvYnp2TTVQRFZmTVAtQWI0TmF1cGhPOE0yZTVZUFAwMlMtdlBlOVVlZmJKN1FDMnFMa09oVjVSUUtUS2x0UmlWR0ZEV3FKYTRaNmdJdG9LMjJVQUNTZ1N3N2lrTjhYVE9hSDBSa21mY3l2QQ?oc=5",
+  "ts": 1796807800,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.915
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Aatmanirbhar Bharat: MoD inks Rs 650 crore contract with HAL for procurement, installation & integration of upgraded Electro Optical Infra-Red system on 32 ICG Dornier aircraft - www.pib.gov.in",
+  "text": "Aatmanirbhar Bharat: MoD inks Rs 650 crore contract with HAL for procurement, installation & integration of upgraded Electro Optical Infra-Red system on 32 ICG Dornier aircraft www.pib.gov.in",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TMHhGLUNab3doRFNtaXB4UE5nQW1zQ1JHNFBxaTYwR0Z1QWhob3lPX3ZUR3RlcjJNY1hxcFZ2Ynd2Qnllal9FMjVfVUhjbjAtNlNtd05uWjBRblJFdFRrWlJSTWowR3ZFclZv?oc=5",
+  "ts": 1796806500,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.903
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 100.369 — -4.54% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796817010,
+  "engagement": 454,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 10.54
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 151 µg/m³ (3 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796817010,
+  "engagement": 3,
+  "label": "3 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 8
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Patna — PM2.5 daily mean up to 132 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1796817010,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 92.54 — -1.48% in 30 days (rupee stronger)",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1796817010,
+  "engagement": 148,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "neutral",
+  "sectors": [],
+  "pain": [],
+  "score": 2.48
+ }
+]
