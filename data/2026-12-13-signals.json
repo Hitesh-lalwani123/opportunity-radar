@@ -1,0 +1,1443 @@
+[
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: Husband Discovers Secret Side Hustle",
+  "text": "Who would pay for her??????",
+  "url": "https://www.youtube.com/watch?v=Dxbb3N_Zhi4&lc=UgywbrzZWCyimL_4bAV4AaABAg",
+  "ts": 1797108872,
+  "engagement": 73,
+  "label": "70 likes",
+  "pain": [
+   "would pay for"
+  ],
+  "score": 8.552
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling — margins surge from 20% to 60% amid 14-quarter shortage - Tom's Hardware",
+  "text": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling — margins surge from 20% to 60% amid 14-quarter shortage Tom's Hardware",
+  "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOT0xya3pWOTBvQ0RLa2xkdjhiWjhXRGtZMWRDdFJfTnN1SklyTWJ5OWN2clNIVXBQTlk2SDAzeFFSbXQzQk9INVlKekZOZWpucXhaOFlIWVRVLVFsVDA1ZXd2UGE0cEFILXphakF2Nmt6RU1VQTFVaThrLU9QU1pIQW5wMHZhTWdzckJrTzVyQVRxUnp6dGNNcHBHYjMtaVNmaWJGdTNza1ljeExMOXlBNWNDWGtkRnhSanVDSlZtWWlkZTBhYWp6RGZCanMzRkxFTDlFQllfYzU1Q3FuR2tpRl8ycHdoYlBUX1ZLNGRSNkFFQTRsc2V3RmVLbER6akpFTEFXeTJxQWhMTlVBc3RIMElrSjJtTnl5cGJ3ZEpkTmlZOEV0dDdxSlh6b2FrQU9NbFhiX3lJckdyXzJPcmo5TlJyd2pUQXZVNFB1TnZ0UVdCOEp3NVBmVjNn?oc=5",
+  "ts": 1797102300,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage",
+   "sold out"
+  ],
+  "score": 8.378
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: 32, Freelance, and Barely Leaving the House | Life in Japan 🇯🇵",
+  "text": "Konnichiwa, Kana-san! 👋🏻 As always, you drop amazing sceneries. I love how everything is so well put together with Japanese constructions and the attention to details. About the prices, the pandemics hit us so hard. Everything became worse. I don't know if I mentioned before but I'm from Brazil. Our wages are much lower but even so I still thought Japan was affordable. The prices for a meal or visiting a cafe were about what I'd pay back home, so it was incredible. All the goods and services were high quality. On my way back I had a quick trip in Paris and there I really felt the weight of the currency. A visit on the Eiffel Tower was about 36€ and a bottle of water near it 7€ 😭",
+  "url": "https://www.youtube.com/watch?v=z4ROKPm5Y_0&lc=Ugw15mTKWtc9Knwes314AaABAg",
+  "ts": 1797121310,
+  "engagement": 4,
+  "label": "1 likes",
+  "pain": [
+   "i'd pay"
+  ],
+  "score": 6.092
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Hiveit – Self-hosted product analytics (Docker, pg and ClickHouse)",
+  "text": "Hello everyone! I started building Hiveit because I was frustrated with analytics data from my apps not being reported correctly when third-party analytics services were blocked by system-level DNS filtering. So I built Hiveit: self-hosted product analytics that you can integrate with just one line in your backend. It runs like any other service in your backend infrastructure. You choose where to deploy it, as long as it's accessible from your backend network. For setup instructions, check out the [Quick Start Guide]( https://hive-it.netlify.app/quick-start/ ). I'm looking for honest feedback, suggestions, and ideas on how to improve Hiveit further. I'd love to hear what you think!",
+  "url": "https://news.ycombinator.com/item?id=50873946",
+  "ts": 1797150337,
+  "engagement": 2,
+  "label": "2 pts · 0 comments",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 5.968
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Padluv – Sound Desensitization for Pets",
+  "text": "Last year I was driving cross country with my dog. In hotels he would wake me up barking every hour from people moving around outside. I tried covering it up with white noise, music etc. But nothing worked. By the third night I was at my wits end. At 2:00 a.m. after ruminating in my stupor, I thought, what if I played the same sounds that were triggering him but at a slightly higher pace than the real life ones. I wrote up a quick python script and some random sound effects and passed out. I slept 10 hours with no interruptions. Talk about an aha moment. After getting a second dog with severe thunderstorm and firework phobia. I tried using some popular YouTube videos that were supposed to desensitize dogs. But the problem I found was that they would just play a bunch of sounds back to back. And eventually dogs just get used to it and understand it to be the TV instead of actually learning anything. So I decided to make something legit. The core idea was to create a realistic sonic simulation of a hotel, thunderstorm, airplane etc. In order to do that I made sounds arrive following a poisson distribution. Then I just split up the constituent categories of sounds and assign them their respective rates of arrival. Ie for a city street soundscape, more cars honking than garbage trucks. I also made it so that we could spawn sounds to be virtually further or closer away and also with some simple filters make them sound like they're coming from a different room or behind a wall. Adding up all the randomization, instead of a totally fixed, memorizable track, we can stretch even a relatively small catalogue of sfx to a huge permutation of sounds. The randomization also means that the animal cannot get used to it as a simple recording allowing for true desensitization [1] Scientists have shown that learning hinges on surprise. [2] For now just to get something out there I've built it for the web but I've encountered a lot of issues with web audio. And inconsistencies between browsers. For absolute control especially with different tracks superimposing on top of each other it would have been better as a native mobile app. But it works good enough for chromium browsers and Safari as far as I could tell. Right now I have a lot of the most common situations covered. Ie thunderstorms, fireworks, loud cities, puppy socialization. But each animal is unique and I'm constantly building out new soundscapes. For my own dogs it's worked like a charm. My dog no longer bolts at the sound of fireworks or hides from thunder. We're under 3 weeks away from New Year's Eve. If anyone else has dogs with firework phobia here's a direct link to start getting them ready. It's totally free early access. https://padluv.com/s/heavy-fireworks-7ha Just always remember to keep it under threshold and start at low volume. Also for the big day of fireworks, I have a masking playlist. I took some research that was published investigating what low frequencies in fireworks cause dogs the most fear, [3] and created a brown noise mask targeting those frequencies. Then paired it with some classical music which a different study showed can help with stress. [4] The effects were not as clear-cut I'll be honest and reggae was shown to also work, [5] but I'm a big fan of piano so ¯\\_(ツ)_/¯ https://padluv.com/s/classical-fireworks-mask-ddg There's a lot of rough edges right now. The ux needs a lot of work. If there is a sound that you can't find for your pet let me know and I'll add it [1] Rowe & Craske (1998), Behaviour Research and Therapy 36:719 [2] Rescorla & Wagner (1972), Classical Conditioning II [3] Dogs Trust & University of Salford (2023), Fireworks Noise and Dog Behaviour [4] Bowman et al. (2015), Physiology & Behavior 143:70 [5] Bowman et al. (2017), Physiology & Behavior 171:207",
+  "url": "https://news.ycombinator.com/item?id=50870160",
+  "ts": 1797112762,
+  "engagement": 2,
+  "label": "2 pts · 0 comments",
+  "pain": [
+   "can't find"
+  ],
+  "score": 5.62
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Gas supply cut to Iran's largest shopping mall amid shortages - The Bangladesh Today",
+  "text": "Gas supply cut to Iran's largest shopping mall amid shortages The Bangladesh Today",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZ0lFRjVUR1NSZWs0WFNOZVloQzJoWERnV0hkTDBEdG0tZE9kUUhxQ1NvT21udXM2Mm52emxjLXlEMHN2cUkxYkltQzJESEpSRWJhLXBRVHdlRUpQUzVUWU1NSzlLRTA5QV9NbGJR?oc=5",
+  "ts": 1797166865,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.976
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Starbucks customers complained for years — now the chain is finally listening - Yahoo Finance",
+  "text": "Starbucks customers complained for years — now the chain is finally listening Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSW5pT3JCZjRGYVJpd1Q2VHl0TW5WSFlrdWRlX3c2Yy1WeGpWX1FXM3dMY0c2ZHdVaU9qOVlWTHlfNEx6a29NcDY4LVVoZWczbTZvMHZsQ0lUeFFoYThzQkFhVFFZc2hXeGxzd29wQ2dpc3gwdXlsRGdpbURibVM1czFTQjRfT05lb1NvUF82YVZDaURKbkxib3hwWklab3hWTjVFT2JmMGRmcDNn?oc=5",
+  "ts": 1797159706,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "customers complain"
+  ],
+  "score": 4.91
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Airtel, MTN, Glo complaints: what NCC's data shows - TheRadar",
+  "text": "Airtel, MTN, Glo complaints: what NCC's data shows TheRadar",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVYxVWszN09WY3hNS0dmR3VZVzE0VVVSRkE5Sy0xd3Jhdnk1SEVmeDY3NWh2aTJlLThVWkd6cUFXc0doZzRFMHBEeHRFR0lhSkV3S184RmNuT1RYRTh4emlwQUFIeGVzVExrM05ZVTdQbVJZZnFST29nVUk5LTF3b2ZLYk16OXFjSk02UFBvZC1SNEk1QWttVGpJUlNaWmVIbDNJTXJSMzY?oc=5",
+  "ts": 1797157751,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.892
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Dried chilli prices surge by Rs. 1,513 per kilo in two months amid supply shortage - Hiru News",
+  "text": "Dried chilli prices surge by Rs. 1,513 per kilo in two months amid supply shortage Hiru News",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTNUSG1WekJtdTRLaEFfTGE5bE5qanZmMUJ1TTBCbmRSYVl1ZDZUQVBkZXB2ay1odGo0VFlSWVc5aU84eHNLekFpRlpsbEJtN0xRenVKLUJpbWswSmMxa0pncERpajNJZ3dVcTVOcHdDSjJvXzAyU3FuOWZtOG96ZTE5MXNWaHJQSHJKMi1hd2ZHODB4RDJOcW9pV0VibXlwNE02dnpQNmdHclUtTlZ3?oc=5",
+  "ts": 1797139018,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.718
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Guinness Ghana retrieves Malta Guinness batch after consumer complaints - CediRates",
+  "text": "Guinness Ghana retrieves Malta Guinness batch after consumer complaints CediRates",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM18zZ09uR0ttazZvcmxDX085Y1JEVTZBekxuWEJJVlNIOUY1UHFsTFNBNHNPM1RxSzVfeDFQNkg3cVFhQ0xWNWVRYTJRMFo1OFMwcnJrSG5ha19tNERaamdoQlRqUlhVZEtORHFYd0NuRy1NQ19wU2o5OGt3d2Rma2NSampVSjZzWEl0STNkMFA3cnlBeGN1dXpQaHNQcVNIaXNDN21ISmxUVEhENGxsWjJ3?oc=5",
+  "ts": 1797132282,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.656
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Labor shortage at the end of the year. - Vietnam.vn",
+  "text": "Labor shortage at the end of the year. Vietnam.vn",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxLVRUWkktTTVKQk16RVQ2NEhBRHVHRjRMeER3dk1JWEtjd1doTnlnaWJuOEk3OWJQalU5T1lyUGo4VGFtcTNydUlHSG1oWXR6M3hWNjlQX3I4NzJSNG5DWGZB?oc=5",
+  "ts": 1797131580,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.65
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Complaints against Booking.com are on the rise - CityNews Toronto",
+  "text": "Complaints against Booking.com are on the rise CityNews Toronto",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOTBfYXM5VzZITDdIYVlpNkdnR1VjaVZzNS13N2Rrdy0wdDBOS0oxMTVZTXltN2N4d21Sb2prQnRDXzFuNm9ybzdVdDdqN2l2OElOdnpZUzRzMDhjQ0NBYWY4VTZzT1lWQzcxV0VvazlVOXRPLWEtV2FQZHp1QWZ0eTNZZGdHcVJjUDhtdWpPLWdsa3hUQmxaaGdneXRlVzQ4cmdOZTVsUnI2TTFXTjMwN0dkM2hOV1BhNGc?oc=5",
+  "ts": 1797112260,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.471
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Regulator says consumers can be confident as home battery complaints less than 1 pct of installs - Renew Economy",
+  "text": "Regulator says consumers can be confident as home battery complaints less than 1 pct of installs Renew Economy",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUzhGVmFWYmdtMXE5R2ZmdzdjVFRmUXR6ajJTS296MUVFRWdiWDdvTEdkbnl5ZldlRUlZQjROUkxXbE9mbzEyNm84WFdyZ1VYeHpKelFKUnlCcldsLXJCeWJzMTVIaEExZXBJODQ1ZWZZa05yd3BiM3dDTUIzYW02RTM4VjFfUFROTExobDBXS3h3Ti1wX0FIUGQzQU1wYldpRW9lN21FM1ZCeWhuaFhuTXBLMkNnbGZ3MkkyVEtsRi1hTknSAcgBQVVfeXFMTjVPT2FPZVMxTTVGMzRxXzUyYkh5NGlpYW9OTWR6d0ZocmttQldPWTFHdDdpNE5kVXN2UUh4OU5LQkx4dTVmcmZJcHJHVVFpdEljS0kwa1dmZ0xOTFVBZ1FuSDE0NFpySTdWVHVkZXhleUNsS2RjRGMwRFl0bmZkSVlDYjRzZkFudFY2WEpQYTQxVHdoNk9MVklwdHpfbGcyZjU1WHp5MkJEdTZXTlAySF9LRTBxTmw3STB0akQ0b2w1c0x4MGh2ai0?oc=5",
+  "ts": 1797109200,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.442
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Guinness Ghana pulls a batch of canned Malta Guinness after complaints about its taste and colour - 3News",
+  "text": "Guinness Ghana pulls a batch of canned Malta Guinness after complaints about its taste and colour 3News",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfLTM1X01sOHJEWjl0c1lDVU1xYmpOYmk4M0hPblJGUUdRTnZIeXk4dUJGaEFjcnV0ZmNGd0tsOTM1dVpqU2d2THBDNjNuU2dld2pqUzVpRmFnWGgxX3NINS1TYUZrYzRa?oc=5",
+  "ts": 1797097881,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.338
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What are you optimistic about?",
+  "text": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)",
+  "url": "https://news.ycombinator.com/item?id=50872798",
+  "ts": 1797135407,
+  "engagement": 1436,
+  "label": "282 pts · 577 comments",
+  "pain": [],
+  "score": 8.263
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The abc conjecture [pdf]",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50867875",
+  "ts": 1797099074,
+  "engagement": 1654,
+  "label": "580 pts · 537 comments",
+  "pain": [],
+  "score": 8.074
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "I found re-used images in Alzheimer's papers",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50870018",
+  "ts": 1797111888,
+  "engagement": 1124,
+  "label": "588 pts · 268 comments",
+  "pain": [],
+  "score": 7.79
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What are your favorite niche books?",
+  "text": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is overlooked and extremely interesting.",
+  "url": "https://news.ycombinator.com/item?id=50865757",
+  "ts": 1797085154,
+  "engagement": 1383,
+  "label": "427 pts · 478 comments",
+  "pain": [],
+  "score": 7.758
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The extended Riemann hypothesis",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50870672",
+  "ts": 1797115726,
+  "engagement": 853,
+  "label": "407 pts · 223 comments",
+  "pain": [],
+  "score": 7.538
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Memory safe C and C++, checked at compile time",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50873078",
+  "ts": 1797139307,
+  "engagement": 470,
+  "label": "226 pts · 122 comments",
+  "pain": [],
+  "score": 7.136
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Cat Petting Simulator",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50869171",
+  "ts": 1797106767,
+  "engagement": 591,
+  "label": "361 pts · 115 comments",
+  "pain": [],
+  "score": 7.073
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Why JRR Tolkien never goes out of date",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50870982",
+  "ts": 1797117898,
+  "engagement": 492,
+  "label": "80 pts · 206 comments",
+  "pain": [],
+  "score": 6.986
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50867581",
+  "ts": 1797097367,
+  "engagement": 583,
+  "label": "363 pts · 110 comments",
+  "pain": [],
+  "score": 6.972
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Critical security update in Home Assistant 2026.12.2",
+  "text": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...",
+  "url": "https://news.ycombinator.com/item?id=50867211",
+  "ts": 1797095095,
+  "engagement": 579,
+  "label": "251 pts · 164 comments",
+  "pain": [],
+  "score": 6.944
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Installing PWA just became way easier",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50871407",
+  "ts": 1797121300,
+  "engagement": 434,
+  "label": "232 pts · 101 comments",
+  "pain": [],
+  "score": 6.887
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50867196",
+  "ts": 1797094970,
+  "engagement": 496,
+  "label": "352 pts · 72 comments",
+  "pain": [],
+  "score": 6.782
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Husband Discovers Secret Side Hustle",
+  "text": "*I CALL THE GUY SHE CHEATED ON HIM WITH* and I fully expose their situation, and it gets soooooooo messy, you won't belive it. Watch post show here: https://hamr.link/ytjoin *OR* download the brand new Hammer Elite App ➡ https://hammerelite.com/#join (discounted annual) 🥪 💰 Download Dollarwise - *NEW COOKBOOK* + Big Deals, New Features: https://hamr.link/dollarwise-youtube ======================",
+  "url": "https://www.youtube.com/watch?v=Dxbb3N_Zhi4",
+  "ts": 1797105604,
+  "engagement": 7405,
+  "label": "249,685 views · 217 comments",
+  "pain": [],
+  "score": 6.6
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "RScode: A VSCode Clone in Rust",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50872936",
+  "ts": 1797137100,
+  "engagement": 270,
+  "label": "110 pts · 80 comments",
+  "pain": [],
+  "score": 6.54
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Disappearing White Christmas",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50874752",
+  "ts": 1797158007,
+  "engagement": 178,
+  "label": "88 pts · 45 comments",
+  "pain": [],
+  "score": 6.301
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50872883",
+  "ts": 1797136495,
+  "engagement": 157,
+  "label": "131 pts · 13 comments",
+  "pain": [],
+  "score": 5.972
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Side hustle #skit #comedyskit #contentcreator #comedyshorts #comedy #kerja #work #memeshorts #fun",
+  "text": "Subscribe untuk skit komedi lainnya!!🤩🤩🤩 Social Media: Instagram @andienholic TikTok @andienholic #skit #comedyskit #contentcreator #comedyshorts #comedy",
+  "url": "https://www.youtube.com/watch?v=Te9IiZHzBZw",
+  "ts": 1797082482,
+  "engagement": 4017,
+  "label": "50,293 views · 31 comments",
+  "pain": [],
+  "score": 5.961
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "This Entrepreneur Turns a Bike Into a Moving Billboard #shorts #usabusiness #usa #businessidea",
+  "text": "This Entrepreneur Turns a Bike Into a Moving Billboard #shorts #usabusiness #usa #businessidea #WaterPrintingBike #AdvertisingBusiness #CreativeMarketing #MobileAdvertising #GuerrillaMarketing credit : @exploratorium This entrepreneur in the US created a unique water-printing advertising bike. Simply type a message, and the bike sprays it onto the ground as it moves. This creat",
+  "url": "https://www.youtube.com/watch?v=uvJ33iUIiz8",
+  "ts": 1797087606,
+  "engagement": 3339,
+  "label": "216,706 views · 26 comments",
+  "pain": [],
+  "score": 5.88
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50868134",
+  "ts": 1797100546,
+  "engagement": 195,
+  "label": "107 pts · 44 comments",
+  "pain": [],
+  "score": 5.864
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50869295",
+  "ts": 1797107619,
+  "engagement": 181,
+  "label": "129 pts · 26 comments",
+  "pain": [],
+  "score": 5.852
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Oxford Handbooks",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50873458",
+  "ts": 1797144887,
+  "engagement": 127,
+  "label": "57 pts · 35 comments",
+  "pain": [],
+  "score": 5.83
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: How unsafe are old devices?",
+  "text": "I read a news article that was quite sensationalist about \"the hackpocalypse\" urging us to throwaway our old routers and start hoarding toilet paper. But I made me wonder: my kids have hand me down android phones to play games on. I'm order to install things from the play store I had to log in to them under my own account. They don't browse the net, they really only play free games that chuck ads at them every other minute. Is there a security risk here, and how much of one?",
+  "url": "https://news.ycombinator.com/item?id=50869932",
+  "ts": 1797111401,
+  "engagement": 168,
+  "label": "52 pts · 58 comments",
+  "pain": [],
+  "score": 5.81
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)",
+  "text": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini) #SD131 Want to learn Artificial Intelligence and Generative AI from scratch? In this Complete AI Tools Masterclass in Hindi is designed to help you understand and practically use AI tools for everyday productivity, content creation, business automation, data analysis, and application development. In thi",
+  "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+  "ts": 1797078725,
+  "engagement": 3276,
+  "label": "74,454 views · 104 comments",
+  "pain": [],
+  "score": 5.785
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50871717",
+  "ts": 1797123809,
+  "engagement": 132,
+  "label": "104 pts · 14 comments",
+  "pain": [],
+  "score": 5.675
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50869674",
+  "ts": 1797109984,
+  "engagement": 146,
+  "label": "136 pts · 5 comments",
+  "pain": [],
+  "score": 5.651
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50875205",
+  "ts": 1797161443,
+  "engagement": 87,
+  "label": "39 pts · 24 comments",
+  "pain": [],
+  "score": 5.593
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "14 Days AI Challenge: Can I Really Earn ₹50,000 Using AI?",
+  "text": "Can you actually earn ₹50,000 in 14 days using AI? One of my friends managed to earn ₹25,000 through online platforms, so I thought, why not try it myself? I'm taking up this 14-day challenge and will share the entire journey, including the platforms I try, the work I get, and how much I actually earn. I’m Saumya, a remote Software Engineer with 5+ years of industry experience. In this video, I'",
+  "url": "https://www.youtube.com/watch?v=XFGGxO34Ka4",
+  "ts": 1797147031,
+  "engagement": 991,
+  "label": "13,900 views · 114 comments",
+  "pain": [],
+  "score": 5.587
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50875995",
+  "ts": 1797167405,
+  "engagement": 79,
+  "label": "65 pts · 7 comments",
+  "pain": [],
+  "score": 5.549
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The best AI tool for every job: Finding business ideas → ChatGPT Creating UGC ads → Higgsfield",
+  "text": "The best AI tool for every job right now. #AITools #AI #ChatGPT #Claude #Productivity #HiggsfieldPartner",
+  "url": "https://www.youtube.com/watch?v=PWPCC_Lrud0",
+  "ts": 1797134588,
+  "engagement": 1098,
+  "label": "18,857 views · 10 comments",
+  "pain": [],
+  "score": 5.543
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "\"One monkey sparked a business idea.\"☠️🔥 | Georgie & Mandy’s First Marriage | #Trending #Shorts",
+  "text": "🎬 Editor: @Bich Ngoc Tran 🛠️ Software Used: After Effects 2025 🎵 Track: ranther be 🎥 Series: Georgie & Mandy’s First Marriage ⚠️ Fair Use Disclaimer: This video contains copyrighted content, including images, video, and music owned by their respective creators. We do not claim ownership. This content is used under Section 107 of the Copyright Act 1976, which allows \"fair use\" for commentary, cr",
+  "url": "https://www.youtube.com/watch?v=6OlkFR7j1h4",
+  "ts": 1797070266,
+  "engagement": 2491,
+  "label": "59,624 views · 6 comments",
+  "pain": [],
+  "score": 5.516
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Making special gajar ka halwa😍 + Special announcement 📣",
+  "text": "franchise: hotboxfranchise.com instgram: @emminerrr business: murtazarafiq964@gmail.com",
+  "url": "https://www.youtube.com/watch?v=QjkQgSIy6qA",
+  "ts": 1797088812,
+  "engagement": 1662,
+  "label": "36,479 views · 65 comments",
+  "pain": [],
+  "score": 5.407
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The REAL Reason Google Isn't Monetizing AI Search Yet…",
+  "text": "Sign up for The Real Eisman Playbook Premium at http://www.steveeisman.com/ On this episode of The Real Eisman Playbook, Steve Eisman welcomes back Craig Moffett and Michael Nathanson of MoffettNathanson to explain why Netflix has hit a growth wall, why Skydance's combined Paramount and Warner Bros. is shadowed by its debt, and why Elon Musk's plan for a fourth U.S. mobile network faces steep phy",
+  "url": "https://www.youtube.com/watch?v=lDbPpTfzl88",
+  "ts": 1797109207,
+  "engagement": 1045,
+  "label": "55,183 views · 46 comments",
+  "pain": [],
+  "score": 5.274
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Kurt Cobain's Most Questionable Business Idea",
+  "text": "Even rock legends have their ridiculous moments. In this rare home video, Kurt Cobain jokingly advertises his mustache rides before Courtney Love comes up with an even more outrageous nickname for his mustache. A hilarious glimpse into their unfiltered sense of humor away from the spotlight. Disclaimer: This video is shared for entertainment and commentary purposes. All rights belong to their res",
+  "url": "https://www.youtube.com/watch?v=L9j30jpv70E",
+  "ts": 1797069622,
+  "engagement": 1680,
+  "label": "96,330 views · 12 comments",
+  "pain": [],
+  "score": 5.237
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Mandir Bahar ₹10 Token = ₹56,000/Month 🤯 #business #stixio #viral",
+  "text": "Mandir ke bahar chhoti prasad dukaan se Mohan pehle sirf ₹18,000 kamaata tha, par bina loan liye sirf 2 smart upgrades (₹10 Safe Phone-Chappal Token Stand aur ₹51 Ready Puja Thali) se aaj ₹56,000/month shuddh net profit kamaata hai — helper, CCTV, wastage aur mandir committee fee sab kaat kar! Agar aapko aisi real Indian small business stories, low investment business ideas aur smart dukaan upgra",
+  "url": "https://www.youtube.com/watch?v=Sjr20e3090g",
+  "ts": 1797132903,
+  "engagement": 719,
+  "label": "13,879 views · 2 comments",
+  "pain": [],
+  "score": 5.234
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "غير هاذ الوصفة مانبدلهاش مشروع المقاهي لمربح👌بتي فور بعجينة مقرمشة وخفيفة تذوب في اليد قبل الفم😋روعة",
+  "text": "TikTok https://www.tiktok.com/@chefsalahelbatni?_t=8a2xpJqwWsY&_r=1 Instagram https://instagram.com/chef_salah_lbatni?igshid=YmMyMTA2M2Y= Facebook page https://www.facebook.com/profile.php?id=100067926349642&mibextid=LQQJ #بتي_فور #مشروع_للمقاهي #حلويات_جزائرية_تقليدية",
+  "url": "https://www.youtube.com/watch?v=1S0bkVMTdnU",
+  "ts": 1797080435,
+  "engagement": 1174,
+  "label": "12,106 views · 26 comments",
+  "pain": [],
+  "score": 5.088
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Paisa he paisa ! New business model !",
+  "text": "#ViralBusiness #TrendingNow #PaisaBanao #BusinessOpportunity #EarnMoney",
+  "url": "https://www.youtube.com/watch?v=QiwCbC3r7oU",
+  "ts": 1797066346,
+  "engagement": 1335,
+  "label": "17,107 views · 52 comments",
+  "pain": [],
+  "score": 5.047
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Ide Usaha dari Alat Sederhana #jajanan #idebisnis",
+  "text": "dengan alat ini, bahan sederhana bisa menjadi lebih menarik, dan tentunya bisa dijual lebih mahal, Harga alat yang sama persis harganya 200.000 tapi saya nemu yang bisa jadi alternatifnya harganya 20.000an, menurut kalian patut dicoba ga ? #idebisnis #jajan",
+  "url": "https://www.youtube.com/watch?v=-eKmuG14WBE",
+  "ts": 1797087624,
+  "engagement": 994,
+  "label": "19,075 views · 14 comments",
+  "pain": [],
+  "score": 5.039
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Une idée business qui répond à un vrai problème",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=yd8-wlyMMEQ",
+  "ts": 1797105634,
+  "engagement": 775,
+  "label": "14,965 views · 5 comments",
+  "pain": [],
+  "score": 5.033
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Great News for AI Stock and Semiconductor Stock Investors! | AI Stocks | Semiconductor Stocks",
+  "text": "Membership: Join my YouTube channel membership and unlock exclusive perks! As a member, you'll get early access to videos to stay ahead with the latest content before anyone else. Investor tier members get access to my spreadsheets, and VIP discord members get access to our private discord community. Don't miss out— click the link below and join our community today! https://www.youtube.com/channel",
+  "url": "https://www.youtube.com/watch?v=GyMOYwA8G18",
+  "ts": 1797079521,
+  "engagement": 1015,
+  "label": "38,665 views · 52 comments",
+  "pain": [],
+  "score": 4.979
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "評価額10億のAI事業、Claudeの更新1回で10分の1に暴落「素人は手を出すな」",
+  "text": "本編はこちら👉 https://youtu.be/H7Emj9FezUU ▶から本編をチェック！ #年収チャンネル #株本 #切り抜き #ビジネス #フリーランス #Shorts",
+  "url": "https://www.youtube.com/watch?v=45PB1wwsrjk",
+  "ts": 1797066025,
+  "engagement": 1171,
+  "label": "88,316 views · 31 comments",
+  "pain": [],
+  "score": 4.953
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Airlines explore common framework to assess pilots' history at time of hiring: IATA exec",
+  "text": "International Air Transport Association (IATA) is a grouping of over 380 airlines, including IndiGo, Air India, Air India Express, Akasa Air and SpiceJet",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/airlines-explore-common-framework-to-assess-pilots-history-at-time-of-hiring-iata-exec/article71810508.ece",
+  "ts": 1797161355,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics",
+   "travel & hospitality",
+   "jobs & gig work"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 7.525
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Department of Pharmaceuticals Discusses PLI 2.0 Scheme in Vizag Meet - Asianet Newsable",
+  "text": "Department of Pharmaceuticals Discusses PLI 2.0 Scheme in Vizag Meet Asianet Newsable",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR1ZOdmdFVjA5QTBkYnF1WEEzcVhJSzV1dHgzNF9JbEVKQ1lCbEt4a2tSNUx0Mnp2S2Q4MDFCQlZuWEdkSE91M1N4WktqYjNVUkl5WTNFeU9IQS0wOUxCRnJySFU1ekFuRHlJS3ZqMW84dUhpS0RUMWpsenRZVGNLeVNpT1hoOFk3Yk5uQUpuc2UtTnZLRGR0MzV3NnhqRVR2aHNIc0M3SWxnbUp4UUt3RFZHVnpZUjhpMTFzTEdxZkRXSkxpa0HSAcsBQVVfeXFMUGNpMExnN0tTRDZ0TVg0WUtMTm5tNFRjMWdWc002QzlZWGNJOUZtMFZDRFB5MW5JWllrNGV6anFTcHVfeHB2M3c3bElyREpBUE9PTS1RN0pKcDJuV2ZLa3plUXBiTF9jalhMOGNOOGVDWjlOcGxvalMwaGh2bWVyMjBKY3F4YnBSbno0Z0pNOWVtbmJRR1R0YllFMmJBMDk2cjBSY2tneGRYRUZISngyMV9uSWh2TXdoWTJPUG4zcmRhb0JHeHhKVnVWTkE?oc=5",
+  "ts": 1797121803,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "healthcare & pharma"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.559
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "RBI issues Draft Amendment Directions for ‘Preventive Safeguards for Electronic Banking Transactions (EBTs)’",
+  "text": "The Reserve Bank had issued the Amendment Directions dated June 24, 2026 on ‘ Customer Protection in Fraudulent Electronic Banking Transactions ’ which, inter alia, strengthened the existing framework for limiting liability of customers in unauthorised Electronic Banking Transactions (EBTs). While the revised framework primarily addresses customer liability in the event of fraudulent EBTs, a need is felt to strengthen the same from a preventive perspective by providing customers with greater control over the manner and extent to which digital payment channels may be used. Further, on a review to bring in uniformity in practices adopted by banks and ensure that customers are protected against specific acts of omission or commission on part of the banks, it has been decided to expand the scope of the definition of ‘negligence by a bank’ specified in the aforementioned Amendment Directions. 2. Accordingly, the Reserve Bank has today issued the following draft Amendment Directions for public comments, which propose to amend Directions on Responsible Business Conduct issued by the Department of Regulation, RBI: Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Fifth Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks - Responsible Business Conduct) Fifth Amendment Directions, 2026 Reserve Bank of India (Payments Banks - Responsible Business Conduct) Third Amendment Directions, 2026 Reserve Bank of India (Local Area Banks - Responsible Business Conduct) Fifth Amendment Directions, 2026 Reserve Bank of India (Regional Rural Banks - Responsible Business Conduct) Fifth Amendment Directions, 2026 Reserve Bank of India (Urban Co-operative Banks - Responsible Business Conduct) Fifth Amendment Directions, 2026 Reserve Bank of India (Rural Co-operative Banks - Responsible Business Conduct) Fifth Amendment Directions, 2026 3. The comments / feedback on the draft Amendment Directions may be submitted by the regulated entities and members of public / other stakeholders on or before December 14, 2026 through the following channels: the ‘Connect 2 Regulate’ section on the website by following the corresponding hyperlink provided against each document in the page where they are hosted; or by email with the subject line ‘Feedback on (full name of the draft Amendment Directions (including the type of Regulated Entity))’. (Brij Raj) Chief General Manager Press Release: 2026-2027/1548",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
+  "ts": 1797169557,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.4
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Modi, Carney hail ‘historic’ free trade pact, set C$70 billion trade goal",
+  "text": "CEPA to be signed and implemented in first half of 2027; tariff cuts expected to boost Indian exports across labour-intensive, MSME sectors",
+  "url": "https://www.thehindubusinessline.com/economy/modi-carney-hail-historic-free-trade-pact-set-c70-billion-trade-goal/article71810051.ece",
+  "ts": 1797167026,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.378
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Food prices may push November retail inflation to 6.3% or higher",
+  "text": "Retail inflation crossed the 6% mark in October, breaching the upper policy tolerance threshold for the first time since October 2024",
+  "url": "https://www.thehindubusinessline.com/economy/food-prices-may-push-november-retail-inflation-to-63-or-higher/article71810640.ece",
+  "ts": 1797165574,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages",
+   "fmcg & retail"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.364
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Tata’s Iveco lands 280-truck fleet order from Bulgaria’s PIMK",
+  "text": "Bulgarian logistics operator expands fleet with diesel, LNG and CNG trucks as deliveries run through mid-2027",
+  "url": "https://www.thehindubusinessline.com/companies/tatas-iveco-lands-280-truck-fleet-order-from-bulgarias-pimk/article71810190.ece",
+  "ts": 1797158907,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel",
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.303
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India-Canada CEPA may lift apparel exports by 25%, open up $13-billion Canadian market",
+  "text": "India’s textile exports to Canada was $130 million during January-November 2026",
+  "url": "https://www.thehindubusinessline.com/economy/india-canada-cepa-may-lift-apparel-exports-by-25-open-up-13-billion-canadian-market/article71810334.ece",
+  "ts": 1797158425,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.298
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Pond silt: An overlooked resource for sustainable agriculture",
+  "text": "India must explore how locally available natural resources can improve soil health, reduce cultivation costs and strengthen agricultural sustainability",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/pond-silt-an-overlooked-resource-for-sustainable-agriculture/article71807141.ece",
+  "ts": 1797136961,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "healthcare & pharma"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.099
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "From import dependence to farmer prosperity: India’s oil palm opportunity",
+  "text": "Reducing edible oil imports will require a diversified strategy that strengthens the productivity of traditional oilseeds such as mustard, groundnut, soybean and sunflower, while also harnessing the potential of high-yielding crops like oil palm in geographically suitable regions",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/from-import-dependence-to-farmer-prosperity-indias-oil-palm-opportunity/article71807163.ece",
+  "ts": 1797136306,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.093
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "The global rice trade in 2027: What lies ahead for Indian rice exporters?",
+  "text": "2027 is going to be a year for careful, clear headed decisions, one shipment at a time",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/the-global-rice-trade-in-2027-what-lies-ahead-for-indian-rice-exporters/article71807104.ece",
+  "ts": 1797135731,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.088
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "IRDAI Fines HDFC Ergo ₹2 Crore, Orders Refund of Excess Pre… - Gujarat Samachar",
+  "text": "IRDAI Fines HDFC Ergo ₹2 Crore, Orders Refund of Excess Pre… Gujarat Samachar",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSWdkckJ5TTVJYklobFpwcm80UmR5UmZKdVRlb2duQ1UxejQzbExrejRHelNQZUY2TlNIMFY0akRtWWE3MDliNmE5TGJSVU9VN2xOdXNJeU1Fc3BGc01MWFpHcGY4NWNXYjJaOW9WbXlnR3FCQ2NqWGltMVhFeHZSZmZPWXFUc19WZTZiRlZCZTd4TXp4SGVCQ1MyN1A3c2wtd2w3VFRTM2pYWXNfQm5FcTc0b1BQN0NyS3h1MUx2UklTejRuWEE?oc=5",
+  "ts": 1797160566,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.918
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Done deal: India and Canada announce free trade agreement",
+  "text": "Much of India's industrial exports already enter Canada duty-free or at low tariffs, so the near-term gain from tariff cuts alone may be limited, according to analysts",
+  "url": "https://www.livemint.com/economy/india-canada-free-trade-agreement-bilateral-trade-india-exports-11797003524330.html",
+  "ts": 1797113989,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.887
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Union Cabinet approves Sagarmala 2.0 for ports and island development - PropNewsTime",
+  "text": "Union Cabinet approves Sagarmala 2.0 for ports and island development PropNewsTime",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2JETzZRYkxqTTBjeFNUb0owQ0luVV9PQmhSNFVMXzNpTU1VX191RU1fUFFVQzVFdXhIQWo2UmtRZE9aWFlPaklHandhQ0dQTXJxcFdnQTNHNUpFcmxDejM4MzRZckxqMHhhd3RaamRqQXNmdmpIcFBKOXRyTUo4M2h2cUotbExsVVZZcUdTeTctS0pfS3VCc1RkN1J4OWtkU0dYNXdXUVNNSlAxNFVCZGNkLU9Yal9GdGxxNGlB?oc=5",
+  "ts": 1797150609,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.826
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India-Canada trade pact to boost potash imports, ensure reliable supply for agri: Goyal - The New Indian Express",
+  "text": "India-Canada trade pact to boost potash imports, ensure reliable supply for agri: Goyal The New Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTjVFeDNPbmw2MkhGYW03YmFTSHZDV2E1SmE5NHJlTFE3WmFjX1Ftd2RLV0ttdzZtV1NuVGhTRTZzeUVzQkFXX2hVTHBBdjJLZkhvdUhjdmJOSEd6cWxhZEZpWjNTRTViZXVxNEJldVhQTkJVOTg1OFJVaDZmNlN2TWlNME04aS1SOXRPM3dYWWU5WGgwa2U5ejJLaW5jYmtyY0V4MzlBTzlUbmJWTk8wUkJULUZLWFRpWFdBT0w5QmZyMGRnOWRpS0k5MkI4RjBPbFVFQ9IB4gFBVV95cUxNZl9kcjZGSFlzZlVzX0o2N0xueW9HYXV1bHk5V1dtOS1EbnU5ME5IQmpDM1dMNFZyWXp6bVZIeDA2MjUwQnRWRW1hU2doUHdyQ2FPR0N0XzJ4MVNtMUptRWVuSTJqdWZ6TGNqc0ZyeG1aMmhmcTl2WEpncFFKT2tQR3NIeUlwQlZZdHFuR3I3YlJ0Q1NlQ2FNVHd4Yk91WWtXRi1zWUdQbGFVamFwR2NnajV0SXdMM0JpQVdVaGU1d000Y1ppNmM5emxwaE9TeE9fQ0lya1BLNVh1cjlJS0V4eUtn?oc=5",
+  "ts": 1797140790,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.735
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Uttar Pradesh Cabinet approves CM Kamal Yojana, data centre in Lucknow | Hindustan Times - Hindustan Times",
+  "text": "Uttar Pradesh Cabinet approves CM Kamal Yojana, data centre in Lucknow | Hindustan Times Hindustan Times",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmU3Ul9FUE05YjNIZkZWV0FxOWZoWHY4R2NpWTJsb3luck9SZktwbGE1WkVhS2phZWNhbVhqNm9VamxxbWFkRGUxcEppaURHeFJaUmJnazRMRjJFU1doOGdGSE9HQkJHZDJIbV9kSFlxUGNJT2lzR3RYb1RyQ0c5R1VMQVAtWVppUVktaFl6eloxRTJOWThPeVlabXBiVktET2ZZZU1sU09HZGF2ZnZ1UmQtaXZaQ2lJUkdmUnhhU0Q0aklQWHpkS2p2WUdJS1NUbWI5SkVR0gHbAUFVX3lxTE5GWnlHdUF1ZlRUbE15UzRsUzcySVFNTHFVVUNab1RuYi1JRWdXTUFzTEJPQnpORW5wb0tCWmlyN1VjSGlNdXhLM093b25tOWplVkxpRzVjRUxEVFFSX0l4OHR2aGxCQUVlU3UxVHRHU1dkWGxZbm5EUnU0NW5qTFRaSG9nNWtqeVJsdktiNHVOb1NpWVhGcGxObHJsS2xsV1NXaTlzWVI1bGZlb3ZUTWFHWnhDYWpGcW9wVHg3N2RSRWRLeTNpUng3T1lNek42YUY2V1pxWDdHN1lFNA?oc=5",
+  "ts": 1797128590,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.622
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "UP Cabinet launches women's business scheme with loans, grants - NewsBytes",
+  "text": "UP Cabinet launches women's business scheme with loans, grants NewsBytes",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa0RMX05PMzlJUWZLRFlZbGtIZ1V1eVlCSFNoTnNQNkZ4cnhHZXc4WHEwanVYbmRJd1d1X3UzN3lCUzh4bjdfa1F0VjFOX1dodW5Ja1JLZmpjekpqZ1A3MjV3amctR3g3RWJKSHEwd2ZqQ0RpT1F6SjF2dkxabkVnbERoZGVjdWs4a2FJbmpkVU9YS1NRSmRpWWdfSWNrdFVZcU1oNWNEN1U?oc=5",
+  "ts": 1797094754,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.309
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Special Session on PLI 2.0 Highlights Opportunities to Strengthen India's Medical Devices Manufacturing Ecosystem - Press Information Bureau",
+  "text": "Special Session on PLI 2.0 Highlights Opportunities to Strengthen India's Medical Devices Manufacturing Ecosystem Press Information Bureau",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wWHNOdzF1VTFvX0NwUDBfT3ZsbmdCaFVnUVlTMXB5Q1N6TGdDeWVDWDdmRWJxWGZncDZRbDVNblhZM2hkUkhyQkl3NXZVeWVMaWRLT1phX3loTUFISTI4bE9CZWR3SUg3MVItemVFaEEzMnh5dFBHTlhxcVo?oc=5",
+  "ts": 1797094320,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "healthcare & pharma"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.305
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Production Linked Incentive (PLI) Scheme: - Press Information Bureau",
+  "text": "Production Linked Incentive (PLI) Scheme: Press Information Bureau",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hRGRuMllKV2NoLUlDeF8xRUpGT1BYRTh6WXpxN3ZzLUs1dlhnd1ltXzhlNUI2MnByVjNhSXRidkltNkdmNmNOOGJZY1VjX0JrM3dpbFhuSDZuMEJjenR2OGV6RzBWUEFGMGJ1akJkN2V2bW1LakE?oc=5",
+  "ts": 1797087414,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.241
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "IRDAI penalises HDFC ERGO Rs. 2 crore and orders review and refund of excess Sarv Suraksha premiums - TaxCorp AI",
+  "text": "IRDAI penalises HDFC ERGO Rs. 2 crore and orders review and refund of excess Sarv Suraksha premiums TaxCorp AI",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmMtdEI3NllrRE1ZY29ZZURweWk3S0QzUDhVWjJUWi02bnFlLS1RbW41U015TzFSdW8tT1dWWlVFR3lxYXhhY2M1MEtkWTAtRWxnOHRUQ3ZpVUozcU5pTW94am5Tb0pKOFZIV3pVVWVJY1ZTbGY2X2lZdVJfaU9jNVA1ZlBWelA4dWhYVVdGS0FqQ20yZ00zWlBZVjJXMUF6eVJuMy14X2U?oc=5",
+  "ts": 1797087066,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.237
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "RBI's rupee measures dominate Malhotra's 2-year governorship",
+  "text": "The RBI deployed varied currency measures over two years, but the rupee remained exposed to external pressures. Dollar swaps, market restrictions and deposit incentives produced uneven results, while global factors continued shaping exchange-rate movements. A June funding package generated substantial foreign-currency inflows and helped raise reserves, yet the rupee recorded limited gains.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-rupee-measures-dominate-malhotras-2-year-governorship/articleshow/136699369.cms",
+  "ts": 1797159743,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "mixed",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.21
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Reserve Bank (Securitisation Transactions) Amendment Directions, 2026",
+  "text": "The Reserve Bank of India had, on July 27, 2026 , issued the Draft (Securitisation Transactions) Amendment Directions for stakeholder feedback. 2. Feedback received on the draft Directions has been examined and consequent modifications, as deemed appropriate, have been suitably incorporated in the final Directions. A statement on the feedback received on the draft Directions is provided in the Annex . 3. Accordingly, the Reserve Bank has today issued the final Amendment Directions as given below: Reserve Bank of India (Commercial Banks – Securitisation Transactions) Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks – Securitisation Transactions) Amendment Directions, 2026 Reserve Bank of India (Non-Banking Financial Companies – Securitisation Transactions) Amendment Directions, 2026 Reserve Bank of India (All India Financial Institutions – Securitisation Transactions) Amendment Directions, 2026 5. The guidelines will come into force from April 01, 2027. (Brij Raj) Chief General Manager Press Release: 2026-2027/1550",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
+  "ts": 1797169557,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "RBI releases 2026 list of Domestic Systemically Important Banks (D-SIBs)",
+  "text": "State Bank of India, HDFC Bank, and ICICI Bank continue to be identified as Domestic Systemically Important Banks (D-SIBs) under the same bucketing structure as in the 2025 list of D-SIBs . The additional Common Equity Tier 1 (CET1) requirement for these D-SIBs will be in addition to the capital conservation buffer. The list of D-SIBs is as follows: Bucket Banks Additional Common Equity Tier 1 requirement as a percentage of Risk Weighted Assets (RWAs) 5 - 1% 4 State Bank of India 0.80% 3 - 0.60% 2 HDFC Bank 0.40% 1 ICICI Bank 0.20% Background: The Reserve Bank had issued the Framework for dealing with Domestic Systemically Important Banks (D-SIBs) on July 22, 2014 , which was subsequently updated on December 28, 2023 . The D-SIB framework requires the Reserve Bank to disclose the names of banks designated as D-SIBs starting from 2015 and place these banks in appropriate buckets depending upon their Systemic Importance Scores (SISs). Based on the bucket in which a D-SIB is placed, an additional common equity requirement has to be applied to it. In case a foreign bank having branch presence in India is a Global Systemically Important Bank (G-SIB) , it has to maintain additional CET1 capital surcharge in India as applicable to it as a G-SIB, proportionate to its Risk Weighted Assets (RWAs) in India, i.e., additional CET1 buffer prescribed by the home regulator (amount) multiplied by India RWA as per consolidated global Group books divided by total consolidated global Group RWA. The Reserve Bank had announced SBI and ICICI Bank as D-SIBs in 2015 and 2016 while HDFC Bank was classified as D-SIB in 2017 along with SBI and ICICI Bank. The current update is based on the data collected from banks as on March 31, 2026. (Brij Raj) Chief General Manager Press Release: 2026-2027/1547",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
+  "ts": 1797169557,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+  "text": "RBI/2026-27/328 DOR.CRE.REC.No.273/07-03-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 Table of Contents Introduction Chapter I - Preliminary 1. Short Title and Commencement 2. Applicability 3. Definitions Chapter II - Exposure Norms 4. Role of the Board 5. Borrowing Segments 6. Prudential exposure limits under Core Segment 7. Prudential exposure limits under non-core segment 8. Sectoral Exposure Limits 9. Treatment of existing exposures 10. Inter - bank deposit Introduction Concentration of banks exposures, either to their single counterparties or groups of interconnected counterparties or to specific sectors and activities of the economy, pose risks to their balance sheets during the times of stress. Keeping this objective in mind, the Reserve Bank has issued various prudential norms to its regulated entities (REs) from time to time for managing their Concentration Risk. Concentration of exposures of Rural Co-operative Banks (RCBs) have been subject to prudential norms issued from time to time under Credit Monitoring Arrangements (CMA) and other regulatory instructions. In the backdrop of evolution in the activities of RCBs and the need to have broader alignment of their regulation with those of other REs, these norms have been comprehensively reviewed while giving due consideration to the short-term co-operative credit structure and mandates. In exercise of the powers conferred by Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949, and all other provisions / laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Directions hereinafter specified. Chapter I - Preliminary 1. Short Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026. (2) These Directions shall come into effect on April 1, 2027. Provided that, the proviso to paragraph 6(1) shall be applicable from April 1, 2028. 2. Applicability These Directions shall be applicable to Rural Co-operative Banks (hereinafter collectively referred to as 'RCBs' and individually as 'RCB'). In this context, rural co-operative banks shall mean State Co-operative Banks (StCBs) and Central Co-operative Banks (CCBs), as defined in the National Bank for Agriculture and Rural Development Act, 1981. 3. Definitions (1) In these Directions, unless the context states otherwise, the terms herein shall bear the meaning assigned to them in the ensuing paragraphs. (i) \"Agricultural activities” shall mean activities undertaken with regard to credit purposes, excluding consumption loans, as mentioned in paragraph 7 of the Reserve Bank of India [Rural Co-operative Banks - Kisan Credit Card (KCC) Scheme] Directions, 2026 , as updated from time to time. (ii) \"Rural development activities” shall mean activities undertaken with regard to ‘rural development’ as defined in section 2(q) of National Bank for Agriculture and Rural Development Act, 1981. (iii) “Credit Exposure” shall comprise of higher of sanctioned limit or outstanding amount of funded and non-funded credit facilities and underwriting and similar commitments. This shall also include any loan granted by a RCB out of the refinance assistance availed by it from its higher financing agencies. Further, in case of fully drawn term loans, where there is no scope of re-drawal of any portion of the sanctioned limit, a RCB may reckon the outstanding for arriving at credit exposure limit. In respect of non-funded credit limit, 100 per cent of such limit or outstanding, whichever is higher, shall be taken into account for the purpose. (iv) “Exposure” for the purpose of these directions shall mean the sum of credit exposures and investment exposures. (v) “Group of counterparties” shall mean counterparties belonging to a group as specified by the internal policies of a RCB. However, co-operative societies shall be exempted from being reckoned as groups of counterparties. Explanation: Entities having one or more of the following attributes (non-exhaustive list) may be considered as part of a group: (1) Common ownership and management (2) One entity has effective control on the other (3) Partnership firms with one or more common partners and engaged in the same line of business, viz., manufacturing, processing, trading activity, etc. (4) Business of one entity is dependent on other for inputs or sales (5) Multiple persons / entities having loans guaranteed by the same person (vi) “Individuals” shall include natural persons and Hindu Undivided Family (HUF). (vii) “Investment Exposure” shall include non-SLR securities as prescribed under Chapter VII “Investments in non-SLR Securities” of the Reserve Bank of India (Rural Co-operative Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025 . (viii) “Liquid Securities” shall mean term deposits with the lending bank, surrender value of life insurance policies, National Savings Certificate (NSC), and Kisan Vikas Patra (KVP). (ix) “Tier 1 Capital” as on March 31 of the preceding financial year shall be reckoned for the purpose of fixing the exposure limits. “Tier 1 capital” for the purpose will be the same as that prescribed under Chapter II of the Reserve Bank of India (Rural Co-operative Banks - Prudential Norms on Capital Adequacy) Directions, 2025 . (x) “Unsecured Advances” shall mean loans and advances, or a portion thereof, not covered by the realisable value of a security (primary as well as collateral) to which the RCB has a valid recourse. Illustration: If a RCB has sanctioned a loan of ₹10 lakh for which security having realisable value of ₹7 lakh is available, then ₹3 lakh of the loan shall be reckoned as unsecured. Explanation 1: The realisable value of security shall be estimated on a realistic basis. Explanation 2: Clean overdrafts; loans against personal guarantee; clean bills purchased or discounted; cheques purchased; and drawals allowed against cheques sent for collection shall be treated as unsecured advances. Explanation 3: Unsecured advances shall exclude the following: (a) Advances granted to salaried employees against their personal guarantee may be treated as secured advances, provided that the RCB has a legally enforceable agreement with the borrower and the employer of the borrower ensuring deduction of periodic loan instalments by the employer out of the employee's salary / wages to meet the RCB's claims. (b) Advances against receivables provided that such receivables ab initio has a tenure of not more than 180 days. (c) Loans of StCBs to CCBs and vice versa. (d) Loans to borrowers, which are guaranteed by State / Central Government. This shall include loans guaranteed by Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE), Credit Risk Guarantee Fund Trust for Low Income Housing (CRGFTLIH), and individual schemes under National Credit Guarantee Trustee Company Ltd. (NCGTC), which are backed by explicit Central Government Guarantee. (2) All other expressions unless defined herein shall have the same meaning as have been assigned to them under the Banking Regulation Act, 1949 or the Reserve Bank of India Act, 1934 or any statutory modification or re-enactment thereto or as used in commercial parlance, as the case may be. (3) All references to Loans and Advances and Deposits as a parameter for exposure limits shall be read as Loans and Advances and Deposits, as the case may be, as per the audited balance sheet of the RCB as on March 31st of the preceding financial year. Chapter II - Exposure Norms 4. Role of the Board A RCB shall put in place a comprehensive Board-approved policy, which shall include inter-alia the aspects specified below: (1) Overall exposure limits to core and non-core segments as defined in these Directions. (2) Guidelines for determining a group of counterparties. (3) Exposure limits for specific sectors along with specification of sectors. (4) Periodicity for review of segmental and sectoral limits. (5) Inter-bank deposit limits. The specific aspects to be addressed in this policy are detailed in the relevant paragraphs of these Directions. 5. Borrowing Segments (1) Borrowers of a RCB shall be broadly classified into two segments, viz., (i) Core, and (ii) Non-core. (2) Core segment shall consist of StCBs, CCBs, Primary Agricultural Credit Society (PACS), all Co-operative Societies (excluding Housing Co-operative Societies) with more than 50 members, and individuals for agricultural activities. (3) Non-core segment shall consist of individuals for housing and non-agricultural activities, Co-operative Societies (excluding Housing Co-operative Societies) with 50 or less members, all Co-operative Housing Societies irrespective of the number of members, and all other non-individual borrowers. (4) Food credit extended through food credit consortium shall not fall under any of the above segments and will be outside the purview of prudential exposure limits. 6. Prudential exposure limits under Core Segment (1) Exposure of a StCB to a CCB and vice versa, and exposure of a RCB to a PACS shall be subject to the lending bank’s Board approved policy. Provided that the borrowing PACS’ total indebtedness shall not exceed 20 times of its share capital and reserves net of its accumulated losses as on March 31 of the preceding financial year, or any such limit prescribed in the respective State Co-operative Societies Act, whichever is lower. (2) Exposure of a RCB to a Co-operative Society (other than PACS and Housing Co-operative Societies) with more than 50 members shall not exceed 20 per cent of its Tier 1 Capital OR the absolute ceilings as prescribed in paragraph 6(4), whichever is higher. (3) Fund based and non-fund-based credit facilities, which are fully secured by liquid securities with sufficient margin and pledged with the RCB extending such facility, shall not be reckoned for computing the above exposure limits. (4) Exposure of a RCB to an individual for agricultural activities shall be subject to the following absolute ceilings : Deposit Size of RCB (₹ in crore) Limits >₹10,000 ₹3 crore > ₹1,000 - ₹10,000 ₹2 crore > ₹100 - ₹1,000 ₹1.4 crore ≤₹100 ₹60 lakh 7. Prudential exposure limits under non-core segment (1) Aggregate credit exposure of a RCB to the non-core segment shall not exceed 40% of its total loans and advances. (2) Exposures of a RCB to a single individual for housing purposes shall not exceed the absolute ceilings prescribed under paragraph 6(4) of these Directions. (3) Exposures of a RCB to a single individual for non-housing and non-agricultural purposes shall not exceed the absolute ceilings prescribed under paragraph 6(4) of these Directions OR 20% of the bank’s Tier 1 capital, whichever is lower . (4) Exposures to a non-individual single counterparty (excluding Co-operative Housing Societies), who is not engaged in agricultural or rural development activities, shall not exceed the absolute ceilings prescribed under paragraph 6(4) of these Directions OR 20% of the bank’s Tier 1 capital, whichever is lower . (5) Exposures to a non-individual single counterparty, who is engaged in agricultural or rural development activities, shall not exceed the absolute ceilings prescribed under paragraph 6(4) of these Directions OR 20% of the bank’s Tier 1 capital, whichever is higher . (6) Exposures to a Housing Co-operative Society shall not exceed the absolute ceilings prescribed under paragraph 6(4) of these Directions OR 20% of the bank’s Tier 1 capital, whichever is higher . (7) The sum of all exposures of a RCB to a group of counterparties shall not be higher than 25 per cent of its Tier 1 capital. (8) A RCB may prescribe a lower limit within the above exposure limits in its Board approved policy. (9) Fund based and non-fund-based credit facilities, which are fully secured by liquid securities with sufficient margin and pledged with the RCB extending such facility, may not be reckoned for computing the exposure limits. 8. Sectoral Exposure Limits (1) A RCB, with the approval of Board, shall identify and specify various sectors and sub-sectors to which it may take exposures as per its business model. Such sectors may be specified on the basis of considerations such as segments of economy, homogenous borrower groups, homogenous economic activity, etc. (2) A RCB, with the approval of its Board, shall fix internal limits for their aggregate exposure to specific sectors and sub-sectors, if any, to contain the sectoral concentration concerns. These sectoral limits shall be fixed based on the RCB’s assessment of sectoral performance and associated risk perceptions. These sectoral limits shall be reviewed periodically as decided by Board. (3) The sectoral exposure limits as decided by Board shall be applicable across the borrower segments. Provided that the credit exposure towards real estate sector and prudential limits on unsecured advances shall be subject to the ceilings prescribed in sub-paragraph 8(4) and 8(5) below. (4) Credit Exposure towards Real Estate Sector The aggregate credit exposure of a RCB to real estate sector shall not exceed 15 per cent of its total loans and advances. Provided that housing loans extended by a RCB to its own staff, which are fully covered by superannuation benefits and mortgage of flat / house, may be excluded while calculating aggregate credit exposure to real estate sector. However, such staff loans shall adhere to borrower level limits prescribed under paragraph 6(4) of these Directions. (5) Prudential limit on unsecured advances (i) The aggregate unsecured advances granted by a RCB shall not exceed 15 per cent of its total loans and advances. Provided that staff loans may be excluded from aggregate limit on unsecured advances. However, they shall adhere to the borrower level limits mentioned under sub-paragraph 8 (5) (ii) below. (ii) The limits on unsecured advances to an individual single borrower, within the above aggregate limit, shall be as under: Deposit Size of RCB (₹ in crore) Limits >₹1,000 ₹10 lakh >₹100 - ₹1,000 ₹7.5 lakh ≤₹100 ₹5 lakh (iii) In case a RCB breaches the limit specified in sub-paragraph 8 (5) (i) due to changes in the security coverage of an existing loan, such RCB shall not take any fresh unsecured credit exposure till the unsecured advances fall below the regulatory limit. 9. Treatment of existing exposures (1) Exposures which are in breach of the limits specified in these Directions as on April 1, 2027 shall be subject to the following conditions: (i) No fresh limits shall be sanctioned to such borrowers till the exposures are brought within the specified exposure ceilings. (ii) Notwithstanding sub-paragraph 9 (1) (i) above, outstanding term loans and non-fund-based facilities in respect of such borrowers may run-off till maturity as per the originally sanctioned terms and conditions / repayment schedule. (iii) Limits on cash credit or revolving facilities of similar nature already sanctioned, may be allowed to be utilised. However, such limits may be rationalised with a view to meet the prescribed exposure limit in a time bound manner, which shall not in any case exceed three years from the date of applicability of these Directions, in consultation with the borrower. (iv) The RCB shall document a time bound plan with quarterly targets to comply with the exposure limits. 10. Inter - bank deposit (1) The deposits maintained by a RCB with any single bank shall not exceed 5 per cent of its total deposits as on March 31 of preceding financial year. Provided that the deposits maintained by a central co-operative bank with the state co-operative bank of the State concerned may be excluded from the above limits. (2) A RCB may prescribe a lower limit within the above limits in its Board approved policy. (3) In case inter-bank deposits of a RCB with any bank exceeds the limits specified in sub-paragraph (1) above as on April 1, 2027, such deposits shall be allowed to continue till maturity. However, the RCB shall not increase its deposits with such bank till the above limits are complied with. (Vaibhav Chaturvedi) Chief General Manager",
+  "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+  "ts": 1797169558,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "DGCA asks airlines to strengthen preparedness to deal with IT system outages",
+  "text": "DGCA directs carriers to designate a senior officer for oversight of critical IT systems and contingency arrangements",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/dgca-asks-airlines-to-strengthen-preparedness-to-deal-with-it-system-outages/article71810450.ece",
+  "ts": 1797159276,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.106
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India opens raw sugar import, to regulate through permits",
+  "text": "DGFT mandates actual import within 2 months after RCs and domestic sales by Oct 31, 2027",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/india-opens-raw-sugar-import-to-regulate-through-permits/article71810317.ece",
+  "ts": 1797152262,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 3.041
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Knam Foods to focus on offering pesticide-free basmati rice in the global market",
+  "text": "The Noida-based firm is considering backward integration to source rice free of chemica,s says its CEO Amit Goel",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/knam-foods-to-focus-on-offering-pesticide-free-basmati-rice-in-the-global-market/article71810193.ece",
+  "ts": 1797147697,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.999
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Before 2026 ends: 7 major insurance rule changes every policyholder must know- Motor rules, penalties, and more - Livemint",
+  "text": "Before 2026 ends: 7 major insurance rule changes every policyholder must know- Motor rules, penalties, and more Livemint",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU3BDT0VOQnV0X2RJWFVRZXE3NzNwZzMwYlBpdjY0ZFA1c3lxcG5CMmYwWk0yV1U1dm5TSDF0aUV6aDJYNzBJNEszd2xEbW1lOW1DZmc3WGl5SW5sdnE1UUhPTW05WVVNbnpFcGxHUU1SNFBybkhJVUxsRWtENlRfV3lHSzhfUTJfZjh5SzMwUVJodXp2TElwb0ZxMG9qVGNCbkdPUWgzdU0wNjh6TEJhZ0ZrcU1xX3pJRnBEeUJ3RTdZRnppaXJOc3BDMDE2cUpoRDhDYnNqcEkxalB5eXQzTmpOa2p5WTR0bXdRcXF0TQ?oc=5",
+  "ts": 1797168046,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.987
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "CCRAS, in association with NCISM, launches PG-STAR Session 5.0 to strengthen postgraduate research in Ayurveda - Press Information Bureau",
+  "text": "CCRAS, in association with NCISM, launches PG-STAR Session 5.0 to strengthen postgraduate research in Ayurveda Press Information Bureau",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42UlZDZ2ZJTno1ZnhlejlDQmlkOGlHdERhLUtVVU13aUd5STVsdk5JZ3Y2WU1mbXJ0eTJGY3FDMkd2bVdwWkRUQV9SLVdvcWNpMDRrZjhlcU9OemZEd1NHandvUTI5MU5OdFI0?oc=5",
+  "ts": 1797167280,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.98
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Liberty granted by Supreme Court to reapproach NCLAT cannot extend IBC appeal limitation period",
+  "text": "The NCLAT dismissed Sumiran Foods’ plea to restore its appeal, holding that liberty granted by the Supreme Court could not override statutory time limits. Under Section 61(2), appeals must be filed within 30 days, with only 15 extra days allowed for condonation. Filed 63 days late on August 2, 2024, the appeal exceeded that cap. Counsel delays and flooding could not expand the tribunal’s jurisdiction.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/liberty-granted-by-supreme-court-to-reapproach-nclat-cannot-extend-ibc-appeal-limitation-period/articleshow/136695568.cms",
+  "ts": 1797145441,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.978
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "SEBI Appeal Limitation Begins From Communication of Order: Supreme Court - TaxGuru",
+  "text": "SEBI Appeal Limitation Begins From Communication of Order: Supreme Court TaxGuru",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2laTVQ3bVlQdlRqdkI1MUFIZXJGaXAzbnc4NEQ1d0NpVkxWS01UcS1rd2EybGhRVVFMc0lXZ3llS3ZPX2ZLeUxVdUtZN0piYjBST2ZZU2JzblV4RWV4U2JGVVR1NkNiTXNsREp4bmxyTDVYQk1iVGozRFZIdHFOaVZwblljMWNDM1YxbHpMX0s4TEFqaTBn?oc=5",
+  "ts": 1797165999,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.968
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "SEBI’s ESG rating overhaul may open new market among unlisted companies - BusinessLine",
+  "text": "SEBI’s ESG rating overhaul may open new market among unlisted companies BusinessLine",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkU1Ym4yLTZjbG56SjJGYWJVTnBOZlRlV0thdGZhTjhJdVlIRmJsamVnSGVTZVBpX0JIOUgtMmJtb2plWEQyTDZxR3hQOGVDRl9UeVlwMHFZT1hkX3d4MDFzRW0tUGZXcXNLa3VMWFAxekh3UWx3VHRBRnIzNkJjRnlBWVFZelZ1cXc0QjdsNTZsYUdZcFlfTlJPTWtpNGxZbFZJYVlTMTBHTy1BS1B2UGV2QzdHVE9oV2VTR2RWRTlVenlHeXpIOUZiTGdZOWRC0gHXAUFVX3lxTE9LbWVOVVpqR2NGZktrVXJvaUhoVUxMbXJoZGlyUHhlMVhwVXExNHBZMGUxV2c3eEttWC1oWkV1VUJjNXZxclk0U0tNM1ppZEx5dVh2akFpYTRSbXA2dGFxT3ZFWmNwTFZSbmxwQ3REdXVQTHB6clV6a3R3YmwwLWt6VUhtZTdESnJ0NmdqSi1HeXJZSGFzem5EcmxxaGd0bnNnMVJxOHVPWUkyRjdPdjN3amdkSlh0aE15ZVVzNjBPcms2eTkzWVkzNEd0NkI2M1lBSkdOUXdV?oc=5",
+  "ts": 1797162903,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.94
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Dhami announces hike in monthly pension for elderly journalists to Rs 10,000 - Prashant News",
+  "text": "Dhami announces hike in monthly pension for elderly journalists to Rs 10,000 Prashant News",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOENIU05vdExqbXRnR0VTbDVkM2FWNmw5TEszY3NLTDYwcTkwS3o0LVIyLWN3N3hMbE1RcXIwRWRIc1V2RkZGc092cHptT0VVb2xiM0NjTmhONXJNeGU2QTJfLVRpSG9EOUU1Y0cyLUlxQy1udXBOOGZtamU3Y0toZW9aTmd4WXlSaXB1eW5hbVYtWnVOSGlvcW5ySjVPMmdHaDlRUHRrX08?oc=5",
+  "ts": 1797162792,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.939
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Govt allows duty-free raw sugar imports without volume cap until July 2027",
+  "text": "The Directorate General of Foreign Trade said the import policy for raw sugar was now “Free”",
+  "url": "https://www.thehindubusinessline.com/economy/govt-allows-duty-free-raw-sugar-imports-without-volume-cap-until-july-2027/article71810052.ece",
+  "ts": 1797139683,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.925
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Five agri-tech trends that will define Indian agriculture in 2027",
+  "text": "The question is no longer whether Indian farming will change, but rather how quickly",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/five-agri-tech-trends-that-will-define-indian-agriculture-in-2027/article71807148.ece",
+  "ts": 1797137156,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.901
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India's Russian crude imports plunge 41% in value in November, RIL's Europe-bound fuel shipments hit peak - ET EnergyWorld",
+  "text": "India's Russian crude imports plunge 41% in value in November, RIL's Europe-bound fuel shipments hit peak ET EnergyWorld",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVTlpWDBHcWVSaFI0SHBHcGp4dVQ4X2pWeWxHVTZVRXB1M2JaN2xDVjRPUVk3LVBFODdLSmZ5bWU4RUo3R1lZX3pucTdESkJxckxWVXdZNjQzX3RQMDlya0hBek52RHpxaTdDQktTblRJMGxzYVlJZlJaajhJUHYwUHB2aGxORzBUc0I1a0MzemtBZlFFUzNGT1ZEQl9LN0pzV3Q3SW1Qekd1LWtoVHYtckZJeHBiLVY5YTJoV2lqU1VTdHB6aTFZMi05NHVmSjNLdnhmeUpybUxQM2o5QXFuZGludWI4N1EyaG1yZEowMy1tOXdGemp2b2FhVHVqcjhqYVHSAYcCQVVfeXFMTkFId3NVd0t5VEFpejFTaVMxV0pqWmVzTFVtZDF6aFBZMm5GcWFKcVkyU3lBUG1MN0t5ZWY2Ql8xVU9ZZWNraUJlQ3R2bjBZMjM0UzlVWEtpRkNYOFlQRGhUbUFzc0thNWR0S2UzeGJubWtKS2dHbXBrZEpwU3V2WlZYMjlSSU5xeFRJTUx6SEoydmpuVlkwejlnTzFLcXl3VDBaVTQ2Y05HOXowQ01ubmNmNXBXVmZITktOdzdHSnhhN0Exa2ZUZmp4Y3hicGNTeUtONzYzdS1ZTXhXQ3RDWERRaFl5MWtmMjAya0djb2xUX1hic3lHZk9kMnJlTHllRU0xRGY2aW8?oc=5",
+  "ts": 1797156663,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.882
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "New Motor Insurance Rules from December 15: Greater Transparency and More Choices for Vehicle Owners - Mangalorean.com",
+  "text": "New Motor Insurance Rules from December 15: Greater Transparency and More Choices for Vehicle Owners Mangalorean.com",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmNiY1hTdXNmTGUwOTdYbmgxM21aSjhQWTF4THFyTnNhOUlvN3BBbWYyYlRoaU1EWUIxa1FpcS1abUVKR1lIUEJCa0NoaWloX2tJSE05Sm5DNWl4dzV4X2xBUkd1U2hIaHlIN0M3aEJIc2hjQ1V4YmhkWmY0ZXp4V1NPaEZaSkRFMFV5cTlVX0F0OUFpdHZQZC1OMFpyTHVLd21fc3N6aHl6cDdhbkdYS0toTjZrMEEyMkdDUkpUZkNTSXUyVnNj0gHPAUFVX3lxTE0xQlhyQWFteXpLSXR4ZEx6bWhxdC1PZDdPZkhMdDV6V0ZaTTdRNlZPNlBaMkItWmt5VHNoM1BiWGxibVBGVVFMS1pPUFRTU3piUjExdmxoRHlRNnhUU3M0RlU1XzROQ2hPdGVzdnhURnkzQWdMU25jWWdOcVZPOS1waTZ5RWVjVURydmNyNXU4ekpGa0xWQmVPaEFaV2Ezd3l3emFzMGZ1UXVXRDZua1hidFB3Z25PWE5LZkJXQ3BVc1JZcldaRkM2SmY1bGFtdw?oc=5",
+  "ts": 1797156177,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.877
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Stock markets to track inflation data, oil prices, trading activity of foreign investors: Analysts - ET BFSI",
+  "text": "Stock markets to track inflation data, oil prices, trading activity of foreign investors: Analysts ET BFSI",
+  "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZElFck9wUWFrSGQ5YndwY3N2aUVpLVd3Ync4T2c1bmZQazVzaTBhaXpUZEpkb1FuUFp2UzBHQ3dpLVBxSVlBVHdObENoOU5iNTRqeElIUU1FSVhaTlU4WVZUckxCeEtaenFVV3JjUXBJSGpNeU03SUxEYmp2dE9TcGk2UmwzU3lhYlVPeHk5SFJsV05GNXctRTNCclhtRWMyMlJ4dmhRaS1GVl8xMi1ZVXF5elRNTHlfa2tTM1RXY1JFQUxDS0JOWVAwZkpFSDFMUVZEWmdyVTFVZ1NUQUFPSEJqQ0YyM2hHUW9sRDFZRXZJU2ZuLTR2SktpanhUeEFESmJsLWxzNWMtRVJtUHg3QzgxSXFYaWFkRmkxR0dERG9OX2FDWXlPTGlR0gHyAUFVX3lxTE9iNmhCQUNPVVZpSlNGZXNkLU1VLWpNdlU2a0EzNWFmZGpnaHNNLUFVLWNnMVdUUU55Q21EaUVNUEZFMXVwWUxpTGVsRGl3YUxXZHhuMjlkMTRfSGlZNkIxYlZuVzNPOTdfUjJtdVgyckp3QkFBdGUtWnV4UVZBTm12YTJaR0owR0pLUDFyMUpfMmZlMXI3WUFOYXhVZl83cU9VXzhETkxCZml4MUxzeEliY3VvdlNMd0Q0OGNVa2FHWXVVdzgzVmpNZmUwTUZjU2RMOWtndUJaQ0dRMV8wT0FtNm5nbUY1N1F2MXVsWTYzLWZn?oc=5",
+  "ts": 1797155139,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.868
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India’s Russian crude oil import bill falls 41% in November, Reliance’s fuel shipments to EU surge - Moneycontrol.com",
+  "text": "India’s Russian crude oil import bill falls 41% in November, Reliance’s fuel shipments to EU surge Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeUNIcHItcEZULXlBdk9qZlNxWldqQ2lpd2lLSUlxOExlNnl0UE55R1poTWFKaEdjc2NkWlpaLWNpSHc4dnp4VU1CTDdLcGxPbTRuakdEcTVHMnF5bW4tUUU2R3RKUjlMMGNkRnhjU2o3ZGd2eTB4TnE0b0RadXFMWmdaV1dHNkRldGpvVExuX29VUTJoZkt3WmVtNi1mZGZVdE5FYVVkSmhBeFFPT2pUQUQ5ZzQyYlVlM19aSXdpLTMwTGg0UGhtTUtaUHhxam52ZTR1X0tjOWFCbUFMSHVLTjlGdHQ3MEd50gHuAUFVX3lxTE53WGE3SmlCNzhWcjVGWUdfbzJoUGN1NjNUT2hhTmJtT0tDY2plVXUzSzdLcDFFRnNDN1pzbFJTdUFxTHM4Qmk2Zkd2UDdVMlMxMk9lZ0tURDlsMlJpMUZNcERoM1NxazZlT010VElCWmVMSlhTOUdXSXRKV3NLQVQ3VWtBMHRVZkpKelVYZlR0ZVVQYi1uTEJrM2R2TjhvU0IxbTJxUmJHNE5OcHJkOE1ZdDM2WWNYNUh2TFhlWjZINDNKc2JrU0FnXzRHWHVLdW9ISERxd1hFSzl5NVM0R21VaWNTdXNkN01MOU1XcFE?oc=5",
+  "ts": 1797152388,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.842
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Share Market This Week: Rate decisions, crude oil, FII flows, G20 Summit, other key things to track - Zee Business",
+  "text": "Share Market This Week: Rate decisions, crude oil, FII flows, G20 Summit, other key things to track Zee Business",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWGV4YnBTVzgxblBiTjBsVGo0ZElDS29JNXpNX0tDSTF6a2NreUM1VEVVNDRYTndOaE9KUVVId09Gbmx3cEVoZWFmaVRKZW1sSWZqZElpWEN5ZFRRa0dIbGRfMWQ0YzJSX1RPLURVWkJDRHR0OTdwVmwzakRuRnNKRVU0em5IX2R2aW9HSXdiV2VxZy1ZX2lWQllQUzBLTUlSVVVsc21xSGxTVmQ4XzM2cUR0WWFJSTdlcXUw?oc=5",
+  "ts": 1797146730,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.79
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India's Russian Crude Oil Imports Plunge 41% In Value - NDTV Profit",
+  "text": "India's Russian Crude Oil Imports Plunge 41% In Value NDTV Profit",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjllQkZqSndFbVhiSjB3M0w0RWZORUxxZGJqd1Q4bmtuSnVNOE91N1VxcnpKOGEzLW1wOFJRcFAza0R2aThnVXUtdzN4bHc4ZG03aWRUTHRBOUFLQkliWVE1MDd2Z2lqUWN3VXRvQUJaeEtqV0sxVkZkMlE0eV9peER0cjlJSlRTRm1INkkyYVRZQ3pzMUdCcFpCUFRRSkJjdFNSVkRGQdIBrwFBVV95cUxOUWVvMm1JbkUxNDZvQkpzaHRzYTBzNlFZc0tNajU5VDhmaEJDc1hOOVhoZXpOWUVwZkd4TU9jWXo2NHFnRm5FdFlPWnNMRzNyeE1SV2VpMnFybWtjUGpIWFRkTm1qbGEwaHpLd1kyWDUxbXZTVUdVbDFZUzBvTVdFQlZBUXV5VDVRY0xYM0c0SG9QUVNUeWpYcVMweWFsTlNyNy1GZUxqSnJ4Wk1yZGY0?oc=5",
+  "ts": 1797141631,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.743
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 100.004 — -3.99% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1797169430,
+  "engagement": 399,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 9.99
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 92.42 — -1.94% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1797169430,
+  "engagement": 194,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 7.9399999999999995
+ },
+ {
+  "source": "weather",
+  "origin": "open-meteo",
+  "title": "Cold alert: Ludhiana (Punjab farms) — 1 of next 14 days (peak 4.7°C min on 17 Dec)",
+  "text": "Forecast window 13 Dec–26 Dec. Who is affected: winter wear, heaters and geysers, cold-related illness, frost risk for crops.",
+  "url": "https://open-meteo.com/en/docs#latitude=30.9&longitude=75.85",
+  "ts": 1797169430,
+  "engagement": 1,
+  "label": "1 alert days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "textiles & apparel",
+   "cooling & appliances",
+   "healthcare & pharma",
+   "agriculture"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Ludhiana (Punjab farms) — PM2.5 daily mean up to 136 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1797169430,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ }
+]
