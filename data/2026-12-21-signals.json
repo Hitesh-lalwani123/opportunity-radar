@@ -1,0 +1,1572 @@
+[
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "7 Claude AI Side Hustles That Actually Paid Me (Up to $100/Day)",
+  "text": "These are the 7 Claude AI side hustles that actually paid me up to $100/day. 🔗 Full Blog Breakdown (7 FREE Claude Skills): https://shorturl.at/6UXSQ 🔗 Connect Claude AI to Higgsfield: https://shorturl.at/rM8mw I’ll walk you through each one step by step, showing you what to create, how much it costs, and where to find people willing to pay for it. I’ve also created a ready-made Claude Skill for",
+  "url": "https://www.youtube.com/watch?v=V2sl2vjce1w",
+  "ts": 1797782406,
+  "engagement": 198,
+  "label": "3,349 views · 20 comments",
+  "pain": [
+   "willing to pay"
+  ],
+  "score": 8.211
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Sold Out!",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=JGHSKKYf0aQ",
+  "ts": 1797752338,
+  "engagement": 125,
+  "label": "4,577 views · 1 comments",
+  "pain": [
+   "sold out"
+  ],
+  "score": 7.615
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: I built an HTML tool that decodes HN comment history",
+  "text": "Hello HN, This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet binge back in 2014, for reference. [0]. Anyway, I finally put together a project that I've been ideating for a long time, and it's called \"Hindsight: Everything you've said on Hacker News.\" This tool pulls all your comments, and then builds a prompt that you can paste into any LLM of your choice; it pulls a small sample of relevant comments using a round robin formula. I decided to build this because HN has been the only 'social media' that I've consistently had for almost a decade now (I've cycled through so many reddit accounts that I've lost track, and deleted them all for good earlier this year. Never had anything Meta platforms related since 2018.), so it is a fantastic candidate to analyze shifts in my own taste, judgement, interest and beliefs, per my comments. The very first search tool I tried found 61 of my 272 comments and that frustrated me, so I decided to build my own. It uses HN's API on Firebase [1]. It samples comments using a round robin formula (explained in \"why I built this\" page on the site) I hope you like it, and I hope you uncover new, interesting insights about your own shift in tastes, interests and your perspective, over the years, per your comments here on HN. There are also some sample accounts you can analyze, including sama (Sam Altman), pg (Paul Graham) and gdb (Greg D Brockman). Please let me know what you think, and improvements you feel could add value. All processing is done on device. Best, Abi [0] https://news.ycombinator.com/item?id=8710006 [1] https://github.com/HackerNews/API Disclosure: Claude (Opus 5.5) helped me build it, and Codex (Astra 6.3) reviewed it, before my own tests.",
+  "url": "https://news.ycombinator.com/item?id=50983680",
+  "ts": 1797813836,
+  "engagement": 4,
+  "label": "4 pts · 0 comments",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 6.502
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How to Find SaaS Ideas That Companies Will Pay For 🚀@baileypumfleet",
+  "text": "What if your next million-dollar startup idea is hiding in a company's existing budget? In this podcast clip, Bailey Pumfleet, co-founder of Cal.com, shares a practical business strategy for entrepreneurs, SaaS founders, and developers looking to build products that customers are willing to pay for. Imagine a company spending $3 million annually on Salesforce. What if you could offer a solution",
+  "url": "https://www.youtube.com/watch?v=fRwx1QfNhKA",
+  "ts": 1797767813,
+  "engagement": 16,
+  "label": "839 views · 2 comments",
+  "pain": [
+   "willing to pay"
+  ],
+  "score": 6.367
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Meesho Seller Ko Wrong Return Se Kitna Nuksan Hota Hai?",
+  "text": "Meesho par online selling karte waqt Wrong RTO aur Wrong Customer Return milna ek seller ke liye kaafi frustrating ho sakta hai. Lekin kya in returns ki wajah se business mein bahut bada loss hota hai? Is video mein maine apne 1200+ dispatched orders ka real experience share kiya hai. Ab tak mujhe 2 Wrong RTO aur 3 Wrong Customer Returns mile hain. 2 claims file kiye, jinmein se 1 claim approve ho",
+  "url": "https://www.youtube.com/watch?v=9a9mq5048lM",
+  "ts": 1797762194,
+  "engagement": 13,
+  "label": "446 views · 2 comments",
+  "pain": [
+   "frustrating"
+  ],
+  "score": 6.18
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Is there any organization working on ensuring open intelligence?",
+  "text": "I'm a nervous optimist. On the one side, we have huge trillion dollar+ corporations like Anthropic, OpenAI, and Google, hoovering up as much intelligence as possible and building whatever walls they can around it. Right now, the local community is 6 months behind, but it's clear that is a side-effect of political and economic conditions of the US and China race - I am nervous about relying on those in the future. This is obviously a one way road - if the elite (social, economic etc) can sequester access to committed intelligence, disparity will grow. We are seeing a push in the House and Senate now to do formalize this. One problem is that many of the people that would be against it are also against AI in general (for understandable reasons). The position that \"we want the promise of AI, *and* we want it to work for people\" is something of a lonely one. Does anyone know of community organizations similar to say, FSF or EFF, that are both reputable, and making an organized effort to push back against the incoming wave of legislation? Something that I can get involved with and start working towards? As an aside, what else can we do? One thought I had was trying to find if there is grant money to make something like DGX Sparks available at my local library so people could go and use LLMs without having to participate in the cloud ecosystem and hand over all their data. Curious what other ideas the community might have.",
+  "url": "https://news.ycombinator.com/item?id=50981684",
+  "ts": 1797800629,
+  "engagement": 3,
+  "label": "1 pts · 1 comments",
+  "pain": [
+   "is there any"
+  ],
+  "score": 6.147
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Become the Bridge 2027",
+  "text": "Be the bridge in 2027. You don't need capital, inventory, or a complex product to start a business. You just need to connect someone who has an urgent problem with someone who knows how to solve it. That is the simplest business model in the world: • Find a real pain point • Find a reliable solution • Bring them together and take a cut Stop waiting until you feel \"ready\" or have money saved up.",
+  "url": "https://www.youtube.com/watch?v=aYuCUE2XyJs",
+  "ts": 1797797160,
+  "engagement": 5,
+  "label": "296 views · 0 comments",
+  "pain": [
+   "pain point"
+  ],
+  "score": 5.915
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Any Alternatives to Electron?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50974959",
+  "ts": 1797758380,
+  "engagement": 3,
+  "label": "1 pts · 1 comments",
+  "pain": [
+   "alternatives to"
+  ],
+  "score": 5.756
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: B2B Leads with Claude #ai #skills",
+  "text": "Is there any open source ai for education. In schools to manage time table, scheduling school events, settings UT, and other examination with marking scheme with result analysis which identify the weak concepts for every individual students and planning to upgrade each students skills",
+  "url": "https://www.youtube.com/watch?v=D6dY4zgZjtU&lc=UgzD5RnsjV3Bm96tEhJ4AaABAg",
+  "ts": 1797831970,
+  "engagement": 0,
+  "label": "0 likes",
+  "pain": [
+   "is there any"
+  ],
+  "score": 4.992
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Would you invest with a firm that attracts more than its share of complaints? - Investment Executive",
+  "text": "Would you invest with a firm that attracts more than its share of complaints? Investment Executive",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdmxUU1VjY2RpOXJCc3c3UHRvVFFsQ0s4WWhpVUl5ZXpfbG1hN2ZUOTFwTUNvaDJiR1JhbUxZU3NyeGMzU0owdkI5V2xCUXdFWTZ5MVhETGNSMm4yWWllZWp4Ul9yTXBkY3Z4ZzlNWGxZVUNGZDh6NkVuQlIwS3FIQ0hhbEtJVjFVNml5a0hUYU44RVlEVkRGUGp0RkExVjZuRE5LaTV6aUE5UERUSnZxNGl1eXJBT0NVeGFvR2lub3FwejA0Uk9zUGtOa01xVE9XSkpOMGJxaWhkbmZJSkNVVA?oc=5",
+  "ts": 1797829920,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.973
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "New e-Consumer app allows consumers to compare prices, file complaints - Stockwatch",
+  "text": "New e-Consumer app allows consumers to compare prices, file complaints Stockwatch",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTk40QXhHWklla0pSMWFubFZkc0gycHJUN19ZVzg0OGw1ajg2NVc2YUQxV0syYjdweEFaTUpNRXVVZlVPX3VCVHpVNk9YNWc3TkNucko2MXBCdVRDRVNpWVRZM0hMNXltQ2JfTTZNQWwwcWpKdUN4TmxTNUJGUE1FV2gxSER6ZHBwRkQ1cnNjMTdYZF96U2tmZ3NyWEY1M3hyUzlvOFZPT0I1Qzg?oc=5",
+  "ts": 1797826800,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.944
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Safaricom addresses customer complaints over fast-depleting data bundles - People Daily",
+  "text": "Safaricom addresses customer complaints over fast-depleting data bundles People Daily",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXRVUlVZcDVNMWVwOEtZUldQVGIwN3BJbUVMd1FFOWhuVEtqTEdCOTR0MkVZdjQ0bjZXUHpnNFpCN3ZWYXBQR2hGOHo0TWl4bFZkTmVjRTdZU2hWT2tqS1FwMWtNMUJtR1RVZWMwOUh3VTNnb21tQ0NEbWRwYjZjSG42TVpqdk5zN3djaWFaeWRGbllyVEwzQUxwdFVRYTZSeThiQ2kwSlg1M255RVE?oc=5",
+  "ts": 1797823794,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.916
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Adebayo: Data Depletion Complaints Are Real Just As Consumers Can Audit Their Usage - New Telegraph",
+  "text": "Adebayo: Data Depletion Complaints Are Real Just As Consumers Can Audit Their Usage New Telegraph",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNDZKaFBoRTNlTlRnWFVTUmw1VjJlSnQySkFkWVpVX3EzVXFfMzJ2V2lXWE5TSVpWdmRjVWVsYVlYWUVUckY1UWV1MG5PMDYwX3BwYjRwblBnNXktSnhtbEZCQkhkdzM4NEFhajhBa3c2S3M3RE9GbjQ5dFp1dmNjQjBHaUxDQU1SeWxIQmtkSm1UUVk1dWRfZEVmRWlGN2QyS1dWQy1pZDZ0bURKRzRB?oc=5",
+  "ts": 1797812371,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.811
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Why Xi Jinping was reportedly frustrated by India’s stock market performance - The Financial Express",
+  "text": "Why Xi Jinping was reportedly frustrated by India’s stock market performance The Financial Express",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbzRTRDI4aGJkUXRnLUNkNDhuMUt5WjkyNmZQNEVsS0NTekc0ZG1Oc240Rk1jc0pONUdZZGU0Ui1IVGo4M2VieThEY2JRaFBSOWJ4ZVVGaE0wRVNfVk04aFo5b0hZa3hJbkdCYzU1SGxtbTZGclBtUWJQVkl2alZiZlc5cjRQT2NibGJLWDRMNUxGc0hVYjdnUkQzbDd4XzdaZTF0NXZoamF6U2ctblkyekRQcmN1MmtVc1Z1b2picE1oUW9yNWVRQXBIamR6UDIzbDVwdlZFQkg1dVBxa1HSAeQBQVVfeXFMUFgyUGU0XzV6VmF1QmdzdlNTUDNtamd2X0Q3WlVQRWhIWWVGeGd1dng2QXE3ajFJbldSYXpEOHIwVHM2bmZuTmJPV3I5cXJtdHpQdlpuSEJGWUZteTR3MHUwbVVLR3lKak1XNloyXzc5UFZ0Mk9WX2pYR0dma0t3N0JYT1JIY04xRnZRWlA0cV9EU0p1WV9aWHFPczBVaWk5SklxYlRaei1IQWdaUGZybnJuNE95VmowZEg3UjZfWE9JNGF5SmZzSUFDWEtEMFNYNUY4d1dJcm1tMTlxdjRUM0dockZx?oc=5",
+  "ts": 1797811200,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 4.8
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "See which US airlines have the most discrimination complaints - NewsNation",
+  "text": "See which US airlines have the most discrimination complaints NewsNation",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVFfZVh6ZTBnVW5NY1ZTMWlWc3BMcmNNQUxQek56aEpUd2dnVDRqZVhtdG5EYUhCUVJyU1k1bE94bkZpNF9oTXI3dzkyMWFwUjNUXzRFUjFwM296Y25keHI4RGhwdkhXZTdOMVluY25HTjR6QjB3QjNMYzBVUHk5Zkg0cmhlOWlC?oc=5",
+  "ts": 1797806240,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.754
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Aavin customers in Tiruchi face milk shortage - The Hindu",
+  "text": "Aavin customers in Tiruchi face milk shortage The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdEU1Y2dTa2dQVHdBeFplUUFGaXIyUVBFdnpRM3p6UXRlV2VqOWhCS0oyX2ZsM1lFenpUWlZUSE10MWRaQVFhdzZKRVM3U1hxU0VORHI2eldhZU10WUM4SnQtR3RQejE4MkNrNllQd1UzNWxXMDVsRnp5UTJNTVJMdFVIX0pRWFpqcXE1UUFZQUJuVHJUZk1oelFjMEZsNFRqOUF3UXlMdkJtQkdsLVNmMjdSWERyZ3ZR0gG_AUFVX3lxTE94ZFg1WFhQaldDVHFuTmRsSjNmZXJaZlFrRnJpVXM1M0xkWkVJeXJRTUlYS3dlMTVXRERaYks5eGVGZlRmc21FbWdNUS10M0JxTXRLZkZpR3poTTRjdkF6SkdBWFdRYXBjcnF6cFBEVFFaYXh4MUkyallkeFNCY2lqSEhZSWFvSHNwOUFPVmZTVC0wRDlfWkRCcG9sNmd5Y3JxcE9COFVvZE0yWjdEWjFob28tX2Y5YnRnR3dwTUJ3?oc=5",
+  "ts": 1797779165,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.503
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "The Brain Song Consumers Reports (2026-27) Legit or a Scam Honest Review & Complaints.png - The Arab Tribune",
+  "text": "The Brain Song Consumers Reports (2026-27) Legit or a Scam Honest Review & Complaints.png The Arab Tribune",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQlZLNWo5VVZsd0VYbjFockZCTzhGLU51Y2VYM3p0N3p3YV9YZmpmNFY5YXhtRWI5WE1BWmNEN0o0dzhNcFZSR05Jakl6MzFXTjc0M2pScWtXMkxsSkpPQWtvd0cxR2o4VzNJNW5URG1BRlNmRWZPVTg3T2pJeW9faXV3ZTBRYWVPaEtjT1RpdFJtdWNEb3RQU1lWVTdFN3gxeXNwWHJTRTNPNWtGeWtxZmlXalZWam4zVHkzTzZUQkwxWUMyNFZQT2FSbjh0QVNFaFVMVERHT3Y0eE9rbWxvS1NERG9UODJlc3JpV3BjQUNEN3NVRUNr?oc=5",
+  "ts": 1797761312,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.338
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "'Just because there isn’t a smile doesn’t mean it’s rude’: S’porean hawker urges customers to be understanding after service complaints - Mothership",
+  "text": "'Just because there isn’t a smile doesn’t mean it’s rude’: S’porean hawker urges customers to be understanding after service complaints Mothership",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbnZlaUFpSTNhVTZDM1lsVzFBNm5uTWp2OVFVbTNqMWFnSlBVczBQVjF1ZUxyM2dEZ2kxSTBtQnY3LW5odHF2V3M4QkVzOHVnSFhEU25XZ2VtODJTV0JmX0N5Sk1Lb1hfTWxXaTRFWTlCWU9vVmFGbk9DMXFwVnFXQzlYanh3TDRhTFBZT1lXd2RUcUtVWWY2dWs4NXF2Q0ZFa0tQQlRiNHRGV0FfcnMxTXdNZ2pra2hWX1dFZW9nZGRibE95dkE3amFzdGhGRkgxQXNNVDF0ZTIwTTJNTXBwcXJfMm9iX0IzMW1yeG0wNW8?oc=5",
+  "ts": 1797755727,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.286
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "\"Too expensive\" usually isn't about price #marketing #sales #smallbusiness",
+  "text": "\"Too expensive.\" Three words every business hates. But price is rarely the real problem. Maybe they can't afford it, don't see the value, don't trust you, or have something more urgent. Review your last ten \"too expensive\" objections and sort each one. If only one or two are real budget problems, discounting is the wrong fix. Chapter 8 of \"The Customer Is Not Your Problem\" by Mahibur Rahman. Free",
+  "url": "https://www.youtube.com/watch?v=XMAO_WqMLdY",
+  "ts": 1797748189,
+  "engagement": 0,
+  "label": "23 views · 0 comments",
+  "pain": [
+   "too expensive"
+  ],
+  "score": 4.216
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What are your predictions for 2027?",
+  "text": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 2018: https://news.ycombinator.com/item?id=16007988 2017: none? 2016: https://news.ycombinator.com/item?id=10809767 2015: https://news.ycombinator.com/item?id=8822723 2014: https://news.ycombinator.com/item?id=6994370 2013: none? 2012: https://news.ycombinator.com/item?id=3395201 2011: https://news.ycombinator.com/item?id=1970023 2010: https://news.ycombinator.com/item?id=1025681",
+  "url": "https://news.ycombinator.com/item?id=50977627",
+  "ts": 1797779161,
+  "engagement": 2541,
+  "label": "459 pts · 1041 comments",
+  "pain": [],
+  "score": 8.675
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Block Anthropic traffic from your websites",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50976255",
+  "ts": 1797770243,
+  "engagement": 2718,
+  "label": "1492 pts · 613 comments",
+  "pain": [],
+  "score": 8.663
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Goodbye, Anthropic",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50983207",
+  "ts": 1797810636,
+  "engagement": 1760,
+  "label": "904 pts · 428 comments",
+  "pain": [],
+  "score": 8.584
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50980867",
+  "ts": 1797796325,
+  "engagement": 957,
+  "label": "611 pts · 173 comments",
+  "pain": [],
+  "score": 7.817
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Anthropic's developer backlash has officially broken a GitHub record",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50983734",
+  "ts": 1797814208,
+  "engagement": 765,
+  "label": "397 pts · 184 comments",
+  "pain": [],
+  "score": 7.75
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50983657",
+  "ts": 1797813677,
+  "engagement": 729,
+  "label": "439 pts · 145 comments",
+  "pain": [],
+  "score": 7.695
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Future of AI?",
+  "text": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?",
+  "url": "https://news.ycombinator.com/item?id=50977135",
+  "ts": 1797775958,
+  "engagement": 908,
+  "label": "170 pts · 369 comments",
+  "pain": [],
+  "score": 7.574
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50984048",
+  "ts": 1797816652,
+  "engagement": 446,
+  "label": "328 pts · 59 comments",
+  "pain": [],
+  "score": 7.211
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Freela em uma formatura 🎓 #vlog #eventos #freelance",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=caVo32V4dTQ",
+  "ts": 1797816323,
+  "engagement": 6715,
+  "label": "36,200 views · 62 comments",
+  "pain": [],
+  "score": 6.97
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50984235",
+  "ts": 1797818311,
+  "engagement": 323,
+  "label": "165 pts · 79 comments",
+  "pain": [],
+  "score": 6.891
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50982994",
+  "ts": 1797808717,
+  "engagement": 344,
+  "label": "164 pts · 90 comments",
+  "pain": [],
+  "score": 6.867
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "3FS: High Performance Distributed Filesystem",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50979897",
+  "ts": 1797790976,
+  "engagement": 392,
+  "label": "276 pts · 58 comments",
+  "pain": [],
+  "score": 6.839
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50984133",
+  "ts": 1797817519,
+  "engagement": 296,
+  "label": "138 pts · 79 comments",
+  "pain": [],
+  "score": 6.793
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Anthropic designed Rattle to prevent ML research",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50984921",
+  "ts": 1797822548,
+  "engagement": 266,
+  "label": "158 pts · 54 comments",
+  "pain": [],
+  "score": 6.728
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50983461",
+  "ts": 1797812536,
+  "engagement": 221,
+  "label": "123 pts · 49 comments",
+  "pain": [],
+  "score": 6.443
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "40C3 – Schedule Calendar",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50975293",
+  "ts": 1797762000,
+  "engagement": 323,
+  "label": "235 pts · 44 comments",
+  "pain": [],
+  "score": 6.369
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Testing @zackdfilms’ Business Idea",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=mMQkxOQTUBk",
+  "ts": 1797805519,
+  "engagement": 3201,
+  "label": "98,413 views · 33 comments",
+  "pain": [],
+  "score": 6.356
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "A 17 year old macOS bug",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50979750",
+  "ts": 1797790276,
+  "engagement": 233,
+  "label": "191 pts · 21 comments",
+  "pain": [],
+  "score": 6.292
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Eel Fish Farming Can Be a Profitable Business! 🐟💰 #EelFarming #FishFarming #shortsfeed",
+  "text": "Eel Fish Farming Can Be a Profitable Business! 🐟💰 #EelFarming #FishFarming #shortsfeed Description: 🙏 Respect to the original video creator for sharing this interesting aquaculture idea! Wow! Eel fish can also be raised using a farming system, just like other fish. Instead of keeping them in a natural pond, farmers can arrange separate blocks or sections for raising eels and managing their gr",
+  "url": "https://www.youtube.com/watch?v=x5_oHpaoR7s",
+  "ts": 1797733943,
+  "engagement": 6325,
+  "label": "471,008 views · 1 comments",
+  "pain": [],
+  "score": 6.166
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50984976",
+  "ts": 1797822884,
+  "engagement": 154,
+  "label": "58 pts · 48 comments",
+  "pain": [],
+  "score": 6.165
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "500/-THE KAPRE LEERHE STORE | Latest Fashion & girls Collection 👗✨ | #Shorts #viral #fashion",
+  "text": "📍 THE KAPRE LEERHE STORE 🙏 Welcome to THE KAPRE LEERHE STORE ❤️ Yahan aapko milenge latest fashion, new arrivals, trending clothes & clothing collection ke videos. 👗✨ 🛍️ THE KAPRE LEERHE STORE ✨ Latest & Trending Clothing Collection 👕 Quality Products | Best Collection 📦 All India Delivery Available order karne k liye Telegram pr message kare. 📲 ORDER ONLY ON TELEGRAM username. 👉 @MADLOOKCOLL",
+  "url": "https://www.youtube.com/watch?v=CIUn_1z-p4w",
+  "ts": 1797748200,
+  "engagement": 4793,
+  "label": "152,451 views · 0 comments",
+  "pain": [],
+  "score": 6.105
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Idée business dans les stations de lavage",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=qVw3oUAMQy0",
+  "ts": 1797775235,
+  "engagement": 2844,
+  "label": "55,724 views · 6 comments",
+  "pain": [],
+  "score": 5.993
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50979538",
+  "ts": 1797789264,
+  "engagement": 176,
+  "label": "136 pts · 20 comments",
+  "pain": [],
+  "score": 5.992
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Do you see the logic here?",
+  "text": "Oh yeah, comment EMAIL to join 30k other freelancers getting free weekly strategies emailed to them!",
+  "url": "https://www.youtube.com/watch?v=NTs1xdgS8pg",
+  "ts": 1797731317,
+  "engagement": 4878,
+  "label": "165,937 views · 65 comments",
+  "pain": [],
+  "score": 5.961
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+  "text": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2: click click ... click click click click ... click click Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter. The video stops, then the credits scroll up over a black background with rainbow-coloured text. Tested on Windows NT 4.0 Build 1381, service pack 6. mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes SHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1 Resource MMSCR/MMS is 1,100 bytes in the build I have Arrays are at file offsets 0x108C0 / 0x108E0 Click check is at file offset 0xCB1E (VA 0x7641CB1E) To test this on your own copy: 1. Locate the DLL. On an installed system, it's %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it's compressed as \\I386\\MCIAVI32.DL_ (use command \"expand MCIAVI32.DL_ mciavi32.dll\" to decompress). 2. Check the resource (no disassembler needed). The credits sit in a custom resource of type \"MMSCR\", name \"MMS\", XOR-encrypted with a running key, 0x80 | (i & 0x7f). With Python and pefile (pip install pefile): python -c \"import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)=='MMSCR'][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&127) for i,b in enumerate(d)).split(b'@')[0].decode('latin1'))\" MCIAVI32.DLL If you don't have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run: python -c \"import sys;print(bytes(b^(128|i&127) for i,b in enumerate(open(sys.argv[1],'rb').read())).split(b'@')[0].decode('latin1'))\" MMS.bin 3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window's procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L\"MMSCR\". If anyone has seen this before, let me know in the comments.",
+  "url": "https://news.ycombinator.com/item?id=50983558",
+  "ts": 1797813004,
+  "engagement": 127,
+  "label": "77 pts · 25 comments",
+  "pain": [],
+  "score": 5.874
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50977377",
+  "ts": 1797777615,
+  "engagement": 174,
+  "label": "146 pts · 14 comments",
+  "pain": [],
+  "score": 5.872
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Une idée solo business de couvre-murs",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=TK1ykAYXkQI",
+  "ts": 1797789614,
+  "engagement": 1685,
+  "label": "48,038 views · 7 comments",
+  "pain": [],
+  "score": 5.763
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "A Creative Cafe Business Idea That Attracts Everyone!",
+  "text": "দুবাইয়ের RC Cities Cafe & Gaming Venue এমন একটি ব্যতিক্রমী ক্যাফে, যেখানে শুধু কফি খাওয়াই নয়, বরং রিমোট কন্ট্রোল JCB, এক্সকাভেটর ও ট্রাক চালিয়ে বালির মধ্যে খেলার সুযোগ রয়েছে। এই ক্যাফের মাঝখানে রয়েছে বিশাল Sandpit, যেখানে ছোট ছোট নির্মাণযান দিয়ে বালি খোঁড়া ও সরানো যায়। শিশু থেকে শুরু করে বড়রাও এই অভিজ্ঞতা উপভোগ করতে পারেন। এটি একটি অসাধারণ Business Idea, যেখানে সাধারণ Coffee Shop-কে Experience-B",
+  "url": "https://www.youtube.com/watch?v=mREBPAUrA-Y",
+  "ts": 1797775934,
+  "engagement": 1679,
+  "label": "70,048 views · 4 comments",
+  "pain": [],
+  "score": 5.634
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Mixture-of-Loops Transformer",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50982646",
+  "ts": 1797806223,
+  "engagement": 83,
+  "label": "77 pts · 3 comments",
+  "pain": [],
+  "score": 5.372
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "3 UFC fighters made millions from side hustles",
+  "text": "Here is your full ready-to-paste package for this title. *IMPORTANT:* Is video me 2 risks hain. *1) Net worth galat bolna* — hamesha bolo *\"According to Forbes / Celebrity Net Worth, estimated...\"* *2) Conor ki whiskey ko promote karna* — TikTok / YouTube alcohol promotion par age-restrict kar deta hai. Bolo *\"ye uska business tha\"*, ye mat bolo *\"tum bhi piyo / khareedo\"*. Aur ye *financial advi",
+  "url": "https://www.youtube.com/watch?v=gOpDZoRdg_I",
+  "ts": 1797737613,
+  "engagement": 1710,
+  "label": "43,358 views · 1 comments",
+  "pain": [],
+  "score": 5.292
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Iskierka – programming language for synthetic data generation",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=50981562",
+  "ts": 1797799991,
+  "engagement": 74,
+  "label": "66 pts · 4 comments",
+  "pain": [],
+  "score": 5.196
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "They Created India's Craziest Innovation! 😱",
+  "text": "Chennai Resident IIT Madras Students crazy innovation is going viral across the internet, leaving everyone shocked by their unbelievable creativity, engineering skills and extraordinary business mindset! 🇮🇳 These young Indian engineers came up with a revolutionary innovation that could completely change the way houses are built in India. But what they actually did with this futuristic technology",
+  "url": "https://www.youtube.com/watch?v=WijzkcKj5tQ",
+  "ts": 1797775531,
+  "engagement": 881,
+  "label": "25,087 views · 14 comments",
+  "pain": [],
+  "score": 5.182
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "punya kesempatan saat umroh, ide bisnis pun terpikirkan.",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=ceRBtoMZjDI",
+  "ts": 1797742884,
+  "engagement": 1284,
+  "label": "76,116 views · 6 comments",
+  "pain": [],
+  "score": 5.141
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "프리랜서+대형견의 아침 기상 루틴 ㅋㅋㅋ",
+  "text": "#보더콜리 #보더콜리라이프 #보더콜리유튜브 👇와드 밥 주기👇 https://www.youtube.com/channel/UCqGJk_l1JFFMeYd803OHaYg/join - - - [인스타그램] ward_bordercollie [정보] 이름: 와드 ward 생년월일: 2020년 4월 9일생 성별: 여 종: 보더콜리 블루 트라이멀 (더블멀X / 소안구증X)",
+  "url": "https://www.youtube.com/watch?v=qZNpr7ToNdo",
+  "ts": 1797771632,
+  "engagement": 864,
+  "label": "18,056 views · 22 comments",
+  "pain": [],
+  "score": 5.133
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "แตงโม 7 บาท ขายได้ 70!",
+  "text": "Smartest watermelon hack ever! Turning a cheap watermelon into a 10x profit fresh juice served right inside the shell. Simple, refreshing, and genius! 🍉✨ #WatermelonHack #BusinessIdea #StreetFood #ViralIdeas #shorts",
+  "url": "https://www.youtube.com/watch?v=6_Y4gAvPdIE",
+  "ts": 1797736516,
+  "engagement": 1338,
+  "label": "56,558 views · 21 comments",
+  "pain": [],
+  "score": 5.111
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The Indian Brand Turning Trash Into Gold",
+  "text": "The Indian Brand Turning Trash Into Gold Kerala's coconut shells were burned as fuel or dumped as waste. One Indian brand turned them into premium bowls, planters and decor that now sell mostly overseas. This is the story of how Thenga made waste worth something. #Thenga #BrandStory #WasteToWealth #IndianBrands #Shorts __________ Contact Instagram - Me.arpitshukla Email - Arpitshukla1@gmail.co",
+  "url": "https://www.youtube.com/watch?v=yFqoQaJafb0",
+  "ts": 1797751832,
+  "engagement": 929,
+  "label": "25,893 views · 4 comments",
+  "pain": [],
+  "score": 5.0
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "78 Items That Sell on EBAY and Make Money Daily in 2027",
+  "text": "What will sell on eBay in 2027? I'm sharing real eBay sales from my store, showing what each item sold for, where I sourced it, and how long it took to sell. From profitable Goodwill finds and thrift store BOLOs to garage sale bargains, estate sale treasures, vintage collectibles, toys, and electronics, these are real examples of items you can buy low and flip for a profit. If you're looking for",
+  "url": "https://www.youtube.com/watch?v=7Za4VEqFM2k",
+  "ts": 1797782420,
+  "engagement": 588,
+  "label": "8,826 views · 37 comments",
+  "pain": [],
+  "score": 4.965
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "ఎవరూ కొనని స్థలం = ₹27,500/నెల | Parking Business Idea Telugu (3D)",
+  "text": "మీ ఏరియాలో ఖాళీ ప్లాట్ ఉందా? దీన్ని చూసిన తర్వాత అమ్మాలనిపించదు. తుప్పలు పట్టిన చిన్న ఖాళీ స్థలాన్ని రవి కేవలం ₹40K–₹60K సెటప్‌తో నెలకి ₹27,500 కలెక్షన్ వచ్చే పార్కింగ్ బిజినెస్‌గా ఎలా మార్చాడో ఈ 3D ఎక్స్‌ప్లైనర్‌లో చూడండి. JCB క్లీనింగ్, గ్రావెల్, ఫెన్సింగ్, గేట్, 2 CCTV కెమెరాలు, లైటింగ్ సెట్ చేసిన తర్వాత 8 కార్లు & 15 బైకుల ప్లానింగ్‌తో — చిన్న ఖర్చులు పోగా నెలకు ₹22K–₹24K నికర లాభం ఎలా వస్తుం",
+  "url": "https://www.youtube.com/watch?v=dOQwOMcEb7U",
+  "ts": 1797726608,
+  "engagement": 1043,
+  "label": "31,392 views · 0 comments",
+  "pain": [],
+  "score": 4.846
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How to Make Money Online | NEW EARNING APP TODAY | Earn Money Online As student | MONEY EARNING APPS",
+  "text": "NEW EARNING APP TODAY | Earn Money Online As student | MONEY EARNING APPS | Make Money Online 2026 Want to know how to earn money online for students? In this video, I'll show you one of the best work & earn platforms where students, beginners, and anyone looking for an online earning opportunity can start working and potentially earn money from home 📩 Business Enquiries: - ksitti190@gmail.com",
+  "url": "https://www.youtube.com/watch?v=IgpKyfL9RRc",
+  "ts": 1797758872,
+  "engagement": 671,
+  "label": "3,193 views · 1 comments",
+  "pain": [],
+  "score": 4.839
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "카페 프랜차이즈 창업, 원가 상승에 대응하는 본사의 자세 #커피볶는시골커피 #카페창업 #프랜차이즈창업",
+  "text": "안녕하세요. 인싸맨입니다.☺️ 이번 ‘인싸맨이 간다’는 조금 특별한 장소에서 촬영했습니다. 바로, 지난 11월 부산 벡스코에서 개최된 프랜차이즈 창업박람회 현장인데요^^ 2004년부터 원두 로스팅과 콜드브루 제조 사업을 이어오고, 2021년부터 가맹사업을 시작한 카페 프랜차이즈 ‘커피볶는 시골커피’의 최민수 대표님과 직원분들을 만났습니다☕ 📍 전 매장에서 음료 한 잔마다 콜드브루를 증정한다고? 📍 22년의 커피 사업 경험과 데이터 기반의 로스팅 경쟁력 📍 슈퍼바이저 1인당 담당 가맹점을 20개 이내로 제한하는 이유 📍 가맹점별 매출과 세부 손익 데이터 관리 📍 원자재 가격 상승에 따른 가맹점의 부담을 줄이기 위한 노력 좋은 프랜차이즈가 되기 위해 무엇을 해야 하는지 알고 있는 것과 실제로 실행하",
+  "url": "https://www.youtube.com/watch?v=m2qDZfln4Ss",
+  "ts": 1797755976,
+  "engagement": 692,
+  "label": "63,128 views · 0 comments",
+  "pain": [],
+  "score": 4.834
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India-US Trade Deal May Boost LNG, LPG Supply - Construction World",
+  "text": "India-US Trade Deal May Boost LNG, LPG Supply Construction World",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORW1feTQ3eHdmNmFHaXdLZG5xYWZmQnpoaEpQTDkzLTJZWjMyeEROZFd0eHh2eE5HYm15dmwtYVlrRXJjMmo3WmxZZHZCWERPR2k3c0pNVDYwTHN0ZEx2WkRHODQ5aThPVzgwN19VZ2FqckZXZ1NtcGhnb3M1SkE2d0YwX0swM1dTT1lLUVlUcHZ3VGI4b3RNWTNINEdFeVpHT1dtbjBkWURSNXpQTk1nVWx3R25meDk2SS1UYkU2aUdOcEdaRzZaZjZta1J2Zw?oc=5",
+  "ts": 1797832221,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel",
+   "real estate & construction"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 6.994
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Consumer durables industry bets on 2027 recovery after margin squeeze, TV slump; AC prices set to rise",
+  "text": "The industry expects easing commodity prices, particularly copper, stabilising component costs and improving supply chains to support a recovery next year",
+  "url": "https://www.thehindubusinessline.com/economy/consumer-durables-industry-bets-on-2027-recovery-after-margin-squeeze-tv-slump-ac-prices-set-to-rise/article71840129.ece",
+  "ts": 1797831154,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "cooling & appliances"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.384
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Two ships carrying 40 Indian seafarers targeted in attacks; all safe: Sonowal",
+  "text": "While an LPG tanker was hit by a projectile while moored in the Gulf of Yemen, Red Sea, an oil product tanker was targeted in a drone attack near Khor Al Zubair Outer Port Limits, Iraq",
+  "url": "https://www.thehindubusinessline.com/news/two-ships-carrying-40-indian-seafarers-targeted-in-attacks-all-safe-sonowal/article71840066.ece",
+  "ts": 1797828193,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel",
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.357
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "FPOs bag ₹10.72-lakh bulk orders from Mother Dairy, Zepto post Delhi trade fair",
+  "text": "According to trade sources, Mother Dairy has placed a standalone order worth ₹5.94 lakh for makhana with Bihar-based Manigachimidas Farmer Producer Company (FPC)",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/fpos-bag-1072-lakh-bulk-orders-from-mother-dairy-zepto-post-delhi-trade-fair/article71838039.ece",
+  "ts": 1797827691,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.352
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Green hydrogen hits a buyers' block, producers seek govt support",
+  "text": "India’s ₹19,744-crore green hydrogen push is running into a demand problem. With the clean fuel still far more expensive than conventional hydrogen and projects stalling, producers want the government to incentivise industrial buyers or make its use mandatory.",
+  "url": "https://www.livemint.com/economy/green-hydrogen-demand-refinery-steel-fertilizer-budget-nghm-11797748124639.html",
+  "ts": 1797813010,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "solar & energy"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.216
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Budget an excellent moment to unify customs duties into 3 or fewer rates: Arvind Panagariya",
+  "text": "Panagariya urged the government to begin simplifying customs duties through a plan announced in the budget. He linked trade agreements to shifts in global politics and India’s move towards trade openness. Panagariya expects the pacts to support growth, manufacturing investment, exports and participation in international value chains. He argued import commitments alone do not indicate harm, because purchases require foreign exchange earned through exports.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/budget-an-excellent-moment-to-unify-customs-duties-into-3-or-fewer-rates-arvind-panagariya/articleshow/136904333.cms",
+  "ts": 1797795136,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.051
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India's Crude Oil Imports Fall 16 Per Cent in November - Construction World",
+  "text": "India's Crude Oil Imports Fall 16 Per Cent in November Construction World",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV0dyTFZfdzNqY1p2OGFKS25IRGNPaURmaG9pSjBEemxkVTdseXU5eE1fT1loVUxmMW12bFRhS2FURmI2R1l6VTRTaVhiWVd5WVNGTWhsZmxMRy1jcHlKZVhyLUZYNjZjaDBNaGxVWkQ4WmFMSlRidGszeVZ2VmpRWF9NU1lTbXgxMjRwZkQ0YWJ5WElNZFdER1pKSHZ3Z1JTZmxHU0Y2M0t2WFFGR05oQklhN05XV3Y2bVFNTjZRUElTQjd4X3c?oc=5",
+  "ts": 1797832258,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel",
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.995
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "India-EU Trade Pact Opens Zero-Duty Access For $33 Billion In Exports - Retail News Asia",
+  "text": "India-EU Trade Pact Opens Zero-Duty Access For $33 Billion In Exports Retail News Asia",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTN1d2FKWGd6TVNnUl9RRWYyWmRrSGpSMGxSckRhcGNoTjhvZ1ZUT2d2TE5sNGM3ckxpZEpMai02SnRtdzNaYjNKZURLZFk0NlE4ejNoeVdQNjZ5b3hueWxLU1FQYWFkaHhHVHUyNXlncGdDVkpVNi1KYkFkWW1VT2tseTZrc2xCQjVFVkVPZDlWNXFGVC1V?oc=5",
+  "ts": 1797830913,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fmcg & retail",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.982
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Rajasthan renewable energy body urges govt to resume accepting applications under rooftop solar scheme - ET EnergyWorld",
+  "text": "Rajasthan renewable energy body urges govt to resume accepting applications under rooftop solar scheme ET EnergyWorld",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQjlrRUdPX1k2a0hXRlh1TGxiQUZ3Unlxa3dzT2FpLVRxVE1FNG5GRVV1UVZna1hiVDhoTDBYaEVWRDNNUnJRbzhLVzVvaktwVUdZckVqUFJtNVQ4dTdsLTZQY2FXbXU5SjJUS3ZucjhxQ0U3d29QMXZ4LVJXb2ZQbkFsMThxQV9WbXNoSVdkOE11MUFQOURmYWxKejk3R2lOdUN2Y3p0bHNGQmJOb3k5SmxiaDdaZlZxdUpvU2YyZVRSSmFXSWJ4dFJRQ0FKOVA1Rl8wQ091ZXQ3V0JvLWttaldQOWNoQ1FObms4cDg1RmJXaEtWMkZaNWlGaVhYdWJu0gGGAkFVX3lxTE9pRzh0cEZRa1JuUHJfY0V3ek1JSmh1aDZ1NG5GdWtrX1BVaVo1ZWxuemtOem84N2N0ci1QSlpFVm1QLV84d2tSMlljWm1MV2FiOFJ0TXRIcDVMTkhUX0E2NGdLZC1MLU54Qi1vSVMwYnJ5aTJSRHhXRG1BZGJpS29ObmhOVklTa21MREYxWGRVdmR3ZkpfaTFsZmk4U19KOUlIbW8yQUNmbjZUMVZzZ1UyQVJxM25Yc0tPVnh5Z29UQ1BYOVNGWjZ2UFMwSlVNcWZVc0pnR2pHWHhxWWRUa25Jbnh4clYtY2pOazE2UUV3cDh4Y0liSWtjOHJLZV85OW0zY3lOS0E?oc=5",
+  "ts": 1797830568,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "solar & energy"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.979
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "New US Farm Act revives Texmati ghost, threatens India’s Basmati exports",
+  "text": "Washington’s strategies are to deny GI status for the Indian aromatic rice through the law and binding its trading partners from New Delhi claiming exclusivity of the aromatic rice",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/new-us-farm-act-revives-texmati-ghost-threatens-indias-basmati-exports/article71838140.ece",
+  "ts": 1797784509,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.953
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Chennai port bets on new cargo and transhipment business as it tides over geopolitical stress",
+  "text": "After losing 1.12 lakh TEUs following discontinuation of a major shipping service, port recovers through new vessel calls, incentives and cargo diversification",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/chennai-port-bets-on-new-cargo-and-transhipment-business-as-it-tides-over-geopolitical-stress/article71837549.ece",
+  "ts": 1797774868,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.863
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Budget 2027: Mohandas Pai says 75% of Indian jobs pay below ₹25,000; urges FM to focus on employment",
+  "text": "TV Mohandas Pai says India’s Union Budget should prioritize job creation, higher minimum wages in major cities and investment in Uttar Pradesh and Bihar. He also called for incentives to create jobs in the country’s poorest districts, citing a growing workforce and regional employment disparities.",
+  "url": "https://www.livemint.com/economy/budget-2027-mohandas-pai-says-75-of-indian-jobs-pay-below-rs-25-000-urges-fm-to-focus-on-employment-11797770232894.html",
+  "ts": 1797770961,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "jobs & gig work"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.827
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein - ET EnergyWorld",
+  "text": "Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein ET EnergyWorld",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZXFEMC1ZYTlhdGdjUFlac0tuaTJSOGs2SGo3MXdLVTh6eFo4ZHhGUDhJMDlQbUpCS3duam04QnBCdkktYXY4SjVSLU5hOHU1SmFOT0NBdHN5MUJTdDIwdGFndXVaeUUyUUlqUVRRRkJlaTRHNzlZOURCMk55U2lfRnN6NUF5cnBTd1BCR3dxX2swWTJrSXJSNFptVWdMV3VGeE1XZm1XSF95c0ZGb1ZqNmRBUWZwRlQ1QXhHaTY1dzd5TjBLeXcwQm9CZ0Z2QnctVDVmX2dueXR5MkQ3eE41OWtWUENDUldOLUxhTmN30gHzAUFVX3lxTE01MTM4UXRzTzlrNVhCakxGVFhIVFMzb0Y1c1l0RDBVQXdsaVpRVi04SThvMU5sUWhnY1FoenVuZjBtNHBCRm5DNVZVVDZOYm5kSTFCX1RGaW9OSkh5WFRER3NwRldWVmU3dmFOMG1GaGFUTmI5anhPTHpHSHBCWElpMER4enljZGczbWEwV0djUHY2dVp0RWxUczhDa2tTUlJaWklJektYSTdzazZDNWdkc3F0XzFadEZvV1hKQUU3MjVMNlBWamhWOWxHYlN2bTVuMUVTdDlLQWJ3a3JNbjk5TEJuZVBCa09oaWg4ckFkcnZaTQ?oc=5",
+  "ts": 1797811980,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "solar & energy"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.807
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "AI Funding Jitters and a Tightening Fed: Is Wall Street's 2027 Stock Market Optimism Overheated? - BigGo Finance",
+  "text": "AI Funding Jitters and a Tightening Fed: Is Wall Street's 2027 Stock Market Optimism Overheated? BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kbDFkdjNkdnU2UnczdmxYSUtwb2JtSDMwSUJReFhBb1dzTFRVODZ2djNMSy1JM2g4WTdLcG1Rby1rNHlYUmdSWXJmWF85RkJhRUZySy1vMWRDV0did0N4SDdZbzVvb05ITklEX05SbVB1alZyTWc?oc=5",
+  "ts": 1797804300,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.736
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Lower customs duty on raw materials for components to reduce imports: Elcina",
+  "text": "The electronics components makers body has demanded an extension of ADD exemptions on bare PCBs for the automotive sector on par with mobile phones to build domestic competitiveness",
+  "url": "https://www.thehindubusinessline.com/economy/lower-customs-duty-on-raw-materials-for-components-to-reduce-imports-elcina/article71837701.ece",
+  "ts": 1797755101,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.68
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "How automation is redefining the future of fertiliser manufacturing in India",
+  "text": "Intelligent operational planning, beyond production capacity, will play an important role in determining the future of the fertiliser industry",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/how-automation-is-redefining-the-future-of-fertiliser-manufacturing-in-india/article71834298.ece",
+  "ts": 1797739250,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "manufacturing"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.533
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "Global Monetary Tightening — Central Banks Accelerate Rate Hikes Amid Persistent Inflation - The Korea Daily",
+  "text": "Global Monetary Tightening — Central Banks Accelerate Rate Hikes Amid Persistent Inflation The Korea Daily",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SOWlwRUg2UWdubXZBejdOMTg4MUF5WWJ5ZGZQQWVnUUtVOGgtQmlZeUdCdlg5d0hWdU9HdHVOcV9mdHItdDJaa2gwUVlyazNFcHphVXN2MldsLXJBbnRlY3VFRQ?oc=5",
+  "ts": 1797781464,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.524
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Manufacturers Opt For Fuel-Efficient Vehicles As NITI Aayog Aims To Reduce Transport Sector's Oil Consumption - Jharkhand State News",
+  "text": "Manufacturers Opt For Fuel-Efficient Vehicles As NITI Aayog Aims To Reduce Transport Sector's Oil Consumption Jharkhand State News",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbGl4a3U4c3ZodVB2aENsRGRrYzBFdlJQRkhWNmFMT3ppV3VIeUV3clFHVHExM28tc19FaUcyejhDVWk0R0o2WURaSlY2QkhYRHpna1FwZzNjbHBtVUdnT3ktM1ZYTWp2amNIM1ZZOHJmcGgyeUZSNWdRbDNXUXhCOGMwVHVwS0hJcUZ2Y3JBUE05UEt0R0FrWGxSelFtb1dOTlJkMm9rbTVreWxiNkxCY2J4NmlJQ09CWkhhLVFSVElLWUludkNMOWR1Q29aN0hNQkVKaGE5ZGUweDBzZXFuSnItOVR4ejNZZmQ0eGdjaExCLVk?oc=5",
+  "ts": 1797766985,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.39
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank - ET EnergyWorld",
+  "text": "Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank ET EnergyWorld",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY3FfNWdjQVo2ekljNWd2TEcxNkt1MUNzZHJ2MHhjemdVX0xvRXRiUUg4eVhNdDBqWlZmRzR0MmNCNUJpTkVXbFhwTXdRM25qNUdabHpXc2VJdUtJRjVrOXBhZmUxQVMyX3ZKNExOeDF3R0tBc2dURXF0TU1ycnc1OHc0RFhkSkIyN2Zhc2E1SmZvbk9SY244Zmc0eWlUUnRhN21meUsxdnUwRmR1aUhzSnhST09WRF9wUG90ajE4UV9rR2lXeEhrSjFGdi05cmJvYWVjbUZ0d0ZYWFZ5NldMaG9tOWZnNEtPajNQN0Zmb0duR3BRd1A0T9IB_gFBVV95cUxQeC04cnhfTm9wam1wWHdIa1JoOUhPTmY1RUNKbWMxdFV5ZWtxLVpWZk5zaUZRU2o1QndLeHpGSjVGY2NHNDlQbnkwa18zcnRtNmIwQ3NkTnJSSEdkdHVkQzExWjZsSl9feThFS0hOOFBDRzI4MUNHV21neVVaV2xaUm5DblZuMXJlRjVSOGJ6Slh1TlB6UmdQeF8xNlNwWE1nQ0hvOExFdGlvbDBwVXpzQjVVekRGdWtkYUdYcG5WRjZ4RlQ5YzJOOE9iU0lqR3MyVWxuQkdXYzF3a0pMWHZpckgzYlFlckV0enpucVJhdFhrcDdtZ3BMOGFvZVlrdw?oc=5",
+  "ts": 1797751161,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.244
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "US witnesses first net migration loss in over 70 years: What are possible economic consequences?",
+  "text": "The US recorded net migration loss for first time in 72 years, with 28,344 more people leaving than arriving between mid-2025 and mid-2026. Experts warn that immigration restrictions, low birth rates and an ageing population could slow economic growth and strain retirement and healthcare schemes.",
+  "url": "https://www.livemint.com/economy/us-witnesses-first-net-migration-loss-in-over-70-years-what-are-the-possible-economic-consequences-11797788738222.html",
+  "ts": 1797790704,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "healthcare & pharma"
+  ],
+  "direction": "mixed",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.91
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Cabinet approves MSP hike for Kharif crops for 2026-27 season; PM Modi hails the decision - News On AIR",
+  "text": "Cabinet approves MSP hike for Kharif crops for 2026-27 season; PM Modi hails the decision News On AIR",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmlROU03U19pZlM0bG5XcFk0bXBEZUNTeXlSSFNKdWR6SHphXzNQclNGald5OGlzd2dVaGdGNE1oeGZBVVR3QTI3MERGTEJMbjU1cTFFeHlncWxxcERxTmRieTdSdmtYbXNnLWlXcjRPRFR1UHIyNmdMOGxSUEJadXNidEJheGs1UDItTE9EUTBMNGN5M2VNTVdfSGh6ZzhQQ2c?oc=5",
+  "ts": 1797782729,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "mixed",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.536
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+  "text": "RBI/2026-27/333 DOR.LIC.REC.No.277/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Small Finance Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as ‘the Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter V of the aforesaid directions, and in exercise of the powers conferred by section 23 and Section 35 A of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in public interest to do so, hereby issues the Amendment Directions hereinafter specified. 3. The Reserve Bank of India (Small Finance Banks – Branch Authorisation) Amendment Directions, 2026. 4. The Amendment Directions shall come into effect from April 01, 2027. 5. The Amendment Directions shall modify the aforesaid ‘Directions’ as under: (1) In paragraph 4, sub-paragraph (3) shall be substituted with the following: “(3) ‘Banking Outlet (BO)’ includes a Branch manned by the bank’s employees, a BC-BO and a Digital Banking Unit, unless the context otherwise requires.” (2) In paragraph 4, the following definitions shall be inserted after sub-paragraph 3, namely: (3a) ‘Branch’ has the same meaning as assigned in Section 5(cc) of the Banking Regulation Act, 1949. (3b) ‘Business Correspondent (BC)’ means a natural person, other than an employee of a bank (‘Individual BC’), or a juridical person (‘Juridical BC’), engaged by a bank to act on its behalf in delivering such banking and other financial services and undertaking such activities incidental or ancillary thereto, as are authorised by the bank and permitted to the bank under applicable laws, rules, regulations and directions. (3c) Business Correspondent - Banking Outlet (BC-BO)’ means a fixed-point service delivery unit operated by a BC or, where the BC is a Juridical BC, by its BC sub-agent, through which a bank provides services specified in paragraph 76M of these Directions, subject to the other applicable requirements of these Directions (3d) Business Correspondent - Banking Touchpoint (BC-BT)’ means a service delivery point operated by a BC or, where the BC is a Juridical BC, by its BC sub-agent, through which a bank provides services specified in paragraph 76N of these Directions, subject to the other applicable requirements of these Directions. Explanations: (i) Extension Counters, Satellite Offices, Part-shifted Branches, Ultra Small Branches and Specialised Branches, shall be classified as independent branches manned by bank’s employee. (ii) ATMs, E- lobbies, Bunch Note Acceptor Machines (BNAM), Cash Deposit Machines (CDM) / Recyclers, Point of Sale (PoS) terminals, E- Kiosks and Mobile Branches shall not be treated as ‘BO’ or ‘BC-BT’. (3e) ‘Business Correspondent Sub-agent (BC sub-agent)’ means a natural person engaged by a Juridical BC and authorised by the bank to deliver such banking and other financial services and undertake such activities incidental or ancillary thereto, from among those entrusted to the Juridical BC by the bank, in accordance with these Directions.” (3) In paragraph 4, sub-paragraph (8) shall be substituted with the following, namely: “(8) ‘Unbanked Rural Centre’ (URC) is a rural (Tier 5 and 6) centre that does not have a CBS-enabled Banking Outlet of a commercial bank (including Small Finance Bank, Payments Bank, Regional Rural Bank and Local Area Bank) or a branch of a co-operative bank for carrying out customer-based banking transactions.” (4) In paragraph 7, sub-heading (3) shall be substituted with the following, namely: “(3) Use of Business Correspondents” (i) The Board shall approve the policy for engaging Business Correspondents (BCs), which shall, inter alia, include various aspects related to such engagements indicated in these Directions. (ii) The Board, or any committee to which power has been delegated by the Board, shall review the operations of BCs and BC sub-agents. The review shall, inter alia, include the position of payments made to BCs and BC sub-agents for services rendered and establish a framework for monitoring such payments by the top management of the bank. The nature, frequency and intensity of monitoring and oversight shall be commensurate with the risks involved in the services delivered.” (5) In Chapter III paragraph 9, sub-paragraph (2) shall be deleted. (6) In paragraph 9, sub-paragraph (3), the words “/part time banking outlets” shall be deleted.” (7) In paragraph 9, sub-paragraph (4) shall be substituted with the following: “(4) An employee manned branch opened in a rural (Tier 5 and 6) centre which is already being served by a BC-BO of any commercial bank (including Small Finance Bank, Payments Bank, Regional Rural Bank and Local Area Bank) or by an employee manned branch of a Payments bank shall also be eligible to be treated as equivalent to opening a BO in a URC.” (8) In paragraph 9, sub-paragraph (5) shall be deleted. (9) Paragraph 11 shall be substituted with the following: “11. The State Level Bankers’ Committee (SLBC) / Union Territory Level Bankers’ Committee (UTLBC) shall maintain an updated list of all URCs in the State / Union Territory (UT) and display the same on its website. This list shall facilitate a bank to choose/indicate the place where it wishes to open a BO. The bank shall inform and coordinate with the SLBC / UTLBC Convenor bank to earmark the centre identified by it. If a bank fails to open the BO in the prescribed period of one year as per paragraph 9(6) above, the SLBC / UTLBC convenor bank may indicate the centre as available for other banks to open a BO. The non-member banks of the SLBC / UTLBC may also refer to the website and keep the SLBC / UTLBC Convenor bank informed of the centres identified by them.” (10) In paragraph 12, the words “/part time banking outlets” shall be deleted. (11) In Chapter III, the following paragraph shall be inserted after paragraph 12, namely: “12A. A bank shall ensure that each BO through which it provides services, inter alia, prominently displays the name of the bank on whose behalf services are provided, the nature of services provided and the applicable charges for each such service, the grievance redressal mechanism of the bank, including the telephone number, email address and postal address of the appropriate office of the bank to which grievances may be addressed, contact details of the RBI Ombudsman and the days and hours of operation.” (12) Paragraph 14 shall be substituted with the following, namely: “14. Any BO in a rural centre as well as a sole BO in semi urban centre shall require approval of the District Consultative Committee (DCC) / District Level Review Committee (DLRC) for merger, closure and shifting outside a revenue centre. However, conversion of any BC-BO in a rural centre or sole BC-BO in a semi-urban centre into a branch manned by bank’s employee and vice versa would not require such approval. While merging/closing/shifting a rural or a sole semi urban BO, the bank and DCC / DLRC shall ensure that the banking needs of the centre continue to be met.” (13) Paragraph 17 shall be substituted with the following, namely: “17. A bank from which general permission has been withdrawn, shall obtain prior authorisation of Department of Regulation, Central Office (DoR, CO), RBI for opening a BO, except for BC-BOs opened in Tier 5 and 6 Centres. The bank shall submit its Annual Banking Outlet Expansion Plan (ABOEP) with the consolidated details of proposals for opening of all banking outlets as per the Proforma given in Annex I. All the applications relating to branch authorisation shall be made using the PRAVAAH portal ( https://pravaah.rbi.org.in ).” (14) In paragraphs 19 and 20, the term “branch” shall be replaced with “BO”. (15) In paragraph 25, the following words shall be added at the end of the paragraph: “However, banks with or without general permission can shift / close / merge these offices at their discretion without prior approval of the Reserve Bank.” (16) In Paragraph 29, the following words shall be deleted, namely: “Such ATMs shall not be reckoned as ‘Banking Outlets’ as defined in paragraph 4(3) above.” (17) In Paragraph 41, the term “branch/base branch/Centralised Data Centre” shall be substituted by “employee manned branch/ Centralised Data Centre”. (18) In paragraph 38, the line “The DBUs of a bank shall be treated as Banking Outlets as defined in paragraph 4(3) above.” shall be deleted. (19) In Chapter IV, Section F and paragraph 52, shall be substituted by the following, namely: “F. Use of Business Correspondents in DBUs 52. A bank shall have the option to engage Business Correspondents in conformance with relevant regulations contained under Chapter VA to expand the virtual footprint of DBUs, i.e., the areas served by them. Note: (1) Except at DBU, a bank shall ensure that its BCs and BC sub-agents conduct their activities at places or premises other than those of the bank; and (2) A BO is required to be operated either by its employees as a branch or as a BC-BO through a BC / BC sub-agents, but not by both the bank’s employees and a BC / BC sub-agent.” (20) In paragraph 53, the words “directly or through Business Facilitators / Correspondents” shall stand deleted. (21) Chapter V – ‘Business Facilitator / Business Correspondent Model’ of the Directions shall be, and paragraphs 54 to 76 thereunder shall be deleted and substituted with the following section and paragraphs, namely: Chapter VA - Use of Business Correspondents by Banks “A. Objective 76A. With the objective of ensuring greater financial inclusion and increasing the outreach of the banking sector, a bank may engage BCs in accordance with these Directions. Engagement of BCs shall not in any way transfer, diminish or otherwise affect the bank's responsibility for the conduct of activities undertaken through BCs / BC sub-agents, compliance with applicable laws, rules, regulations and directions, or the protection of customers. 76B. Considering that a Business Facilitator (BF), which existed prior to these Directions coming into force, undertakes functions similar to those of a Business Correspondent (BC), there shall be no separate category of BF. Banks shall take necessary steps to ensure that their existing BF arrangements are, upon commencement of the Amendment Directions, either transitioned to the BC framework and aligned with the two prescribed operating structures, namely, BC-BO or BC-BT, or restructured as other outsourcing arrangements in accordance with the Reserve Bank of India (Small Finance Banks – Managing Risks in Outsourcing) Directions, 2025 . B. Guidelines for engaging Business Correspondents (BCs) B.1 Eligible persons for engagement as BCs 76C. A bank may engage a natural person, other than its own employees, or a juridical person as its BC, subject to these Directions. However, the following entities shall not be engaged as BCs: Commercial bank (including Small Finance Bank, Regional Rural Bank and Local Area Bank, except Payments Bank), and a co-operative bank, Deposit taking Non-Banking Finance Companies, and Primary Agricultural Credit Society, whose byelaws allow them to accept deposit. 76D. The bank shall ensure that there is no conflict of interest between the bank and the BC. Where a Juridical BC provides BC services to one or more banks, each bank engaging such Juridical BC shall ensure that appropriate operational, technological, data protection and customer confidentiality safeguards are put in place, in accordance with applicable laws, rules, regulations and directions. 76E. The agreement between the bank and a BC shall be in writing and shall clearly set out the rights, obligations and responsibilities of the parties. While entering into such an agreement, the bank shall strictly adhere to instructions contained in the Reserve Bank of India (Small Finance Banks - Managing Risks in Outsourcing), Directions 2025 , as amended from time to time, and ensure that the agreement is subject to a thorough legal vetting. The agreement shall, inter alia, adequately address the risks arising from such engagement, provide for appropriate risk mitigation measures, enable the bank to retain adequate control over the outsourced activities and to exercise such rights of oversight and intervention as may be necessary to comply with applicable laws, rules, regulations and directions. The agreement shall also clearly specify the legal relationship between the bank and the BC. The bank shall remain fully responsible for compliance with all applicable laws, rules, regulations and directions and shall be liable for the acts and omissions of the BC and, where applicable, its BC sub-agents. 76F. IBA may put in place a model agreement for BC operations, clearly defining broad terms of agreement and obligations between a bank and an entity/individual engaged as BC. B.2 Due diligence of BC and BC sub-agents 76G. The due diligence process for BC and BC sub-agents shall be as under: (1) Prior to engaging a natural person as a BC, the bank shall undertake appropriate due diligence, including establishing the identity of the person. Bank shall satisfy itself that such persons are not subject to an adverse notice issued under any law and are not defaulters of any lending institution. (2) Prior to engaging a juridical person as a BC, the bank shall undertake appropriate due-diligence, which shall, inter alia, cover aspects relating to (i) reputation and market standing, (ii) financial soundness, (iii) management quality and corporate governance, (iv) ability to manage cash securely and (v) operational capability, including ability to recruit, train and induct BC sub-agents and handle technology solutions deployed by the bank for delivering banking and other financial services. (3) In respect of BC sub-agents, the bank shall ensure and satisfy itself that the due diligence carried out by the Juridical BC is consistent with the requirements specified in paragraph 76G (1) above. B.3 Operating Structure for using BCs 76H. Banks opting to engage BCs shall deploy them in one of the following differentiated operating structures only: (1) Business Correspondent - Banking Outlet (BC-BO) (2) Business Correspondent - Banking Touchpoint (BC-BT) 76I. BCs and BC sub-agents cannot function from branches manned by employees of the bank. 76J. A BC-BO shall provide services on behalf of the bank for a minimum of four (4) hours per day for at least five (5) days in a week, in a dedicated manner. For this purpose, “dedicated manner” means that the bank shall ensure that only services authorised by the bank are provided through the BC-BO during its working hours. Under exceptional/unforeseen circumstances (natural calamity, adverse law and order conditions etc.) / holidays under the Negotiable Instruments Act, 1881, the requirement of minimum hours/days stipulation shall not be applicable. 76K. A bank shall ensure that every natural person, whether acting as an Individual BC or as a BC sub-agent, shall provide services exclusively on behalf of that bank. The bank shall further ensure that any fixed point structure, whether classified as a BC-BO or BC-BT, is associated exclusively with that bank. However, interoperability of transactions is permitted, provided the technology available with the bank, which has engaged the BC, supports interoperability. 76L. Banks shall ensure that any BC arrangements existing prior to April 01, 2027, are aligned with one of the structures in these Directions. Banks shall also suitably update the details of BOs on the CISBI portal as per Chapter VII of these Directions. Any sole BO / Part-time BO, manned by a BC, existing prior to these Directions coming into effect, in a rural centre or in a semi urban centre can be converted only into a BC-BO. Conversion of any other BO manned by a BC in a rural centre, which existed prior to these Directions coming into force, into a BC-BT shall require the approval of the District Consultative Committee (DCC) / District Level Review Committee (DLRC). B.4 Scope of activities 76M. A BC-BO may deliver such banking and other financial services and undertake such activities incidental or ancillary thereto, as are authorised by the bank and permitted to the bank under applicable laws, rules, regulations, and directions. All BCs / BC sub-agents, delivering services through BC-BO, shall undertake transactions in online mode only. However, offline transactions, if any, undertaken at a BC-BO due to temporary disruptions in connectivity etc., shall be accounted for and reflected in the books of the bank by the end of the day. Further, services such as lodging of grievances, acceptance of various requests from customers, etc. may be provided in both digital and non-digital modes. An indicative list of services is provided below for guidance. (1) Financial Services: Facilitating opening of Savings Bank / Basic Savings Bank Deposit (BSBD) accounts, and other deposit accounts; Providing the facilities of cash deposit, cash withdrawal and funds transfer, subject to the limits prescribed in the bank's policy; Facilitating enrolment in social security schemes; Facilitating SHG Dual Authentication transactions; Distribution of bank notes and coins; (2) Credit / Loan Collection related services: Lead generation for retail loans; Collection and preliminary processing of loan applications including verification of primary information and data; Disbursal of small value credit; Post-sanction monitoring and follow-up for recovery; (3) Non-Financial Services: Facilitating Issuance/blocking of Debit Cards; Facilitating Balance enquiry (ON-US/OFF-US); Providing Mini Statement (ON-US/ OFF-US); Facilitating acceptance of request for new cheque book; Facilitating acceptance of request for stop payment of cheque; Providing Cheque status enquiry; Providing Cheque collection services; Facilitating Aadhaar seeding; Facilitating Mobile seeding in accounts; Updation of Passbook; Facilitating acceptance of Request for SMS alert/email statement; Providing Pension life certificate; Facilitating Updation / Periodic updation of Customer KYC; Lodging & Tracking of Grievance; (4) Other services: Lead generation for opening of Current Accounts; Lead generation and sale of insurance / mutual fund/pension / other third-party products, credit cards, etc.; Facilitating Payment of Utility Bills; 76N. A bank shall only deliver any of the following services through its BC-BT, provided that such services are initiated, authenticated, processed and recorded through an end-to-end digital process: (1) Facilitating opening of accounts using biometric based e-KYC; (2) Providing the facilities of cash deposits, cash withdrawals, and funds transfer, subject to the limits prescribed in the bank's policy; (3) Facilitating enrolment for social security schemes; (4) Facilitating updation / Periodic updation of Customer KYC 76O. Banks shall ensure that no Individual BC, Juridical BC or BC sub-agent engaged by them assumes or participates in the credit risk of the bank, including through any guarantee, credit enhancement or similar arrangement. B.5 KYC Norms 76P. Ensuring compliance with KYC and AML directions, as laid down in the Reserve Bank of India (Small Finance Banks – Know Your Customer) Directions, 2025 , for services delivered through BCs / BC sub-agents, shall continue to be the responsibility of the bank. B.6 Customer Confidentiality 76Q. A bank shall ensure the preservation and protection of the security and confidentiality of customer information in the custody or possession of BCs / BC sub-agents. B.7 Distance Criterion 76R. A bank shall link each BC-BO and BC-BT to an employee manned branch (which may be classified as base branch/ controlling office for the purpose), to facilitate monitoring of operations and oversight. In the case of BC-BO, the base branch/controlling office shall be located within a reasonable distance, preferably within the same district. B.8 Payment to BC for services rendered on behalf of the bank 76S. The payment for services rendered by BCs shall be as under: (1) The payment structure for every natural person operating a BC-BO, whether as an individual BC or as a BC sub-agent, shall comprise of fixed and variable components. For BC / BC sub-agents deployed at BC-BT, the payment structure may be determined by the bank. (2) The fixed component of the payment structure shall be arrived at by the Indian Banks’ Association (IBA) through a Standing Committee set up for the purpose and shall be devised in a way that is suitably benchmarked to an external indicator. Explanation – A standing committee under the aegis of IBA having representation from relevant stakeholders including business correspondents shall be set up for this purpose and shall periodically review the payment structure based on suitable benchmarks, the share between BCs and BC sub-agents, and the need for recalibrations, etc. (3) The variable component of the payment structure shall also have an element of customer satisfaction and not merely be based on the volume of transactions. (4) Punitive measures, if any, against BCs / BC sub-agents such as monetary penalty, revocation of terminal ID, etc., shall be based on a fair, transparent, and non-exploitative policy. B.9 Transactions put through BC and BC sub-agent 76T. As engagement of intermediaries such as Business Correspondents involves significant reputational, legal and operational risks, due consideration shall be given by banks to those risks. The bank shall adopt technology-based solutions for managing risks and increasing the outreach in a secure, efficient and cost-effective manner. The transactions undertaken through BCs shall be processed using systems and technology that comply with the standards and controls approved by the bank in accordance with applicable laws, rules, regulations and directions and are seamlessly integrated with the Core Banking Solution (CBS) of the bank. The transactions shall be accounted for on a real time basis and the customers shall receive immediate notification and verification of their transactions through visuals (screen based), audio (sound box) or other means (debit or credit slip). 76U. The bank shall ensure that the arrangements with the BC shall, inter alia, include the following - (1) Suitable limits are placed on cash holding by intermediaries as also limits on individual customer payments and receipts. (2) Receipts are issued, on behalf of the bank, as acknowledgement for cash as well as fee, if any, collected from the customer. (3) The transactions by BCs / BC sub-agents are undertaken in online mode only. However, offline transactions, if any, undertaken at a BC-BO due to temporary disruptions in connectivity etc., are accounted for and reflected in the books of the bank by the end of the day. (4) The responsibility of the bank to the customer, for acts of omission and commission of the BCs / BC sub-agents, is a part of all agreements/contracts with the customer. (5) Considering the cash transacted by BCs / BC sub-agents is the bank’s cash, banks shall put in place arrangements for cash management, including insurance of cash-in-transit. (6) The banking and other financial transactions undertaken by the BC and BC sub-agents on behalf of the bank and the prefunding transaction, if any, by the BCs / BC sub-agents shall be put through dedicated accounts to avoid co-mingling of corporate/personal and bank funds. The bank shall carry out appropriate monitoring of these accounts from the KYC / AML perspective, and such monitoring measures may include control on credits/debits into the dedicated account. Banks may decide their preferred mechanism for settlement of transactions either in a decentralised manner through individual BC sub-agents’ accounts, or in a centralised manner through a BC’s account. B.10 Review of BC Operations - Internal Control and Monitoring, Operational Safeguards, Risk Management 76V. Internal Control and Monitoring (1) In case there are no login or financial / non-financial transactions for a continuous period of 60 days at a BC-BO and BC-BT, then the individual BC(s) / BC sub-agent(s) operating these structures shall be classified ‘inactive’ and reported as such on the IBA BC registry portal. Further, if all BC(s) / BC sub-agent(s) operating a BC-BO are ‘inactive’, then records of such ‘inactive’ BC-BOs shall be suitably updated on the CISBI portal. (2) The bank’s policy shall lay down provisions for closure of ‘inactive’ BC-BOs as indicated in paragraph 76V(1) above. (3) In cases where BC / BC sub-agents have become ‘inactive’ (ref. Para 76V(1), above), the bank shall carry out due diligence of BC and BC sub-agent as per paragraph 76G of these Directions before enabling them to transact further. (4) A bank shall monitor the activities of BCs and BC sub-agents through its base branch / Controlling Offices. Further, the bank shall ensure that BC-BOs are subject to surprise visits by its officials, the periodicity of which should be as per the bank’s policy, considering the risks involved. In case of BC-BT, banks may adopt technological and remote tools for monitoring of operations and for oversight, and on-site inspections may be carried out based on the bank’s risk assessment. 76W. Risk Management i) Banks shall monitor the activities of BCs and BC sub-agents through their transaction monitoring systems on an ongoing basis and set operational parameters, based on their business risk profile. Aspects such as location and nature of transactions, volume, and velocity of transactions, etc. shall form part of bank’s fraud risk management framework. ii) The operational parameters regarding BCs and BC sub-agents shall be reviewed on a periodic basis, from the point of view of customer service and emerging fraud patterns. iii) Since BCs and BC sub-agents provide banking/financial services to customers, with technology (micro-ATM, biometric devices, kiosks, etc.) playing a key role in authentication, customer protection and fraud prevention, banks shall put in place adequate system level controls and safeguards. B.11 Training and Certification 76X. BCs / BC sub-agents need to be equipped with functional/operational skills, behavioural skills, and conceptual/technical knowledge. Accordingly, in order to strengthen the training and certification of BCs: (1) Banks shall have in place a policy on conducting suitably calibrated training sessions for the individuals functioning as BCs / BC sub-agents in virtual/physical mode at least on an annual basis. Training shall be conducted in the local language, with the frequency further calibrated based on risk assessment, performance monitoring, and operational needs, as outlined in the bank’s policy. (2) Individual BCs and BC sub-agents operating BC-BO must possess/obtain Advanced BC Certification of Indian Institute of Banking & Finance (IIBF) within nine months of the start of operations. (3) Those BCs / BC sub-agents who are operating BC-BT may possess Basic BC Certification of IIBF or may complete the requisite virtual/physical basic pre-certification training module offered by IBA designated training institutions, or conducted by the bank, within nine months of start of operations. (4) Pre-certification training may be provided by empanelled agencies (as updated by IBA from time to time) and banks, subject to compliance with syllabus/training requirements set out by IBA (as amended by IBA from time to time). (5) Individual BCs and BC sub-agents not completing certification/training as stipulated above, within nine months of commencing operations shall not be eligible for engagement by another bank, until they comply with the required certification/training. The nine months period shall commence from the initial date of starting operations as an individual BC or a BC sub-agent (as captured in the IBA BC registry portal). (6) Banks may claim reimbursement of the cost of training and certification of individuals working as BC / BC sub-agents from the Depositor Education and Awareness Fund (DEA Fund), under a scheme to be issued separately. B.12 Consumer Protection Measures 76Y. A bank shall take all measures to protect the interests of the customers. Some such safeguards are outlined below: (1) Before the commencement of operations by a BC / BC sub-agent, bank officials shall introduce them to members of the public in a public meeting so that there is no misrepresentation/impersonation. (2) The products and processes shall be approved by the bank and the BC and BC sub-agents shall not introduce any product/process without the approval of the bank. (3) The bank shall ensure that each BC-BO / BC-BT from where BC delivers services displays uniform signage, in the local language, clearly indicating the name of the bank and that the BC / BC sub-agent is an authorised service delivery arrangement of the bank. The bank shall also ensure that each BC-BT display (i) name and contact details of the individual BC and/or BC-sub agent, as applicable, (ii) telephone number and email ID of the base branch / controlling office of the bank, (iii) contact details of the RBI Ombudsman, (iv) applicable fees for the available services, (v) grievance redressal mechanism and (vi) working hours and days. (4) Financial services offered by the BCs / BC sub-agents on behalf of the bank shall not be bundled with the sale of any of the BC’s / BC sub-agent’s own products/services. (5) A bank (but not its BCs and BC sub-agents) is permitted to collect reasonable service charges from the customers in a transparent manner. Such service charges, if levied, shall be duly accounted for in the bank’s books and receipts thereof should be issued to the customers. (6) The bank shall have a necessary Business Continuity Plan (BCP) in place to ensure uninterrupted service in case the arrangement with the BCs / BC sub-agents is terminated. Banks shall ensure that their BC-BOs provide continuous services during their operating hours with zero tolerance for any disruption. If a BC-BO stops offering services, alternative arrangements for providing banking services shall be put in place. In other words, business continuity arrangements shall be triggered well before the BC-BO is classified as ‘inactive’. (7) In case an entity is engaged as BC by more than one bank, it shall be ensured that the customer database and account details are kept separate and there is no co-mingling of data. B.13 Redressal of Grievances 76Z. Grievance Redressal Machinery shall be constituted within the bank for redressing customer grievances relating to services rendered by the BCs / BC sub-agents, BC-BO and BC-BT and given wide publicity through electronic and print media. The name and contact number of the designated Grievance Redressal Officer of the bank shall also be made known and widely publicised. The designated officer shall ensure that grievances of customers are redressed promptly. The grievance redressal procedure of the bank and the time frame fixed for responding to the complaints shall be placed on the bank’s website. If the complaint was rejected wholly or partly by the bank, and the complainant is not satisfied with the reply, or the complainant had not received any reply within 30 days after the bank received the complaint, the complainant will have the option to approach the RBI Ombudsman for redressal of grievance/s. B.14 Disclosures 76ZA. Information regarding BC-BOs and BC-BTs as well as BCs and BC sub-agents engaged by the bank may be placed on the bank’s website. The Annual Report of the bank shall also include the progress in respect of extending banking services through BCs and the initiatives taken by the bank in this regard. 76ZB. Banks shall update the IBA BC registry portal on onboarding, training/certification, inactivation, reactivation, or removal of BCs and sub-agents on a near real time basis. The initial date of starting operations as a BC and BC sub-agent as well as dates of inactivation, reactivation, removal, etc. shall be provided in the BC registry Portal.” (22) In “Chapter VII – Information Reporting”, Paragraph 94, shall be substituted by, namely: “A bank shall submit immediately, and in any case not later than one week, the information relating to opening, closure, inactivity, merger, shifting and conversion of BC-BO / bank branches / Offices / ATMs / NAIO, etc. online through CISBI portal to RBI.” (23) Annex III, IV and V of Chapter VII stand modified to the extent that the term “Part Time Banking Outlet” shall stand deleted and the term “Fixed point BC Outlet” shall be substituted by the term “BC-BO”, in all places. (Manoranjan Padhy) Chief General Manager",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+  "ts": 1797833081,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Cochin Port stakeholders seek Chairman’s intervention over detention, storage charges",
+  "text": "The discussions primarily centred on seeking relaxation of storage, detention and other charges imposed during the disruption",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/cochin-port-stakeholders-seek-chairmans-intervention-over-detention-storage-charges/article71840158.ece",
+  "ts": 1797831609,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.189
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India plans drone manufacturing hub to reduce reliance on China",
+  "text": "The hub will focus on developing key drone components, including carbon fiber composites, lightweight propulsion systems, high-resolution cameras and long-distance communications equipment",
+  "url": "https://www.thehindubusinessline.com/economy/india-plans-drone-manufacturing-hub-to-reduce-reliance-on-china/article71839947.ece",
+  "ts": 1797823118,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.11
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "The customs thicket is next on India's chopping block",
+  "text": "The budget may simplify customs duties by grouping imports into inputs, intermediate goods and finished products, with the lowest rates for inputs and highest for finished goods. The proposal aims to reduce manufacturing costs, encourage domestic value addition and simplify compliance",
+  "url": "https://www.livemint.com/economy/india-customs-duty-rationalization-union-budget-slabs-manufacturing-11797753690746.html",
+  "ts": 1797813060,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 3.017
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Canadian crude to India falls 48% - Oil & Gas Middle East",
+  "text": "Canadian crude to India falls 48% Oil & Gas Middle East",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mSHlEWms4bGNfUW5OcEFFNFl0SS1jQ0ktZWFwNndFVlpXelU1S3JkU0dFMy14R0Q4UlV1MGNMMkg5V0k5QUR1MWFRb1ZfTFFOTlIyaGpXZE1zWUdtWjNyS0k4eE1aN1NOMi1ScFpR?oc=5",
+  "ts": 1797832200,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.994
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you? - The Berkshire Edge",
+  "text": "CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you? The Berkshire Edge",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA?oc=5",
+  "ts": 1797829519,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.969
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "Act now to avoid an AI sudden stop to the economy - Financial Times",
+  "text": "Act now to avoid an AI sudden stop to the economy Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGtDME9SVGFsYXVoRlU2WmxFb2VKZWlLbVRCa3dseFBmLVc0U1NxdGtna0JKNXJUemlueHh0TENyY1NRUjlydmV3NzI0cWNJRzRLam1IelgyX29zb1ZLSVlFZjExY0dHc1lLQVNRYUxPcVdBaGJaUDJpNTJVMkRlYmNXek0?oc=5",
+  "ts": 1797829213,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.966
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Nippon AMC Case: SEBI Settles, CBI Prosecutes - BW Businessworld",
+  "text": "Nippon AMC Case: SEBI Settles, CBI Prosecutes BW Businessworld",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2lUYmVYd3FuRDF1QV9TQVdPY0M5S002YWFxdWhmR282STJwaXl5ZXlZT1R0ZjRLRU5MUmlSaWpiQXlNNlRUQW5tRUhtekFaUjZMOGR5N3BQc2o4bUNaMXJPVFNGZW5qZDloeTh6R3ZHVlUtVlRJXzVDeHJwMzJjdDRpOHctVVdab0ZYekd3SlA?oc=5",
+  "ts": 1797828562,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.96
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Petrol, Diesel Price Today: Check New Rates in Delhi, Mumbai and Other Cities - Dynamite News",
+  "text": "Petrol, Diesel Price Today: Check New Rates in Delhi, Mumbai and Other Cities Dynamite News",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMklUaVdXN1RvdG1hbmV5eGhQLWFrU2UwQjhjeGJFTklLQk5UTXFRN1MtaFhQZURLOExyRlZzNnUyWE9VMzN3ak9LaUctc2Fyc2hDWFlQUU55QjBzX1JLNl9WTjdfZGRaQTR3SXMzdFJ6dmlGZFdXZ2dTQTFvak9tZm9qV0FwVUFa0gGOAUFVX3lxTE1XbjhTU3VaeXlHSDF5YURSWmdWenc5bld6NlUtaHlNdDFpVmhmc1V6Z1pGeHJvYmc5WmJ4eUZYbUNZbWwteTJ0bVNBUmxCZnZhZndkLTRmUW16bGJIMENvaEFwaTY2QTY3RFVXb3JKMzlMZ2tWR2dycDhQZHdyNnc1clYwdTF0Q2xSc0tNVEE?oc=5",
+  "ts": 1797824170,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.92
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "​IRDAI to Clarify Data Scope and Access Rules in Upcoming PIR Guidelines - The 420.in",
+  "text": "​IRDAI to Clarify Data Scope and Access Rules in Upcoming PIR Guidelines The 420.in",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYUZsSmdLT2lVQzNvQkd3VXloSWJOazMybjdkc2NSX3ZnTTIwQlhkMjRzQy1pb3ZuS2ZQZUYwV05ibXJLenk3N2Y2dG9OejlNNllncmJmS2RETHB3MW55MWFleXNVU0dVUkVjbGt5cW1UMGpUSzZackFnSjlZNFdRRlU4RzNSdEVBVkxjVkFpbkNERkcz?oc=5",
+  "ts": 1797824103,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.919
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Hike Or Hold? Morgan Stanley, Nomura Split On RBI's Next Rate Move - NDTV Profit",
+  "text": "Hike Or Hold? Morgan Stanley, Nomura Split On RBI's Next Rate Move NDTV Profit",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZTc5djE0MGVXZlRBbkZSUVhING5jVUl4bDA4QkZRVzBoZEtNbnhnMGtjN29tMjFDTnpkRjI1aGswNl85amQ5UUp3WlNCcHFtT2ZRckxlM211ZkZIcUw3VlB1Q0M0N25SSFY2VFMwTllyai1EMjlVcHZDZ2lydUNYQ2hHODc5bmxaODZHWW9qNktFUmFRaTIxd1JhZGVwZ2NzXzJHanJraFpHQ2U5VEZkTzVn0gG6AUFVX3lxTE1XVU1qVTBXYVhNcFk5VUlqY2Q1aEFfM0g2akNFWFQ3RG40c0I1ZmhVb3BGUFk2bC1FWU1TOW1CU0MxSjJzNU5kbmwzUGVzam1qNXQwYjJPSko0aW1XY01MUXgtQVotUmJLWjE3bkNfbWdrc2N5WHpva0pCRWZsOGtKb0lIREc5M0dIQm1WX2daVmQ3WUlndHFNR1pXbjR1cWVZcE5ubmkzbkVxbXA3cEtadUJ3SHdCNXBodw?oc=5",
+  "ts": 1797822158,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.901
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Saudi citizens exempt from entry visa requirements for Serbia - Gulf News",
+  "text": "Saudi citizens exempt from entry visa requirements for Serbia Gulf News",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEJtTUpaRTBXNEJSd1hkS01iYzBudVFhbkk2MGV3N3FWREtHNGJBMmREbEJkNXd6LWdBR2xJalhzS3ZxQlZQblhqRlJuLVdpUWpBRDctVzVxVnVoekZGV3JaQmRTWW9KMTJhTXVBTUFoU2VZN2tvdThGQjlzaXk5WldhTmhIVTJncVBodENBSDhsXzFNS1ZVaW1jZWJBSUhfYW9oamxlN2tIT1poVTZYYtIBxgFBVV95cUxNdVN2bE5rXzZXWm81dUY5X0cyMHpEeFhVQTczYmVHUGo3aWtaeU9UU19xX3ZTbGI2N3EtR0ZlOWYzUWx6Qm1faXNWcF9hZlVjM0ZYN3pCbjhSOW1MNm04bVp0ZFFNRTBqZ3RvTnE3WFVKdzJDRUV5TGo2c0twc09xVHV0T3k1R2FwdUpIMkNlVmNOTVIyOXlhLUlISUYyWWN0TE4xTVJhM1dBSUdjVE1TaXdqUE9fZGoxb0VXcnFkY2J1WXY2b2c?oc=5",
+  "ts": 1797821615,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.896
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "Canada, India trade deal includes tariff-free access for some Canadian pulses - The Western Producer",
+  "text": "Canada, India trade deal includes tariff-free access for some Canadian pulses The Western Producer",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE1SX2dVdm9NRWFWU3pRYV9kU1NjbHJRZjJudV9zcHZiaDNpZVhubTlNa0VEdHhFRDhUNFRPNGN0T3NERVo4N0g0dW4taF81c1dYSXhoNVAyelJiU0dQY1hCbnliQ05WNTVuZ2cxdzlqV2ptTHkySzJCeGZJM09ValBUelpyUXdib05Pb2Q5WWdyVUplMTYtMXRwTnp5OS0tNzlrbVZJV2d1QTRa?oc=5",
+  "ts": 1797819620,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.878
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "GST-driven auto demand losing steam, MPC member flags slowdown",
+  "text": "Higher EMIs, price hikes and rural distress could weigh on vehicle sales into February",
+  "url": "https://www.thehindubusinessline.com/economy/gst-driven-auto-demand-losing-steam-mpc-member-flags-slowdown/article71837875.ece",
+  "ts": 1797790455,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.808
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "ITAT Rules: PWD rates must guide construction cost if old bills missing",
+  "text": "In a ruling on Jugesh Saluja’s 2017-18 appeal, the Chandigarh ITAT said taxpayers’ decades-old construction expenses cannot be dismissed just because receipts are unavailable. Saluja had claimed ₹1.03 crore in indexed improvement costs for his Chandigarh home when calculating capital gains after its sale. The tribunal directed tax officers to estimate costs using relevant-year Public Works Department rates and assess evidence objectively.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/itat-rules-pwd-rates-must-guide-construction-cost-if-old-bills-missing/articleshow/136902861.cms",
+  "ts": 1797790358,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.807
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "How the Hormuz Crisis Is Redrawing India's Energy Map - Crude Oil Prices Today | OilPrice.com",
+  "text": "How the Hormuz Crisis Is Redrawing India's Energy Map Crude Oil Prices Today | OilPrice.com",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHNMazNPb09rcXFhcjFNZmtGa3JRWVdEVGJSNlpJQzV5WWRQeDVLOVNDcjV4WkIzdWlrTDNVZUtnWWhvOVByZUM4OEJKaXA4a0FEUUd0bVdDX2piQXRhVktEZVVHQlhTdHM3dUtkbFBnb19MYXJGREpiLTZWQXVDc3VCZWllVVdjRDV5bndFTG1hbkJnd1N6alpUOVh2emJmUnfSAacBQVVfeXFMTVZ2c2FYeGJMY2FMbk5xYmlBQnVJSG5lSHhVaGRxWEJ5Rm5fck9OZU4tR1hPS0xZQUppQkxRWm1SZ1BLa0RvUEs3eVZBN0RPV1hmT0RtWFFhUkducE5pSFBUSDRGXzYyZ1NrNFpLX0RmZmNSZ3BLakdGTkJreXJzUVVUbUl1bmZUYVlZbEFtZlUyOUZwa01GUncxTzJnTVRwVDBlaXBBN0U?oc=5",
+  "ts": 1797804000,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.733
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet - Livemint",
+  "text": "Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet Livemint",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWC1kM3V6V25kV1B1RUpfTVgxT3BhXzZVVExVOWFKM1U0UVlsSTAyU1FYblF3YjZwVjNscEV3dE4wcHhrdU90eHl0VGdCUmFLWjIxdEItcHdHb21BVlhndlQtc0Iya3pWQk1yY2JHbUZtczcwckY3R1hRZTVMbHhrejRJWWxRSVpLQW1wdHpMVU5ZNUVmVTVtQmRWNElhdXNCWXl5ZjdELWZ1aDBZaG5uUE9hVnlhdXBPMXlkaHBESlhYcUtxTi14eWctUkk4M3JRR3FsMkJfMFk5T0pfMkpVdWxPSlp0ZFFSX19xY1MyRm96S3pwa1NQc0tIX0dycnRBaHZkZtIBigJBVV95cUxQN0xPaUdzbW1kY29CR2dadWZfeXlDdjltdTZtbHlKYVEtZXJmT1czQjljaGNZVkVMYVlpMUtwdkIyUlBVTi1Xd04zdU5oaThGNEd5OFhkRFdPVU5VTUxrREJpbWx2X1BNYW4zcTNqMXp2Q0RoMU9LRTdCaTh6ODVGNm1fMVo5N00wNXN1cGlZZ28weGFRN3BwR3NFTHBXZnZZR3FZMHo0RzVxRnhXd3Nsckx5cngzS1hMc1lJcVZ6VGNUakYya3dNQjFicFN0V1JVSGVGaHFuM2Z3NkJoSlNSQkFGRUtrYWVkMWZmUndzaFpKYnE5eE9CR0VjalB6Z2YtTDJXY1dSOVdGdw?oc=5",
+  "ts": 1797791095,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.614
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "RBI minutes signal no immediate rate cuts amid elevated inflation - News On AIR",
+  "text": "RBI minutes signal no immediate rate cuts amid elevated inflation News On AIR",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWNweDg5MDdhRy12bjAyb3EyQ19QOGg5Qkt6LVJiVW9mZmNOT0ZFVHV6ZmxTODdPRndiSUphbUR6bDlWSFdHWWMzM2ZpZDZxbWZMZmI2ZnNraEFCcTFtOWxNd3B3U0d6OXFvY1UwV2llV2tLRWpjOEh3d3NFZURyaUJobmVOVWdxdGxyc29QUWY1b2RhU1E?oc=5",
+  "ts": 1797791035,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.613
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Maize price surge threatens shutdowns at grain-based ethanol plants; industry seeks govt intervention",
+  "text": "Industry stakeholders say the widening gap between feedstock costs and administered ethanol procurement prices is threatening the financial viability of investments in grain-based distillation capacity",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/maize-price-surge-threatens-shutdowns-at-grain-based-ethanol-plants-industry-seeks-govt-intervention/article71837905.ece",
+  "ts": 1797769028,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.609
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Delhi — PM2.5 daily mean up to 235 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1797832836,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 210 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1797832836,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Lucknow — PM2.5 daily mean up to 180 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1797832836,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Patna — PM2.5 daily mean up to 180 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1797832836,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality SEVERE: Ludhiana (Punjab farms) — PM2.5 daily mean up to 253 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1797832836,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 98.813 — -2.98% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1797832836,
+  "engagement": 298,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 8.98
+ },
+ {
+  "source": "weather",
+  "origin": "open-meteo",
+  "title": "Cold alert: Ludhiana (Punjab farms) — 3 of next 14 days (peak 4.7°C min on 29 Dec)",
+  "text": "Forecast window 21 Dec–03 Jan. Who is affected: winter wear, heaters and geysers, cold-related illness, frost risk for crops.",
+  "url": "https://open-meteo.com/en/docs#latitude=30.9&longitude=75.85",
+  "ts": 1797832836,
+  "engagement": 3,
+  "label": "3 alert days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "textiles & apparel",
+   "cooling & appliances",
+   "healthcare & pharma",
+   "agriculture"
+  ],
+  "pain": [],
+  "score": 8
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 92.31 — -0.40% in 30 days (rupee stronger)",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1797832836,
+  "engagement": 40,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "neutral",
+  "sectors": [],
+  "pain": [],
+  "score": 1.4
+ }
+]
