@@ -1,323 +1,355 @@
-# Opportunity Radar digest — 2026-12-21
+# Opportunity Radar digest — 2026-12-22
 
-Generated 2026-12-21 06:04 UTC · window 30h · collected 1822 → 1351 new after dedupe → 59 selected
+Generated 2026-12-22 06:57 UTC · window 30h · collected 2207 → 1636 new after dedupe → 64 selected
 
 ## Source status
 
 | source | items | status |
 |---|---|---|
-| Hacker News | 166 | ok |
-| YouTube | 753 | ok (167 videos) |
-| Google News | 710 | ok |
+| Hacker News | 188 | ok |
+| YouTube | 764 | ok (164 videos) |
+| Google News | 991 | ok |
 | Google Trends | 20 | ok |
-| RSS feeds | 29 | ok |
-| Policy & economy news | 85 | ok |
-| Policy feeds (RBI, ET, Mint, BusinessLine) | 51 | ok |
-| Weather (Open-Meteo) | 1 | ok (15 cities checked, 1 alerts) |
+| RSS feeds | 63 | ok |
+| Policy & economy news | 91 | ok |
+| Policy feeds (RBI, ET, Mint, BusinessLine) | 81 | ok |
+| Weather (Open-Meteo) | 2 | ok (15 cities checked, 2 alerts) |
 | Air quality (Open-Meteo) | 5 | ok (15 cities checked, 5 alerts) |
 | Currency (Frankfurter/ECB) | 2 | ok |
 
 ## Rising terms (today's mentions vs 7-day daily average)
 
-- **amo** — 14 today (avg 0.0)
-- **prompt** — 25 today (avg 1.1)
-- **modi** — 10 today (avg 0.0)
-- **lead** — 16 today (avg 0.7)
-- **discount** — 9 today (avg 0.0)
-- **deus** — 9 today (avg 0.0)
-- **cii** — 9 today (avg 0.0)
-- **voc** — 8 today (avg 0.0)
-- **milk** — 8 today (avg 0.0)
-- **students** — 7 today (avg 0.0)
-- **uma** — 7 today (avg 0.0)
-- **freela** — 7 today (avg 0.0)
-- **muito** — 7 today (avg 0.0)
-- **seus** — 7 today (avg 0.0)
-- **aben** — 7 today (avg 0.0)
-- **bets** — 7 today (avg 0.0)
-- **squeeze** — 7 today (avg 0.0)
-- **technosports media** — 7 today (avg 0.0)
-- **media group** — 7 today (avg 0.0)
-- **ftas** — 7 today (avg 0.0)
-- **nepal** — 7 today (avg 0.0)
-- **consumption** — 7 today (avg 0.0)
-- **que** — 15 today (avg 1.4)
-- **leads** — 21 today (avg 2.4)
-- **losing** — 6 today (avg 0.0)
+- **flower** — 19 today (avg 0.0)
+- **kucing** — 14 today (avg 0.0)
+- **ide** — 12 today (avg 0.0)
+- **salamat** — 12 today (avg 0.0)
+- **won** — 10 today (avg 0.0)
+- **lymph** — 10 today (avg 0.0)
+- **lymph labs** — 10 today (avg 0.0)
+- **invests** — 10 today (avg 0.0)
+- **upgrad** — 10 today (avg 0.0)
+- **earendil** — 10 today (avg 0.0)
+- **goyal** — 10 today (avg 0.0)
+- **mga** — 9 today (avg 0.0)
+- **startup lymph** — 9 today (avg 0.0)
+- **roam** — 8 today (avg 0.0)
+- **isabgol** — 8 today (avg 0.0)
+- **kharesiya** — 8 today (avg 0.0)
+- **opus** — 7 today (avg 0.0)
+- **flash** — 7 today (avg 0.0)
+- **jadi** — 7 today (avg 0.0)
+- **fy26** — 7 today (avg 0.0)
+- **apka** — 7 today (avg 0.0)
+- **maja** — 7 today (avg 0.0)
+- **aku** — 7 today (avg 0.0)
+- **kharesiya brands** — 7 today (avg 0.0)
+- **releases** — 7 today (avg 0.0)
 
 ## Pain-point signals (people describing a problem or need)
 
-**[P1]** 7 Claude AI Side Hustles That Actually Paid Me (Up to $100/Day)  
-_youtube/video · 3,349 views · 20 comments · pain: willing to pay_  
-These are the 7 Claude AI side hustles that actually paid me up to $100/day. 🔗 Full Blog Breakdown (7 FREE Claude Skills): https://shorturl.at/6UXSQ 🔗 Connect Claude AI to Higgsfield: https://shorturl.at/rM8mw I’ll walk you through each one step by step, showing you what to create, how much it…  
-<https://www.youtube.com/watch?v=V2sl2vjce1w>
+**[P1]** Show HN: Moonshi – A Model Trained for Writing  
+_hn/show_hn · 1 pts · 2 comments · pain: frustrated_  
+This project started as a side project to learn more about fine-tuning / training / custom reward models and understand what works and what doesn't in changing the way a model thinks and works. Chose to solve for AI slop because was getting frustrated seeing the same kind of robotic writing…  
+<https://news.ycombinator.com/item?id=50997454>
 
-**[P2]** Sold Out!  
-_youtube/video · 4,577 views · 1 comments · pain: sold out_  
-<https://www.youtube.com/watch?v=JGHSKKYf0aQ>
+**[P2]** Show HN: Ursa Agent – a free task scheduler for Windows  
+_hn/show_hn · 2 pts · 0 comments · pain: pain point_  
+I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle. I've managed automated tasks on Windows via Windows Task Scheduler for decades. It's fine for a…  
+<https://news.ycombinator.com/item?id=51001764>
 
-**[P3]** Show HN: I built an HTML tool that decodes HN comment history  
-_hn/show_hn · 4 pts · 0 comments · pain: frustrated_  
-Hello HN, This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet binge back in 2014, for reference. [0]. Anyway, I…  
-<https://news.ycombinator.com/item?id=50983680>
+**[P3]** Show HN: Learnsubs. Animated subtitles where words flash when spoken in the L1  
+_hn/show_hn · 1 pts · 1 comments · pain: too expensive_  
+A "learnsub" is an animated subtitle where the words in the subtitle flash when the corresponding words in the original language audio are spoken. They make the details of an actor's performance more legible to foreign audiences, and we think they'll be really nice for beginner language learning.…  
+<https://news.ycombinator.com/item?id=50993861>
 
-**[P4]** How to Find SaaS Ideas That Companies Will Pay For 🚀@baileypumfleet  
-_youtube/video · 839 views · 2 comments · pain: willing to pay_  
-What if your next million-dollar startup idea is hiding in a company's existing budget? In this podcast clip, Bailey Pumfleet, co-founder of Cal.com, shares a practical business strategy for entrepreneurs, SaaS founders, and developers looking to build products that customers are willing to pay…  
-<https://www.youtube.com/watch?v=fRwx1QfNhKA>
+**[P4]** How to validate your app idea before building it #shorts  
+_youtube/video · 183 views · 0 comments · pain: complaints_  
+How to validate your app idea before writing a line of code. Check complaints on Reddit/X/1-star reviews, talk to those users, and test demand with a simple landing page. #appbuilding #indiehacker #vibecoding #startup #saas  
+<https://www.youtube.com/watch?v=Qu7fYIchhvw>
 
-**[P5]** Meesho Seller Ko Wrong Return Se Kitna Nuksan Hota Hai?  
-_youtube/video · 446 views · 2 comments · pain: frustrating_  
-Meesho par online selling karte waqt Wrong RTO aur Wrong Customer Return milna ek seller ke liye kaafi frustrating ho sakta hai. Lekin kya in returns ki wajah se business mein bahut bada loss hota hai? Is video mein maine apne 1200+ dispatched orders ka real experience share kiya hai. Ab tak mujhe…  
-<https://www.youtube.com/watch?v=9a9mq5048lM>
-
-**[P6]** Ask HN: Is there any organization working on ensuring open intelligence?  
-_hn/ask_hn · 1 pts · 1 comments · pain: is there any_  
-I'm a nervous optimist. On the one side, we have huge trillion dollar+ corporations like Anthropic, OpenAI, and Google, hoovering up as much intelligence as possible and building whatever walls they can around it. Right now, the local community is 6 months behind, but it's clear that is a…  
-<https://news.ycombinator.com/item?id=50981684>
-
-**[P7]** Become the Bridge 2027  
-_youtube/video · 296 views · 0 comments · pain: pain point_  
-Be the bridge in 2027. You don't need capital, inventory, or a complex product to start a business. You just need to connect someone who has an urgent problem with someone who knows how to solve it. That is the simplest business model in the world: • Find a real pain point • Find a reliable…  
-<https://www.youtube.com/watch?v=aYuCUE2XyJs>
-
-**[P8]** Ask HN: Any Alternatives to Electron?  
-_hn/ask_hn · 1 pts · 1 comments · pain: alternatives to_  
-<https://news.ycombinator.com/item?id=50974959>
-
-**[P9]** Comment on: B2B Leads with Claude #ai #skills  
-_youtube/comment · 0 likes · pain: is there any_  
-Is there any open source ai for education. In schools to manage time table, scheduling school events, settings UT, and other examination with marking scheme with result analysis which identify the weak concepts for every individual students and planning to upgrade each students skills  
-<https://www.youtube.com/watch?v=D6dY4zgZjtU&lc=UgzD5RnsjV3Bm96tEhJ4AaABAg>
-
-**[P10]** Would you invest with a firm that attracts more than its share of complaints? - Investment Executive  
+**[P5]** Bradford window firm bosses sentenced over £124,000 fraud involving elderly victims and 122 complaints - Asian Standard  
 _news/IN · pain: complaints_  
-Would you invest with a firm that attracts more than its share of complaints? Investment Executive  
-<https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdmxUU1VjY2RpOXJCc3c3UHRvVFFsQ0s4WWhpVUl5ZXpfbG1hN2ZUOTFwTUNvaDJiR1JhbUxZU3NyeGMzU0owdkI5V2xCUXdFWTZ5MVhETGNSMm4yWWllZWp4Ul9yTXBkY3Z4ZzlNWGxZVUNGZDh6NkVuQlIwS3FIQ0hhbEtJVjFVNml5a0hUYU44RVlEVkRGUGp0RkExVjZuRE5LaTV6aUE5UERUSnZxNGl1eXJBT0NVeGFvR2lub3FwejA0Uk9zUGtOa01xVE9XSkpOMGJxaWhkbmZJSkNVVA?oc=5>
+Bradford window firm bosses sentenced over £124,000 fraud involving elderly victims and 122 complaints Asian Standard  
+<https://news.google.com/rss/articles/CBMizgFBVV95cUxOc3pGUDF4Q2lLSWdONU9xblZfd0xwZFVEazQzTjhoNWpyd2tISXliVV9IejJ4bnFNanZXVFNNWVhQdDc5WWV1T2tsUV9reVFTM19yQzQtMHNITDBWWHpBT3p6Vk53SjR3cWZjWEl2U3BHNXA0RnBHaWlEeW1pNGo0NUFId1JZME5yM1BxSjNzT1F1bXM5MW1LT01FeF9peXU2c0REakdtbGR6Z2U4V2owSGszMlhQNTBFVWJxeW5qTjdsamtPZ2JXcFRIWGJlQQ?oc=5>
 
-**[P11]** New e-Consumer app allows consumers to compare prices, file complaints - Stockwatch  
+**[P6]** My Competitor Raised $130M. Should I Still Build? (How to Validate a SaaS Idea)  
+_youtube/video · 0 views · 0 comments · pain: complaints_  
+A landlord with six units wants to build her own property management software. Then she finds out one competitor has raised more than $130 million. This is how to check a SaaS idea before you write code: map the rivals, see who gets paid, read the complaints, and find a search you can win. The…  
+<https://www.youtube.com/watch?v=7u-4RfZZiD8>
+
+**[P7]** Labuan consumer complaints increased by 84pc this year - Daily Express Malaysia  
 _news/IN · pain: complaints_  
-New e-Consumer app allows consumers to compare prices, file complaints Stockwatch  
-<https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTk40QXhHWklla0pSMWFubFZkc0gycHJUN19ZVzg0OGw1ajg2NVc2YUQxV0syYjdweEFaTUpNRXVVZlVPX3VCVHpVNk9YNWc3TkNucko2MXBCdVRDRVNpWVRZM0hMNXltQ2JfTTZNQWwwcWpKdUN4TmxTNUJGUE1FV2gxSER6ZHBwRkQ1cnNjMTdYZF96U2tmZ3NyWEY1M3hyUzlvOFZPT0I1Qzg?oc=5>
+Labuan consumer complaints increased by 84pc this year Daily Express Malaysia  
+<https://news.google.com/rss/articles/CBMioAFBVV95cUxQUEtzVVVtanFnbWhuSEhQdk0wTmdXOXdtUjR1bU5nYm5nZ1VjaUl2dUFvM3ZxUjZYYUpkQ0YxOTRHVk94UTBmSkNRcUh1UDY5V2NqM0gzanNWNklsLUtTSjhMT2ZkY2g5OV95NDhDNjZKcmkyeFh0VzBaamhsbDJQWlpkQW1tNFI4S3dtVFBTWWVXS19ZWUdERmVWa3NtUTZz?oc=5>
 
-**[P12]** Safaricom addresses customer complaints over fast-depleting data bundles - People Daily  
+**[P8]** OpenAI is loosening restrictions on its models for cybersecurity pros  
+_TechCrunch · pain: complaints_  
+Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.  
+<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>
+
+**[P9]** ASA tells MPs Black Friday ad complaints more than doubled to 150 - PPC Land  
 _news/IN · pain: complaints_  
-Safaricom addresses customer complaints over fast-depleting data bundles People Daily  
-<https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXRVUlVZcDVNMWVwOEtZUldQVGIwN3BJbUVMd1FFOWhuVEtqTEdCOTR0MkVZdjQ0bjZXUHpnNFpCN3ZWYXBQR2hGOHo0TWl4bFZkTmVjRTdZU2hWT2tqS1FwMWtNMUJtR1RVZWMwOUh3VTNnb21tQ0NEbWRwYjZjSG42TVpqdk5zN3djaWFaeWRGbllyVEwzQUxwdFVRYTZSeThiQ2kwSlg1M255RVE?oc=5>
+ASA tells MPs Black Friday ad complaints more than doubled to 150 PPC Land  
+<https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkdXRUF2TjFTY3FYSkFpUU9VRjFwLW85UDJRaUJiYlJ6cnhqQ25vVHBFQjhOVzZsSW1fZk1iRGJETXdENzk0eENJUkpjVmpZQmZYZEI0clpZbXV6cXVFLTdSUHBEcmR5OHhsVWlIZnZsWVY3aEpyX2VqM3ZkQTBIOHE4UURyZGpXQ2xR?oc=5>
 
-**[P13]** Adebayo: Data Depletion Complaints Are Real Just As Consumers Can Audit Their Usage - New Telegraph  
+**[P10]** FROM FINANCIAL CONFUSION TO BUSINESS CLARITY!  
+_youtube/video · 13 views · 0 comments · pain: struggling with_  
+Struggling with bookkeeping? See how one owner got organised records and clear profit figures. Agnes, who runs a hardware supplies business, struggled to keep records, track money and know whether her business was profitable. She worked with CPA Ken of FiscalOrbit Consultants. After almost one…  
+<https://www.youtube.com/watch?v=aXqVG8Qt3Us>
+
+**[P11]** Punjab Consumer Councils Resolve 5,471 Complaints, Provide Rs9.34m Relief - UrduPoint  
 _news/IN · pain: complaints_  
-Adebayo: Data Depletion Complaints Are Real Just As Consumers Can Audit Their Usage New Telegraph  
-<https://news.google.com/rss/articles/CBMirwFBVV95cUxQNDZKaFBoRTNlTlRnWFVTUmw1VjJlSnQySkFkWVpVX3EzVXFfMzJ2V2lXWE5TSVpWdmRjVWVsYVlYWUVUckY1UWV1MG5PMDYwX3BwYjRwblBnNXktSnhtbEZCQkhkdzM4NEFhajhBa3c2S3M3RE9GbjQ5dFp1dmNjQjBHaUxDQU1SeWxIQmtkSm1UUVk1dWRfZEVmRWlGN2QyS1dWQy1pZDZ0bURKRzRB?oc=5>
+Punjab Consumer Councils Resolve 5,471 Complaints, Provide Rs9.34m Relief UrduPoint  
+<https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXNrdzAxZnR4WnAxVFF5WUxwMjZIY1J2T25IOF9KblpQUk4zWlJBRmpBaW5Jb1BkZkhrd0tJLTlieGdwamprUURYLVRCNzFzNzFuZG1GYUw0M0hGR2hreFVITXl0SUxZUUFjV1R2S0FvV1BqdmlsX3cwNHI3bmRwWENwWm9tazMtNTJSTjdUU0ZYQnFITlFhQlFrZw?oc=5>
 
-**[P14]** Why Xi Jinping was reportedly frustrated by India’s stock market performance - The Financial Express  
-_news/IN · pain: frustrated_  
-Why Xi Jinping was reportedly frustrated by India’s stock market performance The Financial Express  
-<https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbzRTRDI4aGJkUXRnLUNkNDhuMUt5WjkyNmZQNEVsS0NTekc0ZG1Oc240Rk1jc0pONUdZZGU0Ui1IVGo4M2VieThEY2JRaFBSOWJ4ZVVGaE0wRVNfVk04aFo5b0hZa3hJbkdCYzU1SGxtbTZGclBtUWJQVkl2alZiZlc5cjRQT2NibGJLWDRMNUxGc0hVYjdnUkQzbDd4XzdaZTF0NXZoamF6U2ctblkyekRQcmN1MmtVc1Z1b2picE1oUW9yNWVRQXBIamR6UDIzbDVwdlZFQkg1dVBxa1HSAeQBQVVfeXFMUFgyUGU0XzV6VmF1QmdzdlNTUDNtamd2X0Q3WlVQRWhIWWVGeGd1dng2QXE3ajFJbldSYXpEOHIwVHM2bmZuTmJPV3I5cXJtdHpQdlpuSEJGWUZteTR3MHUwbVVLR3lKak1XNloyXzc5UFZ0Mk9WX2pYR0dma0t3N0JYT1JIY04xRnZRWlA0cV9EU0p1WV9aWHFPczBVaWk5SklxYlRaei1IQWdaUGZybnJuNE95VmowZEg3UjZfWE9JNGF5SmZzSUFDWEtEMFNYNUY4d1dJcm1tMTlxdjRUM0dockZx?oc=5>
-
-**[P15]** See which US airlines have the most discrimination complaints - NewsNation  
-_news/IN · pain: complaints_  
-See which US airlines have the most discrimination complaints NewsNation  
-<https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVFfZVh6ZTBnVW5NY1ZTMWlWc3BMcmNNQUxQek56aEpUd2dnVDRqZVhtdG5EYUhCUVJyU1k1bE94bkZpNF9oTXI3dzkyMWFwUjNUXzRFUjFwM296Y25keHI4RGhwdkhXZTdOMVluY25HTjR6QjB3QjNMYzBVUHk5Zkg0cmhlOWlC?oc=5>
-
-**[P16]** Aavin customers in Tiruchi face milk shortage - The Hindu  
+**[P12]** European apple shortage could create export opportunities for Azerbaijan - FreshPlaza  
 _news/IN · pain: shortage_  
-Aavin customers in Tiruchi face milk shortage The Hindu  
-<https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdEU1Y2dTa2dQVHdBeFplUUFGaXIyUVBFdnpRM3p6UXRlV2VqOWhCS0oyX2ZsM1lFenpUWlZUSE10MWRaQVFhdzZKRVM3U1hxU0VORHI2eldhZU10WUM4SnQtR3RQejE4MkNrNllQd1UzNWxXMDVsRnp5UTJNTVJMdFVIX0pRWFpqcXE1UUFZQUJuVHJUZk1oelFjMEZsNFRqOUF3UXlMdkJtQkdsLVNmMjdSWERyZ3ZR0gG_AUFVX3lxTE94ZFg1WFhQaldDVHFuTmRsSjNmZXJaZlFrRnJpVXM1M0xkWkVJeXJRTUlYS3dlMTVXRERaYks5eGVGZlRmc21FbWdNUS10M0JxTXRLZkZpR3poTTRjdkF6SkdBWFdRYXBjcnF6cFBEVFFaYXh4MUkyallkeFNCY2lqSEhZSWFvSHNwOUFPVmZTVC0wRDlfWkRCcG9sNmd5Y3JxcE9COFVvZE0yWjdEWjFob28tX2Y5YnRnR3dwTUJ3?oc=5>
+European apple shortage could create export opportunities for Azerbaijan FreshPlaza  
+<https://news.google.com/rss/articles/CBMiwAFBVV95cUxQanlZakdJVThQbG8xajg3eFY1VnhoVV9Vak53WlREZE1JekRrUU9DUl9XUFk2bUpVNXFXcFl0T1FENFZjbURSUUZ6SEVnX0RYUXlwZlRHald0WFNwRC1ZUHdRUWNQZ1UtdE5IZHFiSTNaY1dnVkpid19mSzU1WEZ2S00zYUV6QzRTV194MURWbTR3UVIzNHVQWEZlNFNnRFo3NkE4dDJ4Y2x6cjd0MHp2V1RfellMSHJlQklXYjh4R2U?oc=5>
 
-**[P17]** The Brain Song Consumers Reports (2026-27) Legit or a Scam Honest Review & Complaints.png - The Arab Tribune  
+**[P13]** Would App Developers Pay $10 a Week for This AI Tool?  
+_youtube/video · 38 views · 0 comments · pain: complaints_  
+An AI SaaS idea for indie developers. Every Monday, a short email groups app reviews by issue and shows which complaints keep coming up. Before building the software, make one sample digest from public reviews of a single app. Send it to the developer and offer to deliver the next one for $10.…  
+<https://www.youtube.com/watch?v=XfQnm95tgfE>
+
+**[P14]** Fee disputes make up 85% of complaints about elderly care homes: watchdog - South China Morning Post  
 _news/IN · pain: complaints_  
-The Brain Song Consumers Reports (2026-27) Legit or a Scam Honest Review & Complaints.png The Arab Tribune  
-<https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQlZLNWo5VVZsd0VYbjFockZCTzhGLU51Y2VYM3p0N3p3YV9YZmpmNFY5YXhtRWI5WE1BWmNEN0o0dzhNcFZSR05Jakl6MzFXTjc0M2pScWtXMkxsSkpPQWtvd0cxR2o4VzNJNW5URG1BRlNmRWZPVTg3T2pJeW9faXV3ZTBRYWVPaEtjT1RpdFJtdWNEb3RQU1lWVTdFN3gxeXNwWHJTRTNPNWtGeWtxZmlXalZWam4zVHkzTzZUQkwxWUMyNFZQT2FSbjh0QVNFaFVMVERHT3Y0eE9rbWxvS1NERG9UODJlc3JpV3BjQUNEN3NVRUNr?oc=5>
+Fee disputes make up 85% of complaints about elderly care homes: watchdog South China Morning Post  
+<https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSmdIN1gzWWkyTEpORmxYR2pYZlFvVHpWRnBqczhWdl90bV9KN0FzM24wLThXMUl2a3pPbDZ5bGFBQWxzS3gyQ0RjVE92cXM3Nk1aWjJIaUZqT2N5OFFJZ1FBaXNkYVFRYjFhTTM5LVFNZmRIXzhZVGZhdXBMTTlLNU5MZVIxc2pLUTcyWU9JeEhlc09odklCdW85bjdtYmlsb3lUcjFzZEV6SDNqTW5wcUdjdS1lVUFTYi01bnFTR0pUNy1uNGI1SXY1UGpnMm050gHQAUFVX3lxTE5UR1I2ekp3RkVha09RLTNjLWZZMUxoYmgxanJLR3c3c1hndUc5blRHV2dfR3VRWE55djFZWTFieTI1UDBBTWdsY0p2SUZVUnpULVJvUXRsMmswcGdZa2ZoUUdwMjZoXzU4blpXVW1fTzNvM3Y4Nl9MUWRTdXMzY21sWTl1SXV6MVVoQjF1N2hMd19kb2xldnVSNU04QS1TT0MybWVzREFCQUYxZFdFSDVlcnlpTl8xZDhKenJuejVVYVJSZGdNOXpJczNZYmJMaVc?oc=5>
 
-**[P18]** 'Just because there isn’t a smile doesn’t mean it’s rude’: S’porean hawker urges customers to be understanding after service complaints - Mothership  
+**[P15]** NEA suspends Kathmandu Valley power network upgrades after consumer complaints - The Himalayan Times  
 _news/IN · pain: complaints_  
-'Just because there isn’t a smile doesn’t mean it’s rude’: S’porean hawker urges customers to be understanding after service complaints Mothership  
-<https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbnZlaUFpSTNhVTZDM1lsVzFBNm5uTWp2OVFVbTNqMWFnSlBVczBQVjF1ZUxyM2dEZ2kxSTBtQnY3LW5odHF2V3M4QkVzOHVnSFhEU25XZ2VtODJTV0JmX0N5Sk1Lb1hfTWxXaTRFWTlCWU9vVmFGbk9DMXFwVnFXQzlYanh3TDRhTFBZT1lXd2RUcUtVWWY2dWs4NXF2Q0ZFa0tQQlRiNHRGV0FfcnMxTXdNZ2pra2hWX1dFZW9nZGRibE95dkE3amFzdGhGRkgxQXNNVDF0ZTIwTTJNTXBwcXJfMm9iX0IzMW1yeG0wNW8?oc=5>
+NEA suspends Kathmandu Valley power network upgrades after consumer complaints The Himalayan Times  
+<https://news.google.com/rss/articles/CBMiugFBVV95cUxQV3ZQRFRFazQxVnY2QVloTGs1YU9RbWUzUmY1MFhJVnoyZ1lxMzVhaGozeFFGcU9Qc3Fob2RhRWNYYkwzek5sWERMYkxvWk05QVhMN3RLNU94S1ZCLWVxYTEycDRPTEJsR2NVQXRKSmx5c1dHZUxOVXdwdWttakNQczNnQ1h4NTljRVdtbTNnWGk3bkJlaXNUZWIzODFiMjZPZFYyWkthQWFYMWllVlE2cmU5Sno0QmVaTEHSAVxBVV95cUxNUTZMZUFzNlRkeklaVEg0OWNhU21pcG9RS2VvNnBmSlJQa0xFVlNzOUVmS3lQTEtEWnZJbEFwUUxlU3J0MUlPS005aklKWVhTMXh6OFlhOWowYlRVZA?oc=5>
 
-**[P19]** "Too expensive" usually isn't about price #marketing #sales #smallbusiness  
-_youtube/video · 23 views · 0 comments · pain: too expensive_  
-"Too expensive." Three words every business hates. But price is rarely the real problem. Maybe they can't afford it, don't see the value, don't trust you, or have something more urgent. Review your last ten "too expensive" objections and sort each one. If only one or two are real budget problems,…  
-<https://www.youtube.com/watch?v=XMAO_WqMLdY>
+**[P16]** Kodak Revives Microfilm to Combat Cyber Threats and Supply Shortages - Thailand Business News  
+_news/IN · pain: shortage_  
+Kodak Revives Microfilm to Combat Cyber Threats and Supply Shortages Thailand Business News  
+<https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaEdZVnJzbEpCLXhjdWVYNTBtNDlPRVh6dk5RbFg3dkZ4UU5kSnUwUjUtNWJqSVhnMlVHUFQ5b2RYck5BUnl0ekFNYkNvdmVsWDBHM1Z5ZDFvMXJXU0k1cDNYMTcyNmtkRkczbk5ZNzN5bjdKTnhINnExNXhQTUowZXd2RFI0UmlRV1lyTW1ReTA5SXhZeEZNN0JQX2IzWWE3RGhRU0JqUldqcjlqc1ZiRW9tV1pDaFNTWGpZ?oc=5>
+
+**[P17]** 8 Frequent Customer Complaints About Papa Johns - Tasting Table  
+_news/IN · pain: complaints_  
+8 Frequent Customer Complaints About Papa Johns Tasting Table  
+<https://news.google.com/rss/articles/CBMid0FVX3lxTFBFYU9VWFQtQ1QyUk9YcVVQOXJDaDZ3TklmN1JLZW41Vi11RUd1aC04a0JRSWVydE01YlNIYmN0M19fWFZVUkU0N2lpN0ZmbWgxNnZLWTZGRUhLVWg4Y0x0SkVLcXZuaWZaLUdiNVpndlcyb3A2cWRZ?oc=5>
+
+**[P18]** 85% of complaints about Hong Kong elderly care homes involve fee disputes, consumer watchdog says - Hong Kong Free Press HKFP  
+_news/IN · pain: complaints_  
+85% of complaints about Hong Kong elderly care homes involve fee disputes, consumer watchdog says Hong Kong Free Press HKFP  
+<https://news.google.com/rss/articles/CBMiygFBVV95cUxPWVlUVEVoRGQzc0ZaODRJd3BhU1Y0T2hvNEJqUzhOVFBLVXFIdTJKU0dNSEV4OUV1alRWcHFSX25JblZ0WXhfa3RsbWpiUlF1bmlXc1gzNFJMampmV28wSm5tMHJkak9VUFhhMEhESFdEbUNyRkpxQmxmenp4R2wwRkJtejJ3dzZsUVp5RFJMMVh1Q1pEcXN4Vk1wN0tKTHVHdE1SbkpWOU9iZVdYOV9ZYVNtckdYSUVGWUwteHlURTl1SWdaMnpERXln?oc=5>
+
+**[P19]** Uzbekistan plans flexible mobile tariffs after 2,100 consumer complaints - Trend News Agency  
+_news/IN · pain: complaints_  
+Uzbekistan plans flexible mobile tariffs after 2,100 consumer complaints Trend News Agency  
+<https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CdVh0ZXRWQ3Q4OWhQVGNSUWNIRkhZQUlIY29EdEtkMUVWVllrNVNTOTBJbzdCZ2lVVHRfNnp6NUhiTHZFNk5XZU4xU1Z6cGhTb3lOMGt4Z0oxRXJqa2Rn?oc=5>
+
+**[P20]** Travel firms criticise error-strewn customer complaints written with AI - Travel Weekly - Home  
+_news/IN · pain: complaints_  
+Travel firms criticise error-strewn customer complaints written with AI Travel Weekly - Home  
+<https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlNDVUR3SXVCWGNxX1U0MnBPWkUtek1ZUFpiYXotNmpFTS1XaEo3SG1hUjRFLTNqWjNFX2tJYnZGS0g0YWVERGFVQ1JsNVpNNXA1MXBQWmJNdXpGOVNTbmstcTJkYUJrOUpUWXZfeUhCNzR2OW1qRUpmX3FZamVQcGdrdno3c05ZemdGR0ZnU0t5cm92ODZzQlV5eG5iNjZvMWUtSmVB?oc=5>
+
+**[P21]** 'Most complaints on private elderly homes over fees' - 香港電台新聞網  
+_news/IN · pain: complaints_  
+'Most complaints on private elderly homes over fees' 香港電台新聞網  
+<https://news.google.com/rss/articles/CBMib0FVX3lxTE1EM0RuS0NtUFZybV8yU2ctcGlSVmhmTm1ackxRcWlQaGptY1ZlanNLdTFoR1lReDFlX3d2aXVkWkJUVUF1Rlkwd25rRVFxd19QVVc0ZnlqUnBwVUtISEQ3NS15djhkU0VZSk1RdHhmVQ?oc=5>
+
+**[P22]** Kathmandu Valley's power upgrade works halted amid rising outage complaints - The Rising Nepal  
+_news/IN · pain: complaints_  
+Kathmandu Valley's power upgrade works halted amid rising outage complaints The Rising Nepal  
+<https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kMUxnZlJlXzVjdEcwZUZMNDZnUGtJa1NCdXpqUnNqenhQWUM5cENSbWFCSU5qUzJZeEloR3JONjBGaW5FR2dXLUhHaW9ZUmdi?oc=5>
+
+**[P23]** PURC resolves 92% of 14,000 consumer complaints — Executive Secretary - Ghanaian Times  
+_news/IN · pain: complaints_  
+PURC resolves 92% of 14,000 consumer complaints — Executive Secretary Ghanaian Times  
+<https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWlyNzllSmMzUHRZY0tuX19ONXNjUmtPa3lwQ0dmb0FpN1FrZURFc05GUldkQk5ua1h6c3k3Ty15cVZoY2ZXRUZXaUpHX05yVF90ZjZwT1RqcnlEUU81UzNnb1BzU0EzekZ1Sl9DM094Q2NldGxpM0pYcFRjQTk4UV92aUR3bnB6U1MzWUdhSFM5UGFVdFdPXzdZSQ?oc=5>
+
+**[P24]** Government suspends power grid maintenance in Kathmandu valley amid outage complaints - radionepalonline.com  
+_news/IN · pain: complaints_  
+Government suspends power grid maintenance in Kathmandu valley amid outage complaints radionepalonline.com  
+<https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Xa01oTThpM2ZuSUJHeVFKaTJzNk51SWJvaHJUakZleDEwM1kxOEpUTHJSZ09zb1p6Qjc4NlVnWlVyM0FuMXh4cHBaRXdacWx6eHNDWWFjaFlGMDdRME9yekRSYko?oc=5>
 
 
 ## Trend & news signals
 
-**[T1]** Ask HN: What are your predictions for 2027?  
-_hn/ask_hn · 459 pts · 1041 comments_  
-- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022:…  
-<https://news.ycombinator.com/item?id=50977627>
+**[T1]** Opus 5.6 and Sonnet 5.6  
+_hn/front_page · 1127 pts · 1254 comments_  
+System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...  
+<https://news.ycombinator.com/item?id=50995718>
 
-**[T2]** Block Anthropic traffic from your websites  
-_hn/front_page · 1492 pts · 613 comments_  
-<https://news.ycombinator.com/item?id=50976255>
+**[T2]** "I can't give you that tokenizer"  
+_hn/front_page · 1667 pts · 497 comments_  
+<https://news.ycombinator.com/item?id=50999227>
 
-**[T3]** Goodbye, Anthropic  
-_hn/front_page · 904 pts · 428 comments_  
-<https://news.ycombinator.com/item?id=50983207>
+**[T3]** OpenAI Voyager  
+_hn/front_page · 615 pts · 404 comments_  
+<https://news.ycombinator.com/item?id=50990681>
 
-**[T4]** I got a live feed of everyone's Gemini chat titles  
-_hn/front_page · 611 pts · 173 comments_  
-<https://news.ycombinator.com/item?id=50980867>
+**[T4]** Pi Roam  
+_hn/front_page · 778 pts · 221 comments_  
+<https://news.ycombinator.com/item?id=50993391>
 
-**[T5]** Anthropic's developer backlash has officially broken a GitHub record  
-_hn/front_page · 397 pts · 184 comments_  
-<https://news.ycombinator.com/item?id=50983734>
+**[T5]** Upload your agent logs to accelerate open-source LLM research  
+_hn/front_page · 639 pts · 238 comments_  
+See also https://www.jonat.li/writing/share-your-traces  
+<https://news.ycombinator.com/item?id=50996047>
 
-**[T6]** Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography  
-_hn/front_page · 439 pts · 145 comments_  
-<https://news.ycombinator.com/item?id=50983657>
+**[T6]** Ask HN: So, where is all the improvement?  
+_hn/ask_hn · 302 pts · 382 comments_  
+Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users.…  
+<https://news.ycombinator.com/item?id=50993690>
 
-**[T7]** Ask HN: Future of AI?  
-_hn/ask_hn · 170 pts · 369 comments_  
-Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?  
-<https://news.ycombinator.com/item?id=50977135>
+**[T7]** DeepSeek prices may be causing Anthropic to influence government regulations  
+_hn/front_page · 425 pts · 179 comments_  
+<https://news.ycombinator.com/item?id=51000839>
 
-**[T8]** Anthropic to block Claude from being used to pretrain new AI models  
-_hn/front_page · 328 pts · 59 comments_  
-<https://news.ycombinator.com/item?id=50984048>
+**[T8]** Kimi K3.2 Flash  
+_hn/front_page · 429 pts · 93 comments_  
+<https://news.ycombinator.com/item?id=51000756>
 
-**[T9]** Freela em uma formatura 🎓 #vlog #eventos #freelance  
-_youtube/video · 36,200 views · 62 comments_  
-<https://www.youtube.com/watch?v=caVo32V4dTQ>
+**[T9]** Google Antigravity on Android and iOS  
+_hn/front_page · 454 pts · 149 comments_  
+<https://news.ycombinator.com/item?id=50994007>
 
-**[T10]** EY study: 58% employees say checking the output of AI agents takes more effort  
-_hn/front_page · 165 pts · 79 comments_  
-<https://news.ycombinator.com/item?id=50984235>
+**[T10]** Opus 5.6 blocks any research in number theory and algebraic geometry  
+_hn/front_page · 403 pts · 80 comments_  
+<https://news.ycombinator.com/item?id=50999499>
 
-**[T11]** Hacks went exponential in 2026 – CVEs hit a 32x pace  
-_hn/front_page · 164 pts · 90 comments_  
-<https://news.ycombinator.com/item?id=50982994>
+**[T11]** Working on Servo and improving the web platform for everyone  
+_hn/front_page · 435 pts · 141 comments_  
+<https://news.ycombinator.com/item?id=50988234>
 
-**[T12]** 3FS: High Performance Distributed Filesystem  
-_hn/front_page · 276 pts · 58 comments_  
-<https://news.ycombinator.com/item?id=50979897>
+**[T12]** Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you  
+_hn/front_page · 311 pts · 52 comments_  
+<https://news.ycombinator.com/item?id=50999634>
 
-**[T13]** OpenAI halts AI experiment after agents begin pursuing own goals  
-_hn/front_page · 138 pts · 79 comments_  
-<https://news.ycombinator.com/item?id=50984133>
+**[T13]** 4k malicious agent skills on skills.sh deliver a Windows infostealer  
+_hn/front_page · 300 pts · 90 comments_  
+<https://news.ycombinator.com/item?id=50992330>
 
-**[T14]** Anthropic designed Rattle to prevent ML research  
-_hn/front_page · 158 pts · 54 comments_  
-<https://news.ycombinator.com/item?id=50984921>
+**[T14]** Anthropic and Opus 5.6 safeguards block researching your own family tree  
+_hn/ask_hn · 242 pts · 43 comments_  
+Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 "Opus 5.6's safeguards stopped the response above"  
+<https://news.ycombinator.com/item?id=51000903>
 
-**[T15]** Japan's smartphone act at one year: app fees fall, 4% switched browser or search  
-_hn/front_page · 123 pts · 49 comments_  
-<https://news.ycombinator.com/item?id=50983461>
+**[T15]** Darktable 5.8  
+_hn/front_page · 302 pts · 73 comments_  
+<https://news.ycombinator.com/item?id=50991037>
 
-**[T16]** 40C3 – Schedule Calendar  
-_hn/front_page · 235 pts · 44 comments_  
-<https://news.ycombinator.com/item?id=50975293>
+**[T16]** Nvidia and SpaceXSI Join the Frontier Model Forum  
+_hn/front_page · 159 pts · 94 comments_  
+<https://news.ycombinator.com/item?id=50995231>
 
-**[T17]** Testing @zackdfilms’ Business Idea  
-_youtube/video · 98,413 views · 33 comments_  
-<https://www.youtube.com/watch?v=mMQkxOQTUBk>
+**[T17]** macOS Golden Gate 27.3.1 Released  
+_hn/front_page · 153 pts · 87 comments_  
+<https://news.ycombinator.com/item?id=50997263>
 
-**[T18]** A 17 year old macOS bug  
-_hn/front_page · 191 pts · 21 comments_  
-<https://news.ycombinator.com/item?id=50979750>
+**[T18]** Git 2.98  
+_hn/front_page · 192 pts · 60 comments_  
+https://lwn.net/Articles/1115628/  
+<https://news.ycombinator.com/item?id=50994523>
 
-**[T19]** Eel Fish Farming Can Be a Profitable Business! 🐟💰 #EelFarming #FishFarming #shortsfeed  
-_youtube/video · 471,008 views · 1 comments_  
-Eel Fish Farming Can Be a Profitable Business! 🐟💰 #EelFarming #FishFarming #shortsfeed Description: 🙏 Respect to the original video creator for sharing this interesting aquaculture idea! Wow! Eel fish can also be raised using a farming system, just like other fish. Instead of keeping them in a…  
-<https://www.youtube.com/watch?v=x5_oHpaoR7s>
+**[T19]** Apple Container (2025)  
+_hn/front_page · 190 pts · 35 comments_  
+<https://news.ycombinator.com/item?id=50999318>
 
-**[T20]** Multiple Bangladeshi banks suspend digital services to address cyberattack risks  
-_hn/front_page · 58 pts · 48 comments_  
-<https://news.ycombinator.com/item?id=50984976>
+**[T20]** Ide bisnis in this economy #bisnis #idebisnis #kucing #comedyskit #comedy #funny #fun  
+_youtube/video · 73,409 views · 154 comments_  
+Cat lovers, ini ide menarik bukan? Kucingmu jadi dapet jodoh sesuai keinginan babunya #bisnis #idebisnis #kucing #comedyskit #comedy  
+<https://www.youtube.com/watch?v=JWdIhEBwrnc>
 
-**[T21]** 500/-THE KAPRE LEERHE STORE | Latest Fashion & girls Collection 👗✨ | #Shorts #viral #fashion  
-_youtube/video · 152,451 views · 0 comments_  
-📍 THE KAPRE LEERHE STORE 🙏 Welcome to THE KAPRE LEERHE STORE ❤️ Yahan aapko milenge latest fashion, new arrivals, trending clothes & clothing collection ke videos. 👗✨ 🛍️ THE KAPRE LEERHE STORE ✨ Latest & Trending Clothing Collection 👕 Quality Products | Best Collection 📦 All India Delivery…  
-<https://www.youtube.com/watch?v=CIUn_1z-p4w>
+**[T21]** Lost John le Carré novella featuring George Smiley discovered in Oxford  
+_hn/front_page · 136 pts · 49 comments_  
+<https://news.ycombinator.com/item?id=50994499>
 
-**[T22]** Idée business dans les stations de lavage  
-_youtube/video · 55,724 views · 6 comments_  
-<https://www.youtube.com/watch?v=qVw3oUAMQy0>
+**[T22]** Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS  
+_hn/show_hn · 121 pts · 25 comments_  
+<https://news.ycombinator.com/item?id=51000025>
 
-**[T23]** Luxir: Open-source, Full-text, vector and faceted search with analytics engine  
-_hn/front_page · 136 pts · 20 comments_  
-<https://news.ycombinator.com/item?id=50979538>
+**[T23]** Business idea. #businessideas #businesstips #businessgrowth #funnyvideo #comedyvideo #youtubeshorts  
+_youtube/video · 269,590 views · 1 comments_  
+Super business growth tips, wait end and enjoy the funny video.  
+<https://www.youtube.com/watch?v=1j1bdiGU9VE>
 
-**[T24]** Do you see the logic here?  
-_youtube/video · 165,937 views · 65 comments_  
-Oh yeah, comment EMAIL to join 30k other freelancers getting free weekly strategies emailed to them!  
-<https://www.youtube.com/watch?v=NTs1xdgS8pg>
+**[T24]** Low Investment Business Idea 2026 | Waste Cloth Rags Business #Shorts #Openpot2D  
+_youtube/video · 174,139 views · 9 comments_  
+Low investment business idea 2026: kabadi se purana cotton kapda khareed kar usse cotton waste wiper rags banao aur garage aur factory ko becho. Waste cloth business, rags making business aur kam nivesh business idea ki puri kahani is Short mein. कबीर ने ₹20,000 से कबाड़ी के कपड़ों का वेस्ट क्लॉथ…  
+<https://www.youtube.com/watch?v=btLZ3DSpuBQ>
 
-**[T25]** Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)  
-_hn/ask_hn · 77 pts · 25 comments_  
-Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF):…  
-<https://news.ycombinator.com/item?id=50983558>
+**[T25]** Claude won't finish an XSS audit on my own website without "Defense Access"  
+_hn/front_page · 91 pts · 16 comments_  
+<https://news.ycombinator.com/item?id=51002442>
 
-**[T26]** Show HN: Open list of 51 direct cancellation links and refund dispute scripts  
-_hn/show_hn · 146 pts · 14 comments_  
-<https://news.ycombinator.com/item?id=50977377>
+**[T26]** Stop fighting saturated competition on Upwork and Fiverr🚨  
+_youtube/video · 82,008 views · 11 comments_  
+Here are 3 platforms to earn in US dollars remotely from India: Contra: Commission-free (0% fee) freelancing for designers, writers, video editors, and marketers. WishUp: Remote virtual assistant and ops roles working directly with global founders and CEOs. Turing: Full-time remote Silicon Valley…  
+<https://www.youtube.com/watch?v=epaFODh7OI0>
 
-**[T27]** Une idée solo business de couvre-murs  
-_youtube/video · 48,038 views · 7 comments_  
-<https://www.youtube.com/watch?v=TK1ykAYXkQI>
+**[T27]** Amul Franchise with less capital  
+_youtube/video · 110,333 views · 524 comments_  
+Amul franchise cost entha? Royalty ₹0, kani free matram kaadu! 🍦 Amul ice cream parlour pettalante mundu ivi telusukondi: ✅ Royalty: ₹0. Mee sales lo Amul vaata teeskodu 💰 Total setup: ~₹5–6 lakhs 🔐 Security deposit: ₹50,000 (refundable, conditions written ga confirm cheskondi) 🏪 Shop size:…  
+<https://www.youtube.com/watch?v=Sq9zYEuX6bM>
 
-**[T28]** A Creative Cafe Business Idea That Attracts Everyone!  
-_youtube/video · 70,048 views · 4 comments_  
-দুবাইয়ের RC Cities Cafe & Gaming Venue এমন একটি ব্যতিক্রমী ক্যাফে, যেখানে শুধু কফি খাওয়াই নয়, বরং রিমোট কন্ট্রোল JCB, এক্সকাভেটর ও ট্রাক চালিয়ে বালির মধ্যে খেলার সুযোগ রয়েছে। এই ক্যাফের মাঝখানে রয়েছে বিশাল Sandpit, যেখানে ছোট ছোট নির্মাণযান দিয়ে বালি খোঁড়া ও সরানো যায়। শিশু থেকে শুরু করে বড়রাও এই…  
-<https://www.youtube.com/watch?v=mREBPAUrA-Y>
+**[T28]** The "Vibe Coding" Epidemic  
+_youtube/video · 46,751 views · 212 comments_  
+https://www.patreon.com/c/mattycubed subscribe to my patreon for ad free videos, to support the channel, & more! Check out my 2nd channel! https://www.youtube.com/@matty2squared Follow my Instagram! https://www.instagram.com/matthewballs Follow my Twitter! https://www.twitter.com/mattyballzz…  
+<https://www.youtube.com/watch?v=mvMKA7-NRIk>
 
-**[T29]** Mixture-of-Loops Transformer  
-_hn/front_page · 77 pts · 3 comments_  
-<https://news.ycombinator.com/item?id=50982646>
+**[T29]** महंगी जमीन पर न दुकान बनाई, न होटल! फिर भी ₹60,000 महीना कमाता है 😱 | EV Business Idea #shorts  
+_youtube/video · 293,065 views · 7 comments_  
+महंगी जमीन पर न दुकान बनाई, न होटल! फिर भी ₹60,000 महीना कमाता है 😱 | EV Business Idea #BusinessIdeas #EVCharging #PassiveIncome #EVBusiness #MoneyMakingIdeas #BusinessStory #HindiBusiness #ElectricVehicles #StartupIndia #KadirKhan01 #Shorts #BusinessMotivation EV charging station business, EV…  
+<https://www.youtube.com/watch?v=pZ4O9ktRTkI>
 
-**[T30]** 3 UFC fighters made millions from side hustles  
-_youtube/video · 43,358 views · 1 comments_  
-Here is your full ready-to-paste package for this title. *IMPORTANT:* Is video me 2 risks hain. *1) Net worth galat bolna* — hamesha bolo *"According to Forbes / Celebrity Net Worth, estimated..."* *2) Conor ki whiskey ko promote karna* — TikTok / YouTube alcohol promotion par age-restrict kar…  
-<https://www.youtube.com/watch?v=gOpDZoRdg_I>
+**[T30]** The EASIEST AI Side Hustle To Start in 2027 (Copy This)  
+_youtube/video · 66,696 views · 92 comments_  
+If you were 18, broke and counting down the days to payday, what business would you start? Serial entrepreneurs Daniel Priestley and Chris Koerner, who has launched more than 80 businesses, walk Steven through exactly where they would begin. Chris explains why he believes helping small businesses…  
+<https://www.youtube.com/watch?v=RlA_Hv5gESY>
 
-**[T31]** Iskierka – programming language for synthetic data generation  
-_hn/front_page · 66 pts · 4 comments_  
-<https://news.ycombinator.com/item?id=50981562>
+**[T31]** We Got Another Problem. #kerala #business  
+_youtube/video · 49,091 views · 11 comments_  
+Another day, another challenge! 💯 Running a business is never easy. Every day comes with new opportunities, unexpected problems, and lessons that make us stronger. In today's video, I'm taking you along on our entrepreneurial journey as we face another unexpected problem in our business. From…  
+<https://www.youtube.com/watch?v=04wPjl8gjiI>
 
-**[T32]** They Created India's Craziest Innovation! 😱  
-_youtube/video · 25,087 views · 14 comments_  
-Chennai Resident IIT Madras Students crazy innovation is going viral across the internet, leaving everyone shocked by their unbelievable creativity, engineering skills and extraordinary business mindset! 🇮🇳 These young Indian engineers came up with a revolutionary innovation that could completely…  
-<https://www.youtube.com/watch?v=WijzkcKj5tQ>
+**[T32]** इस देसी फसल से बन सकता है Global Brand!, Isabgol  
+_youtube/video · 21,900 views · 235 comments_  
+क्या आप जानते हैं कि भारत दुनिया के सबसे बड़े Isabgol यानी Psyllium Husk Producers और Suppliers में से एक है? लेकिन क्या आपने कभी सोचा है कि इसी देसी Superfood से एक Premium Global Food Brand बनाया जा सकता है? इस वीडियो में जानिए Isabgol Business और Fiber-Based Food Startup का एक नया Business…  
+<https://www.youtube.com/watch?v=xhwSROm_PpA>
 
-**[T33]** punya kesempatan saat umroh, ide bisnis pun terpikirkan.  
-_youtube/video · 76,116 views · 6 comments_  
-<https://www.youtube.com/watch?v=ceRBtoMZjDI>
+**[T33]** Interlocking Blocks Business Idea | Unique Cement Blocks | Hack for Construction Millionaires  
+_youtube/video · 43,910 views · 17 comments_  
+Interlocking Blocks Business Idea | Unique Cement Blocks | Hack for Construction Millionaires  
+<https://www.youtube.com/watch?v=Ko4nN2QycuE>
 
-**[T34]** 프리랜서+대형견의 아침 기상 루틴 ㅋㅋㅋ  
-_youtube/video · 18,056 views · 22 comments_  
-#보더콜리 #보더콜리라이프 #보더콜리유튜브 👇와드 밥 주기👇 https://www.youtube.com/channel/UCqGJk_l1JFFMeYd803OHaYg/join - - - [인스타그램] ward_bordercollie [정보] 이름: 와드 ward 생년월일: 2020년 4월 9일생 성별: 여 종: 보더콜리 블루 트라이멀 (더블멀X / 소안구증X)  
-<https://www.youtube.com/watch?v=qZNpr7ToNdo>
+**[T34]** 4 High-Income Skills You Can Learn for Free on YouTube to Make ₹1 Lakh+/Month 💰 #Shorts  
+_youtube/video · 14,069 views · 18 comments_  
+Description: Want to learn high-income skills and start making money online? You don't necessarily need another degree. You can start learning valuable, in-demand skills for free on YouTube and turn them into income opportunities. In Part 2, I'm sharing 4 skills you can learn from YouTube that…  
+<https://www.youtube.com/watch?v=QLDra7txmac>
 
-**[T35]** แตงโม 7 บาท ขายได้ 70!  
-_youtube/video · 56,558 views · 21 comments_  
-Smartest watermelon hack ever! Turning a cheap watermelon into a 10x profit fresh juice served right inside the shell. Simple, refreshing, and genius! 🍉✨ #WatermelonHack #BusinessIdea #StreetFood #ViralIdeas #shorts  
-<https://www.youtube.com/watch?v=6_Y4gAvPdIE>
+**[T35]** ₹100 Product, ₹800 Price? Small Business Idea 😱💸 #smallbusiness #businessideas #shorts  
+_youtube/video · 112,107 views · 7 comments_  
+₹100 cost ➡️ ₹800–₹900 selling price! 😱💸 Inti nunde start cheyagala crazy online business idea idhi! 👇 💎 How This Simple Business Works: 1️⃣ Low-cost clear glass perfume bottle teesukondi 2️⃣ Daanilo tiny aesthetic pearls + manchi fragrance perfume nimpandi 3️⃣ Bottle neck ki cute satin ribbon bow…  
+<https://www.youtube.com/watch?v=pqhJxDfAt2c>
 
-**[T36]** The Indian Brand Turning Trash Into Gold  
-_youtube/video · 25,893 views · 4 comments_  
-The Indian Brand Turning Trash Into Gold Kerala's coconut shells were burned as fuel or dumped as waste. One Indian brand turned them into premium bowls, planters and decor that now sell mostly overseas. This is the story of how Thenga made waste worth something. #Thenga #BrandStory #WasteToWealth…  
-<https://www.youtube.com/watch?v=yFqoQaJafb0>
+**[T36]** Mamaearth vs Derma Co: Illusion of Choice Ka Business Case Study 📊  
+_youtube/video · 17,501 views · 23 comments_  
+🎙️ 5 Skincare Brands, 1 Bank Account! 🤯🧴 Mamaearth, Derma Co & Minimalist ka 'Illusion of Choice' Decoded! Kya aapko lagta hai ki aap skincare shelf par apni marzi ka alag brand chun rahe hain? Asliyat jaan kar aap sar peet lenge! Aaiye Indian skincare industry ke sabse bade marketing…  
+<https://www.youtube.com/watch?v=cV4Z3U-qNNo>
 
-**[T37]** 78 Items That Sell on EBAY and Make Money Daily in 2027  
-_youtube/video · 8,826 views · 37 comments_  
-What will sell on eBay in 2027? I'm sharing real eBay sales from my store, showing what each item sold for, where I sourced it, and how long it took to sell. From profitable Goodwill finds and thrift store BOLOs to garage sale bargains, estate sale treasures, vintage collectibles, toys, and…  
-<https://www.youtube.com/watch?v=7Za4VEqFM2k>
+**[T37]** Follow to see how I flip it! #pov #facebookmarketplace #sidehustle #fordranger #truckdeals  
+_youtube/video · 53,059 views · 27 comments_  
+<https://www.youtube.com/watch?v=5WimkrlvhBo>
 
-**[T38]** ఎవరూ కొనని స్థలం = ₹27,500/నెల | Parking Business Idea Telugu (3D)  
-_youtube/video · 31,392 views · 0 comments_  
-మీ ఏరియాలో ఖాళీ ప్లాట్ ఉందా? దీన్ని చూసిన తర్వాత అమ్మాలనిపించదు. తుప్పలు పట్టిన చిన్న ఖాళీ స్థలాన్ని రవి కేవలం ₹40K–₹60K సెటప్‌తో నెలకి ₹27,500 కలెక్షన్ వచ్చే పార్కింగ్ బిజినెస్‌గా ఎలా మార్చాడో ఈ 3D ఎక్స్‌ప్లైనర్‌లో చూడండి. JCB క్లీనింగ్, గ్రావెల్, ఫెన్సింగ్, గేట్, 2 CCTV కెమెరాలు, లైటింగ్ సెట్…  
-<https://www.youtube.com/watch?v=dOQwOMcEb7U>
+**[T38]** New Business Idea💡 Part - 2 🤣#comedy #business #short #youtube  
+_youtube/video · 27,963 views · 2 comments_  
+<https://www.youtube.com/watch?v=nbi1uRg4YXU>
 
-**[T39]** How to Make Money Online | NEW EARNING APP TODAY | Earn Money Online As student | MONEY EARNING APPS  
-_youtube/video · 3,193 views · 1 comments_  
-NEW EARNING APP TODAY | Earn Money Online As student | MONEY EARNING APPS | Make Money Online 2026 Want to know how to earn money online for students? In this video, I'll show you one of the best work & earn platforms where students, beginners, and anyone looking for an online earning opportunity…  
-<https://www.youtube.com/watch?v=IgpKyfL9RRc>
+**[T39]** The Underwear Subscription That Won Over the Sharks | Shark Tank US | Shark Tank Global  
+_youtube/video · 43,225 views · 39 comments_  
+Elly Gheno started BootayBag with just $300 and a simple idea, make shopping for cute, affordable underwear easier for women. After building a subscription brand with $15 million in lifetime sales without outside funding, she enters the Tank seeking $500,000 for 5%. But when multiple Sharks see…  
+<https://www.youtube.com/watch?v=520snjR2ePk>
 
-**[T40]** 카페 프랜차이즈 창업, 원가 상승에 대응하는 본사의 자세 #커피볶는시골커피 #카페창업 #프랜차이즈창업  
-_youtube/video · 63,128 views · 0 comments_  
-안녕하세요. 인싸맨입니다.☺️ 이번 ‘인싸맨이 간다’는 조금 특별한 장소에서 촬영했습니다. 바로, 지난 11월 부산 벡스코에서 개최된 프랜차이즈 창업박람회 현장인데요^^ 2004년부터 원두 로스팅과 콜드브루 제조 사업을 이어오고, 2021년부터 가맹사업을 시작한 카페 프랜차이즈 ‘커피볶는 시골커피’의 최민수 대표님과 직원분들을 만났습니다☕ 📍 전 매장에서 음료 한 잔마다 콜드브루를 증정한다고? 📍 22년의 커피 사업 경험과 데이터 기반의 로스팅 경쟁력 📍 슈퍼바이저 1인당 담당 가맹점을 20개 이내로 제한하는 이유 📍 가맹점별…  
-<https://www.youtube.com/watch?v=m2qDZfln4Ss>
+**[T40]** IShowSpeed’s Billion-Dollar Business Plan? 🤯 #shorts  
+_youtube/video · 35,030 views · 2 comments_  
+Why did IShowSpeed launch his new shoe brand, Balun, in China? Is there a bigger business strategy behind his unusual footwear design? In this video, I have explored IShowSpeed's footwear brand, his Shanghai launch and the potential business strategy behind entering the Chinese consumer market.…  
+<https://www.youtube.com/watch?v=eRU7nwwqgME>
 
 
 # Macro layer — policy, economy, weather, currency
@@ -328,65 +360,70 @@ _Direction and sector tags are keyword hints made by the collector, not conclusi
 
 | sector | ↑ tailwind items | ↓ headwind items | net | net previous period |
 |---|---|---|---|---|
-| msme & exports | 17 | 3 | +14 | +3 |
-| manufacturing | 15 | 1 | +14 | +9 |
-| stock market | 1 | 9 | -8 | +1 |
-| oil & fuel | 8 | 0 | +8 | +3 |
-| agriculture | 10 | 4 | +6 | +7 |
-| solar & energy | 6 | 0 | +6 | +3 |
-| food & beverages | 10 | 5 | +5 | +3 |
-| banking & rates | 4 | 9 | -5 | -12 |
-| fintech & lending | 5 | 0 | +5 | -2 |
-| logistics | 5 | 0 | +5 | +6 |
-| real estate & construction | 5 | 0 | +5 | +2 |
+| manufacturing | 19 | 1 | +18 | +10 |
+| msme & exports | 19 | 3 | +16 | +5 |
+| oil & fuel | 9 | 0 | +9 | +5 |
+| stock market | 2 | 9 | -7 | +1 |
+| healthcare & pharma | 7 | 0 | +7 | +1 |
+| textiles & apparel | 6 | 0 | +6 | +3 |
+| banking & rates | 4 | 9 | -5 | -9 |
+| solar & energy | 5 | 0 | +5 | +4 |
+| insurance | 3 | 7 | -4 | -1 |
+| real estate & construction | 5 | 1 | +4 | +2 |
 | jobs & gig work | 4 | 0 | +4 | +1 |
-| textiles & apparel | 4 | 0 | +4 | +3 |
+| logistics | 4 | 0 | +4 | +7 |
 | travel & hospitality | 4 | 0 | +4 | +1 |
-| insurance | 3 | 6 | -3 | -1 |
-| healthcare & pharma | 4 | 1 | +3 | +2 |
-| it & ai | 1 | 3 | -2 | +3 |
+| food & beverages | 7 | 5 | +2 | +6 |
+| agriculture | 7 | 5 | +2 | +13 |
+| it & ai | 2 | 4 | -2 | +3 |
+| government tenders | 4 | 2 | +2 | +0 |
 | ev & mobility | 2 | 0 | +2 | +2 |
-| government tenders | 3 | 2 | +1 | +0 |
+| fmcg & retail | 0 | 1 | -1 | +1 |
 | education | 1 | 0 | +1 | +2 |
 
 ## Data alerts (weather, air quality, currency — next days)
 
-**[D1]** Air quality very poor: Delhi — PM2.5 daily mean up to 235 µg/m³ (4 of next 4 days)  
+**[D1]** Cold alert: Ludhiana (Punjab farms) — 4 of next 14 days (peak 4.3°C min on 30 Dec)  
+_weather · sectors: textiles & apparel, cooling & appliances, healthcare & pharma, agriculture_  
+Forecast window 22 Dec–04 Jan. Who is affected: winter wear, heaters and geysers, cold-related illness, frost risk for crops.  
+<https://open-meteo.com/en/docs#latitude=30.9&longitude=75.85>
+
+**[D2]** Air quality SEVERE: Delhi — PM2.5 daily mean up to 272 µg/m³ (4 of next 4 days)  
 _weather · sectors: healthcare & pharma, cooling & appliances_  
 Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).  
 <https://open-meteo.com/en/docs/air-quality-api>
 
-**[D2]** Air quality very poor: Kolkata — PM2.5 daily mean up to 210 µg/m³ (4 of next 4 days)  
+**[D3]** Air quality very poor: Kolkata — PM2.5 daily mean up to 248 µg/m³ (4 of next 4 days)  
 _weather · sectors: healthcare & pharma, cooling & appliances_  
 Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).  
 <https://open-meteo.com/en/docs/air-quality-api>
 
-**[D3]** Air quality very poor: Lucknow — PM2.5 daily mean up to 180 µg/m³ (4 of next 4 days)  
+**[D4]** Air quality very poor: Lucknow — PM2.5 daily mean up to 210 µg/m³ (4 of next 4 days)  
 _weather · sectors: healthcare & pharma, cooling & appliances_  
 Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).  
 <https://open-meteo.com/en/docs/air-quality-api>
 
-**[D4]** Air quality very poor: Patna — PM2.5 daily mean up to 180 µg/m³ (4 of next 4 days)  
+**[D5]** Air quality very poor: Patna — PM2.5 daily mean up to 204 µg/m³ (4 of next 4 days)  
 _weather · sectors: healthcare & pharma, cooling & appliances_  
 Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).  
 <https://open-meteo.com/en/docs/air-quality-api>
 
-**[D5]** Air quality SEVERE: Ludhiana (Punjab farms) — PM2.5 daily mean up to 253 µg/m³ (4 of next 4 days)  
-_weather · sectors: healthcare & pharma, cooling & appliances_  
-Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).  
-<https://open-meteo.com/en/docs/air-quality-api>
-
-**[D6]** EUR/INR 98.813 — -2.98% in 30 days (rupee stronger) — BIG MOVE  
+**[D6]** EUR/INR 98.906 — -2.89% in 30 days (rupee stronger) — BIG MOVE  
 _economy · sectors: msme & exports, travel & hospitality, manufacturing_  
 imports, foreign travel and education get cheaper; exporters' margins shrink.  
 <https://www.frankfurter.app/>
 
-**[D7]** Cold alert: Ludhiana (Punjab farms) — 3 of next 14 days (peak 4.7°C min on 29 Dec)  
-_weather · sectors: textiles & apparel, cooling & appliances, healthcare & pharma, agriculture_  
-Forecast window 21 Dec–03 Jan. Who is affected: winter wear, heaters and geysers, cold-related illness, frost risk for crops.  
+**[D7]** Air quality very poor: Ludhiana (Punjab farms) — PM2.5 daily mean up to 228 µg/m³ (3 of next 4 days)  
+_weather · sectors: healthcare & pharma, cooling & appliances_  
+Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).  
+<https://open-meteo.com/en/docs/air-quality-api>
+
+**[D8]** Heavy Rain alert: Ludhiana (Punjab farms) — 1 of next 14 days (peak 68.1mm rain/day on 27 Dec)  
+_weather · sectors: logistic*, agriculture, insurance, real estate & construction_  
+Forecast window 22 Dec–04 Jan. Who is affected: delivery delays, crop and stock damage, waterproofing and home repair, flood insurance, rain gear.  
 <https://open-meteo.com/en/docs#latitude=30.9&longitude=75.85>
 
-**[D8]** USD/INR 92.31 — -0.40% in 30 days (rupee stronger)  
+**[D9]** USD/INR 92.38 — -0.32% in 30 days (rupee stronger)  
 _economy · sectors: —_  
 imports, foreign travel and education get cheaper; exporters' margins shrink.  
 <https://www.frankfurter.app/>
@@ -394,203 +431,203 @@ imports, foreign travel and education get cheaper; exporters' margins shrink.
 
 ## Policy & economy signals
 
-**[M1]** India-US Trade Deal May Boost LNG, LPG Supply - Construction World  
-_policy-news/IN · trade · ↑ tailwind · sectors: oil & fuel, real estate & construction_  
-India-US Trade Deal May Boost LNG, LPG Supply Construction World  
-<https://news.google.com/rss/articles/CBMizgFBVV95cUxORW1feTQ3eHdmNmFHaXdLZG5xYWZmQnpoaEpQTDkzLTJZWjMyeEROZFd0eHh2eE5HYm15dmwtYVlrRXJjMmo3WmxZZHZCWERPR2k3c0pNVDYwTHN0ZEx2WkRHODQ5aThPVzgwN19VZ2FqckZXZ1NtcGhnb3M1SkE2d0YwX0swM1dTT1lLUVlUcHZ3VGI4b3RNWTNINEdFeVpHT1dtbjBkWURSNXpQTk1nVWx3R25meDk2SS1UYkU2aUdOcEdaRzZaZjZta1J2Zw?oc=5>
+**[M1]** India’s core infrastructure sector growth rises 4.5% in November  
+_BusinessLine Economy · economy · ↓ headwind · sectors: agriculture, real estate & construction_  
+The slowdown was primarily driven by contractions in fertilizer, cement, and natural gas production  
+<https://www.thehindubusinessline.com/economy/core-infrastructure-sectors-growth-up-45-in-nov/article71841237.ece>
 
-**[M2]** Consumer durables industry bets on 2027 recovery after margin squeeze, TV slump; AC prices set to rise  
-_BusinessLine Economy · economy · ↑ tailwind · sectors: cooling & appliances_  
-The industry expects easing commodity prices, particularly copper, stabilising component costs and improving supply chains to support a recovery next year  
-<https://www.thehindubusinessline.com/economy/consumer-durables-industry-bets-on-2027-recovery-after-margin-squeeze-tv-slump-ac-prices-set-to-rise/article71840129.ece>
+**[M2]** Govt seeks Parliament nod for extra net spending of ₹1.10 trillion in FY27  
+_Mint Economy · trade · ↑ tailwind · sectors: agriculture, oil & fuel_  
+The higher subsidy requirement follows the West Asia crisis, which erupted on 28 February after the FY27 Budget was presented, pushing up global energy prices and raising India's crude oil and fertiliser import costs.  
+<https://www.livemint.com/economy/supplementary-demands-grants-govt-seeks-parliament-nod-extra-net-spending-1-10-trillion-fy27-11797857698002.html>
 
-**[M3]** Two ships carrying 40 Indian seafarers targeted in attacks; all safe: Sonowal  
-_BusinessLine Economy · economy · · neutral · sectors: oil & fuel, logistics_  
-While an LPG tanker was hit by a projectile while moored in the Gulf of Yemen, Red Sea, an oil product tanker was targeted in a drone attack near Khor Al Zubair Outer Port Limits, Iraq  
-<https://www.thehindubusinessline.com/news/two-ships-carrying-40-indian-seafarers-targeted-in-attacks-all-safe-sonowal/article71840066.ece>
+**[M3]** India's trade deals with US, EU, Canada could double textile, jewellery exports: Industry - ET Retail  
+_policy-news/US · trade · · neutral · sectors: fmcg & retail, textiles & apparel, msme & exports_  
+India's trade deals with US, EU, Canada could double textile, jewellery exports: Industry ET Retail  
+<https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdG5XdmZPbmJrQWh0YThzOTBZTWVIaHB6Z0lBcTNNTE9TdW55MlBYTnhOMjdzendJN3pTWG5ucEtocTNud1R5YUZwY09fMXJ6Uk1KZWtTb1djVU9WOUdBQlB1ckMtZFJPeWU5MEtGN2ZhT2RWTFBXeXpJSktrYnNpakJ3M1FlOHhpSE1oMlcwT1RsTnFoWHJJQlRUTmdhbGdYeGN1dm1MSm81ei00RlNySnQ4d1Z3SDRhZU5jdmdhSkphcmRmWGgxNVlUZjhZWGFITjk4UVpRbEwzbzlDTWxMM3BsRld4emPSAewBQVVfeXFMTVFqLXplM0ZlTGVaNWdSckZYSG1NdmlhYzdjbFJ4RmRPYy0yVlRyYWc4Qmx5M2ZsWVF2ay04REhVMWFObFpsMUcxUWpSM2dPNWZoZlhSZEVsRk1XUzRlMkduMTI3WjZIaF9nTE1ROHdzaHFYZ0VPYjZORmhYRjQ4U083WmJpY1J5WkYzeW9DeXB2X2xoLXVCakZPUm5zYmxFMmI3M0NBbWI3Wk13bVpIZVVkenBFVXdNWm1OWl9aakJueXFHNk5VQ0ZyMUw5SVFBRWNCbVg4N0hZR2ZnclMzOEFRaWdtSDMxNTNQNU0?oc=5>
 
-**[M4]** FPOs bag ₹10.72-lakh bulk orders from Mother Dairy, Zepto post Delhi trade fair  
+**[M4]** Gujarat launches Semiconductor Policy 2.0 as exports touch ₹49,000 cr  
+_BusinessLine Economy · policy · ↑ tailwind · sectors: manufacturing, msme & exports_  
+Gujarat unveils Viksit Gujarat Semiconductor Policy 2.0, offering land, capex incentives to attract investment, expand wafer fabs, boost exports  
+<https://www.thehindubusinessline.com/economy/policy/gujarat-launches-semiconductor-policy-20-as-exports-touch-49000-cr/article71840903.ece>
+
+**[M5]** PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem - DD News  
+_policy-news/IN · policy · ↑ tailwind · sectors: manufacturing, healthcare & pharma_  
+PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem DD News  
+<https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5>
+
+**[M6]** Government Approves 96 Companies Under Textile PLI Scheme; ₹12,822 Crore Investment Expected - DD News  
+_policy-news/IN · policy · ↑ tailwind · sectors: manufacturing, textiles & apparel_  
+Government Approves 96 Companies Under Textile PLI Scheme; ₹12,822 Crore Investment Expected DD News  
+<https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVHVrNVdqcmNaemxBVkRnaE9yOGtNbVJRR05oaFY5MG1XbG53VlUtN2pCQ0RDX1o1MFZ1TjdOcTM3cHJEeEstWTRXdzFqd0lDUEZIX3hLdkhnclVWMk9oTW9pWTljZ0IzRUxWWkZvS0hRSlc2TFh0MnptRHhxN21VZU9GcVNWLVVVQUlEcG41ZEp5Wi1sRXYwSUw3a1NPbjNsNmt2ZHBHUzJUc0c2QzRwZWg0cjhKMTRmc2Y5Z3BkVVhKdw?oc=5>
+
+**[M7]** Sahm: Fed's Hikes Are Insurance Against an AI-Fueled Inflation Problem - BigGo Finance  
+_policy-news/US · economy · ↓ headwind · sectors: insurance, it & ai_  
+Sahm: Fed's Hikes Are Insurance Against an AI-Fueled Inflation Problem BigGo Finance  
+<https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYZUJUanB0SHdLMzZ0eWNVZ1NPZG1iZ0lDLU1kVTBuNUM0U2lLbTduY2hxQnFYUDNtOG04WlFpcVdjTFhqUnlKMUt4NGdTOVRtUEtrekxITG5ERjA?oc=5>
+
+**[M8]** GeM, Textiles Committee sign MoU to boost procurement of recycled, upcycled textiles - DD News  
+_policy-news/IN · economy · ↑ tailwind · sectors: textiles & apparel, government tenders_  
+GeM, Textiles Committee sign MoU to boost procurement of recycled, upcycled textiles DD News  
+<https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHJ5eWFYSzFzdmdaV3NnT052TVVjMGY4Q1BfUGZQLUVYeUI4NUNLSm5nbUwwMWZrcG5zZGtabGQ3ZGN0cHZKRTR6RTcxbmwzakJUY2lxYXdpTG1NaFpBRzdFdXI0RUpJQ1NUanVod2FXTmozS3dtMkMwZmxLM3pmZU5uTkNETUt5czEzenFRTEpXaHk3b2F6Vm9hOXlNbFNsNjdvTVJ2b3dkUmtW?oc=5>
+
+**[M9]** Department of Pharmaceuticals & FICCI host industry forum to boost medical device manufacturing under PLI 2.0 - Indian Pharma Post  
+_policy-news/IN · economy · ↑ tailwind · sectors: manufacturing, healthcare & pharma_  
+Department of Pharmaceuticals & FICCI host industry forum to boost medical device manufacturing under PLI 2.0 Indian Pharma Post  
+<https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcXdFbDZwTGctZDhtSHVBR25BdExBc0VMM0xXNDlZcmNseUJmX3JTMU1iSzhoOWZWWEpzLWZsZDZIOU81eFR4V2tOTWRTMmJ4QjZBRjJKNTNZNlNNRy1ZSl93Z1QxN3BGU2pjTTRJLXZIRFotdFpSSWg4eW1UNktDZlpKQ2JaYU9fSUx6bmJyRDRDVzA0SkFzTlVmSXhLa2IxSTEzdjZyOHowWHlrTmJqdXBnVktucFRNeGhnck1aY1ZzVGdNbnl4RG8wczFveVBrMC1FbXJ6MEoza3ZNNlJGVzIwSkwwWWfSAe4BQVVfeXFMT1lCLVhPTEE5b1YwVUtycVdHQUhCUUJvMGlqQnBRWndnWDd1VjJSQWNwVkN6ZVp1SFh5YlM0aTJJV0k0QnZQVk84VjdlSDZDWTJIOE51alV0bGdYa3hqcW1JTWgwaHdoSVQ0bWU0cFJwTTlSV2Y0d1ZOR01VOXo3MFhoVlZtM0pxNC1vZFlYS3Q3cDNRTkFtVTd2QmtBVjFmVU5hNUoyTk1nMmRjSXV6cVN6MVJxNERxZHJYbkp2emZOUXVQWXpJdWJmY25Gam5tR2lEQWpMWEZFU3pTY2ZTTjg5dWhPSzctZk40a0JtQQ?oc=5>
+
+**[M10]** Chintan Research Foundation making its presence felt in India's policy landscape  
+_ET Economy-Policy · policy · ↑ tailwind · sectors: it & ai_  
+Since its launch in New Delhi in 2024, the Chintan Research Foundation has built a platform for discussion on India’s evolving priorities. Research papers, opinion pieces and expert dialogues explore issues from maritime connections and critical minerals to energy security, artificial intelligence…  
+<https://economictimes.indiatimes.com/news/economy/policy/chintan-research-foundation-making-its-presence-felt-in-indias-policy-landscape/articleshow/136937048.cms>
+
+**[M11]** Akasa Air eyes IPO by 2030, new jet order within two years  
+_BusinessLine Economy · economy · · neutral · sectors: stock market, travel & hospitality_  
+The airline is evaluating its next aircraft purchase as its existing order book of 179 planes is expected to be fulfilled by 2032, CEO Vinay Dube said.  
+<https://www.thehindubusinessline.com/economy/logistics/akasa-air-eyes-ipo-by-2030-new-jet-order-within-two-years/article71843663.ece>
+
+**[M12]** India’s wheat acreage recovers as Uttar Pradesh takes the lead  
 _BusinessLine Economy · economy · · neutral · sectors: agriculture, food & beverages_  
-According to trade sources, Mother Dairy has placed a standalone order worth ₹5.94 lakh for makhana with Bihar-based Manigachimidas Farmer Producer Company (FPC)  
-<https://www.thehindubusinessline.com/economy/agri-business/fpos-bag-1072-lakh-bulk-orders-from-mother-dairy-zepto-post-delhi-trade-fair/article71838039.ece>
+Rabi season’s main cereal coverage deficit drops to 6.7%, overall area under all crops down 5.6%  
+<https://www.thehindubusinessline.com/economy/agri-business/indias-wheat-acreage-recovers-as-uttar-pradesh-takes-the-lead/article71841904.ece>
 
-**[M5]** Green hydrogen hits a buyers' block, producers seek govt support  
-_Mint Economy · economy · ↑ tailwind · sectors: solar & energy_  
-India’s ₹19,744-crore green hydrogen push is running into a demand problem. With the clean fuel still far more expensive than conventional hydrogen and projects stalling, producers want the government to incentivise industrial buyers or make its use mandatory.  
-<https://www.livemint.com/economy/green-hydrogen-demand-refinery-steel-fertilizer-budget-nghm-11797748124639.html>
+**[M13]** Loan write-offs by public banks fall 39% in four years  
+_BusinessLine Economy · economy · · neutral · sectors: fintech & lending, banking & rates_  
+Private sector banks, meanwhile, see a rise in the metric; from ₹53,098 crore in FY22 to ₹65,403 crore in FY26  
+<https://www.thehindubusinessline.com/economy/loan-write-offs-by-public-banks-fall-39-in-four-years/article71841766.ece>
 
-**[M6]** Budget an excellent moment to unify customs duties into 3 or fewer rates: Arvind Panagariya  
-_ET Economy-Policy · trade · · neutral · sectors: manufacturing, msme & exports_  
-Panagariya urged the government to begin simplifying customs duties through a plan announced in the budget. He linked trade agreements to shifts in global politics and India’s move towards trade openness. Panagariya expects the pacts to support growth, manufacturing investment, exports and…  
-<https://economictimes.indiatimes.com/news/economy/policy/budget-an-excellent-moment-to-unify-customs-duties-into-3-or-fewer-rates-arvind-panagariya/articleshow/136904333.cms>
+**[M14]** Sebi warns investors against unregulated platforms offering fractional ownership in real estate - cfo.economictimes.indiatimes.com  
+_policy-news/IN · policy · · neutral · sectors: stock market, real estate & construction_  
+Sebi warns investors against unregulated platforms offering fractional ownership in real estate cfo.economictimes.indiatimes.com  
+<https://news.google.com/rss/articles/CBMiigJBVV95cUxNMzIzN3RNaXFiQlRQRDQtVU1ISDhIYjBLYXV3TmU0NFg3dFBVUjd0blptd2tUMVhST3dMNWxIVDFWX2Z5ZmdhbnY2RGlzbWNMTndMS2JOZmxNbjdHdG5wakdMN3BUTGFqUE9QNDMwZElMVEhVZlZOQUFJYU9Bd2hfbV9xblhGNnJvbF9NTnBfc051ZGdFQjJsZTJkS0dtWVdDLVMyRVpFQ1FRTjJFOUdIZVhkUzZ6c3FGWDN1U2pwY1JwWVJCaWpNY3FoOUZvVmxHYXlSR19IVGZQSXhCUlo2a1ZzX29EMVZUbXF3MUJSRlJEbGxRd1RIUEFGUlc4a1ItajVaYXFPWl9WQdIBjwJBVV95cUxQbnlrb09BcHN3bUhHQWd4cmJIbHlXUjVKUDVxVFVZaDRIMEg1dzk1VXNoQmtQTFRpbC1hck9SaXhWZTU0eGFJaHZOM1FLTkZnWWo2dEtwcVctbDF2OG9PdlRCQ1BnWXRfdHJ0dXUyV194S1lwNEtnbnBIaTl0OXNLczBUV3NtQUllek1UaVI2Y1h1M3lXbXNXdjdaelBHX2VaUFdVamFRUU5NQjVpNlpPcFFWY1RGZkV0OExHUHYyLWE1bzZaR3NZMnFGalRTbWJldENBWV9QdU4zcVAzSkFtbkJncnVTWExOdzNmOHVSRlp2Yy1xWnhQUkdTUUd3TXlJMlpXc0FwREo0MXRBMTd3?oc=5>
 
-**[M7]** India's Crude Oil Imports Fall 16 Per Cent in November - Construction World  
-_policy-news/IN · trade · · neutral · sectors: oil & fuel, real estate & construction_  
-India's Crude Oil Imports Fall 16 Per Cent in November Construction World  
-<https://news.google.com/rss/articles/CBMixgFBVV95cUxNV0dyTFZfdzNqY1p2OGFKS25IRGNPaURmaG9pSjBEemxkVTdseXU5eE1fT1loVUxmMW12bFRhS2FURmI2R1l6VTRTaVhiWVd5WVNGTWhsZmxMRy1jcHlKZVhyLUZYNjZjaDBNaGxVWkQ4WmFMSlRidGszeVZ2VmpRWF9NU1lTbXgxMjRwZkQ0YWJ5WElNZFdER1pKSHZ3Z1JTZmxHU0Y2M0t2WFFGR05oQklhN05XV3Y2bVFNTjZRUElTQjd4X3c?oc=5>
+**[M15]** Nifty & Bank Nifty: Analysis & Outlook - Investing.com India  
+_policy-news/IN · economy · · neutral · sectors: banking & rates, stock market_  
+Nifty & Bank Nifty: Analysis & Outlook Investing.com India  
+<https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWExdUhtcHpDaEdmMW9nNHlpTThLNUtEbGdHYWNIWG5iRFhhS3lIWmxaQTVnME95Um5wdEtZdEY3OUFiY2lheGh4NFZSdWxuTEJYZk1xWU5pSlpIdUdvZG5MMU5YZFd2bm05TWZDckhkdFptUnM4bk1Sci1KYUdNVU9wbkFUdw?oc=5>
 
-**[M8]** India-EU Trade Pact Opens Zero-Duty Access For $33 Billion In Exports - Retail News Asia  
-_policy-news/US · trade · · neutral · sectors: fmcg & retail, msme & exports_  
-India-EU Trade Pact Opens Zero-Duty Access For $33 Billion In Exports Retail News Asia  
-<https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTN1d2FKWGd6TVNnUl9RRWYyWmRrSGpSMGxSckRhcGNoTjhvZ1ZUT2d2TE5sNGM3ckxpZEpMai02SnRtdzNaYjNKZURLZFk0NlE4ejNoeVdQNjZ5b3hueWxLU1FQYWFkaHhHVHUyNXlncGdDVkpVNi1KYkFkWW1VT2tseTZrc2xCQjVFVkVPZDlWNXFGVC1V?oc=5>
+**[M16]** Petrol or Diesel? Check If Your City Got Any Relief - Dynamite News  
+_policy-news/IN · economy · ↑ tailwind · sectors: oil & fuel_  
+Petrol or Diesel? Check If Your City Got Any Relief Dynamite News  
+<https://news.google.com/rss/articles/CBMilgFBVV95cUxOeW14OFVmX0NTaVdQVmpBTTI1SVBmdnVIQlVOakp1RGhvUk1wNzFVQmM4aXRQTDMzS0RhY0d3bVVqQ25Ob0lIZm9RWl94dWJTc3JEUU9CbU54T29CaldXbnd2UjFBNzJwOThucG5GaHM4SlVTcDdjdVhFVFFnMm5Nd3BFUzdqNnVjT21VNVA1dllYQWpoaXfSAZsBQVVfeXFMTUFlazhqLVZia0Jxc0JraEZYTVFsVGkwWE93Q0tibDFrRzRodUEwMi1xcE4wTE05ekYyQTJKMFVxS1k2aTdzUFAtazA1NkM2RmhHQ2tNWG84SGVJTHVxS1hvVHYwU21TUXk5SjR1cVhmOXJTNncxT21DNkR3UXFtREszcjN2ZElLT2twUDJFamNhUGhDbzhMLVBOREE?oc=5>
 
-**[M9]** Rajasthan renewable energy body urges govt to resume accepting applications under rooftop solar scheme - ET EnergyWorld  
-_policy-news/IN · policy · ↑ tailwind · sectors: solar & energy_  
-Rajasthan renewable energy body urges govt to resume accepting applications under rooftop solar scheme ET EnergyWorld  
-<https://news.google.com/rss/articles/CBMigAJBVV95cUxNQjlrRUdPX1k2a0hXRlh1TGxiQUZ3Unlxa3dzT2FpLVRxVE1FNG5GRVV1UVZna1hiVDhoTDBYaEVWRDNNUnJRbzhLVzVvaktwVUdZckVqUFJtNVQ4dTdsLTZQY2FXbXU5SjJUS3ZucjhxQ0U3d29QMXZ4LVJXb2ZQbkFsMThxQV9WbXNoSVdkOE11MUFQOURmYWxKejk3R2lOdUN2Y3p0bHNGQmJOb3k5SmxiaDdaZlZxdUpvU2YyZVRSSmFXSWJ4dFJRQ0FKOVA1Rl8wQ091ZXQ3V0JvLWttaldQOWNoQ1FObms4cDg1RmJXaEtWMkZaNWlGaVhYdWJu0gGGAkFVX3lxTE9pRzh0cEZRa1JuUHJfY0V3ek1JSmh1aDZ1NG5GdWtrX1BVaVo1ZWxuemtOem84N2N0ci1QSlpFVm1QLV84d2tSMlljWm1MV2FiOFJ0TXRIcDVMTkhUX0E2NGdLZC1MLU54Qi1vSVMwYnJ5aTJSRHhXRG1BZGJpS29ObmhOVklTa21MREYxWGRVdmR3ZkpfaTFsZmk4U19KOUlIbW8yQUNmbjZUMVZzZ1UyQVJxM25Yc0tPVnh5Z29UQ1BYOVNGWjZ2UFMwSlVNcWZVc0pnR2pHWHhxWWRUa25Jbnh4clYtY2pOazE2UUV3cDh4Y0liSWtjOHJLZV85OW0zY3lOS0E?oc=5>
+**[M17]** Sebi Board Meeting Today: FPI Disclosure Relief, Rs 1 Lakh SME IPO Entry, Fund Monitoring; Key Proposals To - News18  
+_policy-news/IN · policy · ↑ tailwind · sectors: stock market_  
+Sebi Board Meeting Today: FPI Disclosure Relief, Rs 1 Lakh SME IPO Entry, Fund Monitoring; Key Proposals To News18  
+<https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMTl1WENuVDRQenRBU0RYNEVjcTZXY3I1U1ZFa2U2MlNGQ2c1ZHhqUDdMUUIxQjZHWWZlRGsxZVZIUDNfOWliMmZWeWNWWm1Zb0VneTNxS2dwQnYtNHdyWXhZZXVMWlVaTW56YXlIdGo3bnJXaHhrdlItTDg5eHgtdTdfMFBGZjJHNDJoRXVwbkg2UWJkV3V1NGg1c3JsTDk0WkJFeXhHY3U2c3h6T0p0X0REUFdqUGMxS2tPMU10dXk3SnVJczY5ZWxHZ21QajF2VHpxSzMzMW9KRmdQMmJ3cW1OLXpDdktBRF9fay1wZ2gtd0UyeVHSAfsBQVVfeXFMUEs3dERUV3NLbGE5WVNFc2ZocjNBcXBuMms5ZGxPaHlKOG5NMWxrWTJKWFM3bmV6UVpfYVRiUERfUUhoM2xtRnZNOURxV0dSZXYtSDlXY2VUVjZFTEIyNmlhQmM5OXRiR2VLa0tRWGx0T1ZYd2N1T0ZPMWZNRGtwYzh1Q0owSzFvOFlsTEtzSHVJLXUzNVhhZ1FwcTBITk1hQ09tU1dQYmk3OE9HNDhlcFEwbnFobTZnX010TlA3a0FLVnExNTVRM0x6dWJRd0xDWEVNVGE0RWxUd2pSUlNVWlM1UW5Hekh3bEk1Y3JnNFNPT2F6azE5YVVpaUk?oc=5>
 
-**[M10]** New US Farm Act revives Texmati ghost, threatens India’s Basmati exports  
-_BusinessLine Economy · policy · · neutral · sectors: food & beverages, msme & exports_  
-Washington’s strategies are to deny GI status for the Indian aromatic rice through the law and binding its trading partners from New Delhi claiming exclusivity of the aromatic rice  
-<https://www.thehindubusinessline.com/economy/agri-business/new-us-farm-act-revives-texmati-ghost-threatens-indias-basmati-exports/article71838140.ece>
+**[M18]** India’s US, EU and Canada trade deals open $1 trillion market for exporters, says Piyush Goyal  
+_Mint Economy · trade · · neutral · sectors: textiles & apparel, msme & exports_  
+The agreements offer preferential access for labour-intensive sectors, including textiles, leather, footwear and marine products, while targeting higher exports, investment and job creation.  
+<https://www.livemint.com/economy/indias-us-eu-and-canada-trade-deals-open-1-trillion-market-for-exporters-says-piyush-goyal-11797854910257.html>
 
-**[M11]** Chennai port bets on new cargo and transhipment business as it tides over geopolitical stress  
-_BusinessLine Economy · economy · ↑ tailwind · sectors: logistics_  
-After losing 1.12 lakh TEUs following discontinuation of a major shipping service, port recovers through new vessel calls, incentives and cargo diversification  
-<https://www.thehindubusinessline.com/economy/logistics/chennai-port-bets-on-new-cargo-and-transhipment-business-as-it-tides-over-geopolitical-stress/article71837549.ece>
+**[M19]** Government seeks approval from Parliament for fresh cash outgo of over ₹1.10 lakh crore  
+_BusinessLine Economy · economy · ↑ tailwind · sectors: agriculture_  
+Government has sought over ₹21,000 crore to meet the additional requirement for fertiliser subsidy under the first batch of the Supplementary Demands for Grants  
+<https://www.thehindubusinessline.com/economy/government-seeks-approval-from-parliament-for-fresh-cash-outgo-of-over-110-lakh-crore/article71840589.ece>
 
-**[M12]** Budget 2027: Mohandas Pai says 75% of Indian jobs pay below ₹25,000; urges FM to focus on employment  
-_Mint Economy · economy · ↑ tailwind · sectors: jobs & gig work_  
-TV Mohandas Pai says India’s Union Budget should prioritize job creation, higher minimum wages in major cities and investment in Uttar Pradesh and Bihar. He also called for incentives to create jobs in the country’s poorest districts, citing a growing workforce and regional employment disparities.  
-<https://www.livemint.com/economy/budget-2027-mohandas-pai-says-75-of-indian-jobs-pay-below-rs-25-000-urges-fm-to-focus-on-employment-11797770232894.html>
+**[M20]** Gujarat launches Semiconductor Policy 2.0 to build end-to-end chip manufacturing ecosystem  
+_BusinessLine Economy · policy · ↑ tailwind · sectors: manufacturing_  
+The new framework builds on projects worth over $14 billion approved under the previous policy, with production underway in four projects  
+<https://www.thehindubusinessline.com/info-tech/gujarat-launches-semiconductor-policy-20-to-build-end-to-end-chip-manufacturing-ecosystem/article71840635.ece>
 
-**[M13]** Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein - ET EnergyWorld  
-_policy-news/IN · economy · ↑ tailwind · sectors: solar & energy_  
-Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein ET EnergyWorld  
-<https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZXFEMC1ZYTlhdGdjUFlac0tuaTJSOGs2SGo3MXdLVTh6eFo4ZHhGUDhJMDlQbUpCS3duam04QnBCdkktYXY4SjVSLU5hOHU1SmFOT0NBdHN5MUJTdDIwdGFndXVaeUUyUUlqUVRRRkJlaTRHNzlZOURCMk55U2lfRnN6NUF5cnBTd1BCR3dxX2swWTJrSXJSNFptVWdMV3VGeE1XZm1XSF95c0ZGb1ZqNmRBUWZwRlQ1QXhHaTY1dzd5TjBLeXcwQm9CZ0Z2QnctVDVmX2dueXR5MkQ3eE41OWtWUENDUldOLUxhTmN30gHzAUFVX3lxTE01MTM4UXRzTzlrNVhCakxGVFhIVFMzb0Y1c1l0RDBVQXdsaVpRVi04SThvMU5sUWhnY1FoenVuZjBtNHBCRm5DNVZVVDZOYm5kSTFCX1RGaW9OSkh5WFRER3NwRldWVmU3dmFOMG1GaGFUTmI5anhPTHpHSHBCWElpMER4enljZGczbWEwV0djUHY2dVp0RWxUczhDa2tTUlJaWklJektYSTdzazZDNWdkc3F0XzFadEZvV1hKQUU3MjVMNlBWamhWOWxHYlN2bTVuMUVTdDlLQWJ3a3JNbjk5TEJuZVBCa09oaWg4ckFkcnZaTQ?oc=5>
+**[M21]** Core sector growth slows to 4.5% in November as output of fertilizer and cement contracts  
+_Mint Economy · economy · · neutral · sectors: agriculture, real estate & construction_  
+The index of core industries, which tracks output across nine infrastructure sectors, had recorded growth of 3.5% in November 2025  
+<https://www.livemint.com/economy/core-sector-growth-slows-in-november-fertilizer-cement-output-crude-oil-11797854647354.html>
 
-**[M14]** AI Funding Jitters and a Tightening Fed: Is Wall Street's 2027 Stock Market Optimism Overheated? - BigGo Finance  
-_policy-news/US · economy · · neutral · sectors: stock market, it & ai_  
-AI Funding Jitters and a Tightening Fed: Is Wall Street's 2027 Stock Market Optimism Overheated? BigGo Finance  
-<https://news.google.com/rss/articles/CBMidkFVX3lxTE9kbDFkdjNkdnU2UnczdmxYSUtwb2JtSDMwSUJReFhBb1dzTFRVODZ2djNMSy1JM2g4WTdLcG1Rby1rNHlYUmdSWXJmWF85RkJhRUZySy1vMWRDV0did0N4SDdZbzVvb05ITklEX05SbVB1alZyTWc?oc=5>
+**[M22]** India opens access to $60-trillion markets through trade agreements with US, EU and Canada  
+_BusinessLine Economy · trade · ↑ tailwind · sectors: msme & exports_  
+Commerce Minister Piyush Goyal outlined the agreements’ potential to boost exports, protect domestic interests and strengthen India’s global economic partnerships  
+<https://www.thehindubusinessline.com/economy/india-opens-access-to-60-trillion-markets-through-trade-agreements-with-us-eu-and-canada/article71840833.ece>
 
-**[M15]** Lower customs duty on raw materials for components to reduce imports: Elcina  
-_BusinessLine Economy · trade · ↑ tailwind · sectors: manufacturing_  
-The electronics components makers body has demanded an extension of ADD exemptions on bare PCBs for the automotive sector on par with mobile phones to build domestic competitiveness  
-<https://www.thehindubusinessline.com/economy/lower-customs-duty-on-raw-materials-for-components-to-reduce-imports-elcina/article71837701.ece>
+**[M23]** India plans overseas trade offices, recruitment of 1,000 people to boost exports: Piyush Goyal  
+_BusinessLine Economy · trade · ↑ tailwind · sectors: msme & exports_  
+Commerce Minister Piyush Goyal said the effort would connect businesses with export opportunities and help more enterprises explore international markets  
+<https://www.thehindubusinessline.com/economy/policy/india-plans-overseas-trade-offices-recruitment-of-1000-people-to-boost-exports-piyush-goyal/article71840613.ece>
 
-**[M16]** How automation is redefining the future of fertiliser manufacturing in India  
-_BusinessLine Economy · trade · · neutral · sectors: agriculture, manufacturing_  
-Intelligent operational planning, beyond production capacity, will play an important role in determining the future of the fertiliser industry  
-<https://www.thehindubusinessline.com/economy/agri-business/how-automation-is-redefining-the-future-of-fertiliser-manufacturing-in-india/article71834298.ece>
+**[M24]** Nano-based formulation improves tomato yields in sponsored field trial  
+_BusinessLine Economy · economy · · neutral · sectors: agriculture, food & beverages_  
+The trial was conducted by the Division of Crop Protection, ICAR-IIHR, at the institute’s Hesaraghatta campus  
+<https://www.thehindubusinessline.com/economy/agri-business/nano-based-formulation-improves-tomato-yields-in-sponsored-field-trial/article71840492.ece>
 
-**[M17]** Global Monetary Tightening — Central Banks Accelerate Rate Hikes Amid Persistent Inflation - The Korea Daily  
-_policy-news/US · economy · ↓ headwind · sectors: banking & rates_  
-Global Monetary Tightening — Central Banks Accelerate Rate Hikes Amid Persistent Inflation The Korea Daily  
-<https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SOWlwRUg2UWdubXZBejdOMTg4MUF5WWJ5ZGZQQWVnUUtVOGgtQmlZeUdCdlg5d0hWdU9HdHVOcV9mdHItdDJaa2gwUVlyazNFcHphVXN2MldsLXJBbnRlY3VFRQ?oc=5>
+**[M25]** IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI  
+_BusinessLine Economy · economy · · neutral · sectors: it & ai, jobs & gig work_  
+The investment builds on an active collaboration between the two companies, which have been jointly developing AI-led solutions for hiring, onboarding, and workforce engagement at IndiGo  
+<https://www.thehindubusinessline.com/companies/indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai/article71840376.ece>
 
-**[M18]** Manufacturers Opt For Fuel-Efficient Vehicles As NITI Aayog Aims To Reduce Transport Sector's Oil Consumption - Jharkhand State News  
-_policy-news/IN · economy · · neutral · sectors: manufacturing, logistics_  
-Manufacturers Opt For Fuel-Efficient Vehicles As NITI Aayog Aims To Reduce Transport Sector's Oil Consumption Jharkhand State News  
-<https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbGl4a3U4c3ZodVB2aENsRGRrYzBFdlJQRkhWNmFMT3ppV3VIeUV3clFHVHExM28tc19FaUcyejhDVWk0R0o2WURaSlY2QkhYRHpna1FwZzNjbHBtVUdnT3ktM1ZYTWp2amNIM1ZZOHJmcGgyeUZSNWdRbDNXUXhCOGMwVHVwS0hJcUZ2Y3JBUE05UEt0R0FrWGxSelFtb1dOTlJkMm9rbTVreWxiNkxCY2J4NmlJQ09CWkhhLVFSVElLWUludkNMOWR1Q29aN0hNQkVKaGE5ZGUweDBzZXFuSnItOVR4ejNZZmQ0eGdjaExCLVk?oc=5>
+**[M26]** Indian Economy 2026: Gold, Cars, Electronics – What got cheaper & what became costlier?  
+_BusinessLine Economy · economy · · neutral · sectors: manufacturing, cooling & appliances_  
+For the common man, the impact of price changes was visible across purchases ranging from jewellery and mobile phones to vehicles, kitchen appliances and daily-use products  
+<https://www.thehindubusinessline.com/economy/indian-economy-2026-gold-cars-electronics-what-got-cheaper-what-became-costlier/article71837682.ece>
 
-**[M19]** Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank - ET EnergyWorld  
-_policy-news/IN · policy · ↓ headwind · sectors: banking & rates_  
-Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank ET EnergyWorld  
-<https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY3FfNWdjQVo2ekljNWd2TEcxNkt1MUNzZHJ2MHhjemdVX0xvRXRiUUg4eVhNdDBqWlZmRzR0MmNCNUJpTkVXbFhwTXdRM25qNUdabHpXc2VJdUtJRjVrOXBhZmUxQVMyX3ZKNExOeDF3R0tBc2dURXF0TU1ycnc1OHc0RFhkSkIyN2Zhc2E1SmZvbk9SY244Zmc0eWlUUnRhN21meUsxdnUwRmR1aUhzSnhST09WRF9wUG90ajE4UV9rR2lXeEhrSjFGdi05cmJvYWVjbUZ0d0ZYWFZ5NldMaG9tOWZnNEtPajNQN0Zmb0duR3BRd1A0T9IB_gFBVV95cUxQeC04cnhfTm9wam1wWHdIa1JoOUhPTmY1RUNKbWMxdFV5ZWtxLVpWZk5zaUZRU2o1QndLeHpGSjVGY2NHNDlQbnkwa18zcnRtNmIwQ3NkTnJSSEdkdHVkQzExWjZsSl9feThFS0hOOFBDRzI4MUNHV21neVVaV2xaUm5DblZuMXJlRjVSOGJ6Slh1TlB6UmdQeF8xNlNwWE1nQ0hvOExFdGlvbDBwVXpzQjVVekRGdWtkYUdYcG5WRjZ4RlQ5YzJOOE9iU0lqR3MyVWxuQkdXYzF3a0pMWHZpckgzYlFlckV0enpucVJhdFhrcDdtZ3BMOGFvZVlrdw?oc=5>
+**[M27]** ₹5,500 crore investment, 29 companies, 18,000 jobs: Gwalior telecom hub to begin production in 2028 - Livemint  
+_policy-news/IN · economy · · neutral · sectors: telecom & internet, jobs & gig work_  
+₹5,500 crore investment, 29 companies, 18,000 jobs: Gwalior telecom hub to begin production in 2028 Livemint  
+<https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMm1vWDU1S0pOVUk3eFpDZlVaSG5iRGNoOTRTMmFGQ3YybEN6amktZnZ1UkEycVl4Y2M1UDV3QTVYSi1iQk51RU9QX043ZHEwOEo3YzFHUlhiWHNEdFRXOGFHb2Ffd1BPSjY4R2hGYnRXaWZ4OFdkeWR3eU56c0ZrNnVKendlUVZoZHlmS3BhRFJLWm9EZ2VwR1JtVFV1SUFlLUgtYkN4a2dpU29mWE5NS1VKNUI3dWRROEZjSU9fLXVncko2RWlWbzBlNHJsa215dlJOUWlwSERteVpNYVNRSmxNbnhtLTJBM0I0NVc2bUk3QdIB9wFBVV95cUxPWE5NVUhHX2VKajBlTTMyUk9aMDkxMFVXUmhGalloS0M4bkhTUUp5R3RrUm5jT0dXWjNtYTNuMGd1T016VE4yYkFFanlNYWQ3SFQ4UFhUUDI0Vlg1TE1LS2oxaVRRUGkyTmJmcnd2em9pSmRwbnJGMXc2aWpMRXVpajhlREowQzBRU3JOc2lxWlFlTVNiZW9pSzF1UnpIWFRnRHhtOUh5LTB3ZHpOeVY2XzF2N2ZmcmQ1UVNlXzhfMml4bWdQY29TZWU3Z3N1bnQ5eUg1ODlrUnJFMjZGOWxTYzZkWUp0Zm02MTZPVGtjdGZIMTU3RTZ3?oc=5>
 
-**[M20]** US witnesses first net migration loss in over 70 years: What are possible economic consequences?  
-_Mint Economy · policy · ↕ mixed · sectors: healthcare & pharma_  
-The US recorded net migration loss for first time in 72 years, with 28,344 more people leaving than arriving between mid-2025 and mid-2026. Experts warn that immigration restrictions, low birth rates and an ageing population could slow economic growth and strain retirement and healthcare schemes.  
-<https://www.livemint.com/economy/us-witnesses-first-net-migration-loss-in-over-70-years-what-are-the-possible-economic-consequences-11797788738222.html>
+**[M28]** Petrol unchanged as high-speed diesel reduced by Re1 for Dec 22 - The Express Tribune  
+_policy-news/IN · economy · ↑ tailwind · sectors: oil & fuel_  
+Petrol unchanged as high-speed diesel reduced by Re1 for Dec 22 The Express Tribune  
+<https://news.google.com/rss/articles/CBMiogFBVV95cUxOOTlyd0ZpQUF4Q0dCUHFWdXUzMHBiOExza195aHhHU2pMZTVBd2F1THlsYjlkNzRxUERUQjFNcmt6aFFtSnkyRkZtd0pvTVBySGVSeVJNcnFyUDQ1bnNLTnJaMVoybUc2cFhJRVRoOVlNZkhrZzhWR1d6OXlVbXpLYWpvTkYtSTFFZzg1VTVSRUFUTm5fSEtkMzdGU0IxSURod0HSAaoBQVVfeXFMUHQtQXNrMlltWVNiYUdYM2xFVUVWSm9RNUljMW4tMGhMN2doWjduUzVfM3FuWVdQcGF2dU1aWHUwN08wT1VGN2NYN1JYeldyeXRhdjJ5MGg3NmtBTGdtRVVtY0pic0l2c2wwNGZfVEJPeVY5OGFpTFNIZGlfUHc4aXBHSE9RQkRIaDVEMUtXS1VEQ3dwZnZFclY0TFZLOGczck5Vemc2MXZXdmc?oc=5>
 
-**[M21]** Cabinet approves MSP hike for Kharif crops for 2026-27 season; PM Modi hails the decision - News On AIR  
-_policy-news/IN · policy · ↕ mixed · sectors: agriculture_  
-Cabinet approves MSP hike for Kharif crops for 2026-27 season; PM Modi hails the decision News On AIR  
-<https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmlROU03U19pZlM0bG5XcFk0bXBEZUNTeXlSSFNKdWR6SHphXzNQclNGald5OGlzd2dVaGdGNE1oeGZBVVR3QTI3MERGTEJMbjU1cTFFeHlncWxxcERxTmRieTdSdmtYbXNnLWlXcjRPRFR1UHIyNmdMOGxSUEJadXNidEJheGs1UDItTE9EUTBMNGN5M2VNTVdfSGh6ZzhQQ2c?oc=5>
+**[M29]** Arunachal cabinet approves sports scheme expansion, health appointments and 15 projects for Lohit - India Today NE  
+_policy-news/IN · policy · ↑ tailwind · sectors: healthcare & pharma_  
+Arunachal cabinet approves sports scheme expansion, health appointments and 15 projects for Lohit India Today NE  
+<https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV1hUdFdvdzNtbDNON2hncGlwZm5JS29TWXF6dTQxb2lIX3JGLWEyUWtvNTRGRkE1ck9qUkw4YVhIc3ZvZ0xBajhOSmYxcW9TcmFKY2VVTzRVSXJ4azR4X1VhNzJic1VJTERONlJYWTBkemlEZThLRTBaOU1wQ1pTMnJ4MUs1WnJxU3hlRVIyQkxsUEdYNFprZHBLQ3JvbjZ6Q2RNQWJYRUNfRjdYVXdrZlIxSGNfNzVKRUU5dndoRWFCZzlzVVcxYmRKdVprTkZnVldpV1gyUms2R2hLUGx4b1MtdHRndXNoZ21oUkFVbWVxVFVZanJiU1NVTdIBgAJBVV95cUxNR2lrSy04UjZHb2Z1RDNTUlRxX2JCaWFKdGJLcjJ4VEJiam0tVUlBbjFfSmtYSXIydjdGUGRrc0hpeVdiVzNwcGVqbkxHYnJfbjdCajJaOFZkV2VEc0JsdWtDM1VNX0dzYThkSVFjZl9hRk9zdl9BNi1ZXzNuekxLeHNwakVpcElydGUtSDUzT3c5UjBPNG9hSGxoMURwZTdoMjVzN3lVbk84ai0yOUVJNVpFYzlhOUdfLUtTR1dCQWxJME91MGh0R01YSF9kWkVsZl9PVHZfVTFkeGdYRk9MaFF1VWRTSEszcmR4UVhqUjNDZk1VNzNOZUQ1cWw3NGdk?oc=5>
 
-**[M22]** Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026  
+**[M30]** Nifty 50 Declines 0.74% as 26,000 Resistance Holds in December - Multibagg AI  
+_policy-news/IN · economy · · neutral · sectors: stock market, it & ai_  
+Nifty 50 Declines 0.74% as 26,000 Resistance Holds in December Multibagg AI  
+<https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnZiWlFkZnBTQm5qYUZCM1draVB2VkhISEdCUGNsV09EVE9GaEJpUDZXR0ZRdDQ5Wmc2alB3MHMtZmhva3JHeFk2ei10YlBiM2VjcEJFcUExUXR6WmVaWE9aVEJyTXRBZURwME14ZDI0eVdGTVdocGVKTFRsWGlmUGpUaUZNelN6TE1ISHg5OU4?oc=5>
+
+**[M31]** ACCESS OF MSMEs TO PUBLIC PROCUREMENT AND DIGITAL COMMERCE - Press Information Bureau  
+_policy-news/IN · economy · · neutral · sectors: msme & exports, government tenders_  
+ACCESS OF MSMEs TO PUBLIC PROCUREMENT AND DIGITAL COMMERCE Press Information Bureau  
+<https://news.google.com/rss/articles/CBMiekFVX3lxTE92UU05YUVoOVRjMTZMTkNvNUphTlAxeThpazZyUjJQMktMN2FHUUVPX2I4TFlkdEVwcmtZeG9zSGIwckhiQUI5VGJTS3V3RTRESXdNT2R5WWV2b3JoU1ZLdlNVSjhYYWNRWE45Tk9yYVdjQ0luQWpUdktn?oc=5>
+
+**[M32]** 34 th Meeting of the FSDC Sub-Committee  
+_RBI press releases · policy · · neutral · sectors: banking & rates_  
+A meeting of the Sub-Committee of the Financial Stability and Development Council (FSDC-SC) was held today at the Reserve Bank of India, Mumbai. Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting. The Sub-Committee reviewed major global and domestic macroeconomic trends,…  
+<https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233>
+
+**[M33]** Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026  
 _RBI notifications · policy · · neutral · sectors: banking & rates_  
-RBI/2026-27/333 DOR.LIC.REC.No.277/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Small Finance Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025…  
-<https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0>
+RBI/2026-27/332 DOR.LIC.REC.No.276/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Commercial Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as…  
+<https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0>
 
-**[M23]** Cochin Port stakeholders seek Chairman’s intervention over detention, storage charges  
-_BusinessLine Economy · economy · · neutral · sectors: logistics_  
-The discussions primarily centred on seeking relaxation of storage, detention and other charges imposed during the disruption  
-<https://www.thehindubusinessline.com/economy/logistics/cochin-port-stakeholders-seek-chairmans-intervention-over-detention-storage-charges/article71840158.ece>
+**[M34]** India targets 20-25 MT fresh steel capacity annually from 2027 to meet 300 MT goal by 2030  
+_BusinessLine Economy · economy · · neutral · sectors: real estate & construction_  
+The annual capacity addition target will be sustained over the next four years, Steel Secretary Sandeep Poundrik said in an interview with PTI  
+<https://www.thehindubusinessline.com/economy/india-targets-20-25-mt-fresh-steel-capacity-annually-from-2027-to-meet-300-mt-goal-by-2030/article71843921.ece>
 
-**[M24]** India plans drone manufacturing hub to reduce reliance on China  
-_BusinessLine Economy · economy · · neutral · sectors: manufacturing_  
-The hub will focus on developing key drone components, including carbon fiber composites, lightweight propulsion systems, high-resolution cameras and long-distance communications equipment  
-<https://www.thehindubusinessline.com/economy/india-plans-drone-manufacturing-hub-to-reduce-reliance-on-china/article71839947.ece>
+**[M35]** Tamil Nadu formally informs Centre of dropping Parandur project  
+_BusinessLine Economy · economy · · neutral · sectors: travel & hospitality_  
+The Minister of State for Civil Aviation Murlidhar Mohol said the State Government had communicated its decision to abandon the Parandur project and explore an alternative site  
+<https://www.thehindubusinessline.com/economy/logistics/tamil-nadu-formally-informs-centre-of-dropping-parandur-project/article71843767.ece>
 
-**[M25]** The customs thicket is next on India's chopping block  
+**[M36]** 40,000 MSMEs shut in Gujarat in 3 years as state rolls out fresh investor pitch at Vibrant Gujarat 2027  
+_BusinessLine Economy · policy · · neutral · sectors: msme & exports_  
+According to data furnished by the Union Ministry of MSMEs in the Rajya Sabha, a total of 39,989 MSMEs in Gujarat were reported as closed or de-registered between 2023-24 and 2025-26  
+<https://www.thehindubusinessline.com/economy/40000-msmes-shut-in-gujarat-in-3-years-as-state-rolls-out-fresh-investor-pitch-at-vibrant-gujarat-2027/article71843930.ece>
+
+**[M37]** Tamil Nadu receives ₹3,229 crore central assistance for micro-irrigation; 13.74 lakh hectares covered  
+_BusinessLine Economy · economy · · neutral · sectors: agriculture_  
+Micro-irrigation is intended to reduce water consumption, fertiliser usage, labour expenses and other input costs while improving farm productivity and farmers’ incomes  
+<https://www.thehindubusinessline.com/economy/agri-business/tamil-nadu-receives-3229-crore-central-assistance-for-micro-irrigation-1374-lakh-hectares-covered/article71843752.ece>
+
+**[M38]** Tractor wholesale volume growth to moderate to 1-4% in FY27 from 23% in FY26: ICRA  
+_BusinessLine Economy · economy · · neutral · sectors: fmcg & retail_  
+Tractor wholesale volumes declined 5.4% y-o-y in November 2026, while retail volumes fell sharply by 39.7%  
+<https://www.thehindubusinessline.com/economy/agri-business/tractor-wholesale-volume-growth-to-moderate-to-1-4-in-fy27-from-23-in-fy26-icra/article71843739.ece>
+
+**[M39]** Kashmir Enters Chillai Kalan: 6 Flights Cancelled, Travel Advisory Issued; More Snowfall Likely Till Dec 26 - The Daily Jagran  
+_policy-news/IN · economy · · neutral · sectors: travel & hospitality_  
+Kashmir Enters Chillai Kalan: 6 Flights Cancelled, Travel Advisory Issued; More Snowfall Likely Till Dec 26 The Daily Jagran  
+<https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUmNLZVNSUXdyQ1BvTEtIQWpmS0NlWVFraV9BRTl5OHVfSUl0T1JPcE1lOE1Za1lVY2lObmZTd09lN1pydnJhSVFFLWlXLVduTm1lTHJVdENVRHlOSG1vOW8xNU9hNVgyVjNZVm1DeTlDeFFxZUZHQmt1dExhRGc4MWNVMVVVVUk1UEs4WlE2RzktMXVqOUZzQnhmS1I1Tjl3dk5jVzBzOFpBVE9MeEtORGNra2NydHlxdF9wVkJzMzBNdFBoSmh1VGJPdHllLUc4WlNINm9RTDJkalJWSF9fZWdPR255QTNYUzRN0gHyAUFVX3lxTE16MWdXSzA0RzVGeG9qR3h3TTc2Mmw5Tm90YmtGY0JsNUF5ZWtkOXV5MDBYWWtWR09WSE4tN29JUHlBMVNHdzFGSGRjekk2ZjdzQnFOVDFjTXpmUTlKOGFDWXpNWFo4ZXhHNVFSVWtQTk40Y0hOTDhNVlRsLXlRWlRQWXJkbWVjYkRmTkM3MnJKVGZMc2ZoQ0dGQUdTS2hQdGk3cDFoTVdsNmdqOXg0V01TajhYTVlzOF85RWpobXN5V0V6Z05lMzVHa1U3QWxEeDFiLW15cFBZRjlnRWtyZ3J2ZzB4TDFia2dFbDhjSDU1OGhR?oc=5>
+
+**[M40]** India's rare-earth magnet race hits red tape, funding snags  
 _Mint Economy · trade · · neutral · sectors: manufacturing_  
-The budget may simplify customs duties by grouping imports into inputs, intermediate goods and finished products, with the lowest rates for inputs and highest for finished goods. The proposal aims to reduce manufacturing costs, encourage domestic value addition and simplify compliance  
-<https://www.livemint.com/economy/india-customs-duty-rationalization-union-budget-slabs-manufacturing-11797753690746.html>
-
-**[M26]** Canadian crude to India falls 48% - Oil & Gas Middle East  
-_policy-news/IN · economy · · neutral · sectors: oil & fuel_  
-Canadian crude to India falls 48% Oil & Gas Middle East  
-<https://news.google.com/rss/articles/CBMibkFVX3lxTE1mSHlEWms4bGNfUW5OcEFFNFl0SS1jQ0ktZWFwNndFVlpXelU1S3JkU0dFMy14R0Q4UlV1MGNMMkg5V0k5QUR1MWFRb1ZfTFFOTlIyaGpXZE1zWUdtWjNyS0k4eE1aN1NOMi1ScFpR?oc=5>
-
-**[M27]** CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you? - The Berkshire Edge  
-_policy-news/US · economy · ↓ headwind_  
-CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you? The Berkshire Edge  
-<https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA?oc=5>
-
-**[M28]** Act now to avoid an AI sudden stop to the economy - Financial Times  
-_policy-news/US · policy · · neutral · sectors: it & ai_  
-Act now to avoid an AI sudden stop to the economy Financial Times  
-<https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGtDME9SVGFsYXVoRlU2WmxFb2VKZWlLbVRCa3dseFBmLVc0U1NxdGtna0JKNXJUemlueHh0TENyY1NRUjlydmV3NzI0cWNJRzRLam1IelgyX29zb1ZLSVlFZjExY0dHc1lLQVNRYUxPcVdBaGJaUDJpNTJVMkRlYmNXek0?oc=5>
-
-**[M29]** Nippon AMC Case: SEBI Settles, CBI Prosecutes - BW Businessworld  
-_policy-news/IN · policy · · neutral · sectors: stock market_  
-Nippon AMC Case: SEBI Settles, CBI Prosecutes BW Businessworld  
-<https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2lUYmVYd3FuRDF1QV9TQVdPY0M5S002YWFxdWhmR282STJwaXl5ZXlZT1R0ZjRLRU5MUmlSaWpiQXlNNlRUQW5tRUhtekFaUjZMOGR5N3BQc2o4bUNaMXJPVFNGZW5qZDloeTh6R3ZHVlUtVlRJXzVDeHJwMzJjdDRpOHctVVdab0ZYekd3SlA?oc=5>
-
-**[M30]** Petrol, Diesel Price Today: Check New Rates in Delhi, Mumbai and Other Cities - Dynamite News  
-_policy-news/IN · economy · · neutral · sectors: oil & fuel_  
-Petrol, Diesel Price Today: Check New Rates in Delhi, Mumbai and Other Cities Dynamite News  
-<https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMklUaVdXN1RvdG1hbmV5eGhQLWFrU2UwQjhjeGJFTklLQk5UTXFRN1MtaFhQZURLOExyRlZzNnUyWE9VMzN3ak9LaUctc2Fyc2hDWFlQUU55QjBzX1JLNl9WTjdfZGRaQTR3SXMzdFJ6dmlGZFdXZ2dTQTFvak9tZm9qV0FwVUFa0gGOAUFVX3lxTE1XbjhTU3VaeXlHSDF5YURSWmdWenc5bld6NlUtaHlNdDFpVmhmc1V6Z1pGeHJvYmc5WmJ4eUZYbUNZbWwteTJ0bVNBUmxCZnZhZndkLTRmUW16bGJIMENvaEFwaTY2QTY3RFVXb3JKMzlMZ2tWR2dycDhQZHdyNnc1clYwdTF0Q2xSc0tNVEE?oc=5>
-
-**[M31]** ​IRDAI to Clarify Data Scope and Access Rules in Upcoming PIR Guidelines - The 420.in  
-_policy-news/IN · policy · · neutral · sectors: insurance_  
-​IRDAI to Clarify Data Scope and Access Rules in Upcoming PIR Guidelines The 420.in  
-<https://news.google.com/rss/articles/CBMilAFBVV95cUxQYUZsSmdLT2lVQzNvQkd3VXloSWJOazMybjdkc2NSX3ZnTTIwQlhkMjRzQy1pb3ZuS2ZQZUYwV05ibXJLenk3N2Y2dG9OejlNNllncmJmS2RETHB3MW55MWFleXNVU0dVUkVjbGt5cW1UMGpUSzZackFnSjlZNFdRRlU4RzNSdEVBVkxjVkFpbkNERkcz?oc=5>
-
-**[M32]** Hike Or Hold? Morgan Stanley, Nomura Split On RBI's Next Rate Move - NDTV Profit  
-_policy-news/IN · policy · ↓ headwind_  
-Hike Or Hold? Morgan Stanley, Nomura Split On RBI's Next Rate Move NDTV Profit  
-<https://news.google.com/rss/articles/CBMisgFBVV95cUxOZTc5djE0MGVXZlRBbkZSUVhING5jVUl4bDA4QkZRVzBoZEtNbnhnMGtjN29tMjFDTnpkRjI1aGswNl85amQ5UUp3WlNCcHFtT2ZRckxlM211ZkZIcUw3VlB1Q0M0N25SSFY2VFMwTllyai1EMjlVcHZDZ2lydUNYQ2hHODc5bmxaODZHWW9qNktFUmFRaTIxd1JhZGVwZ2NzXzJHanJraFpHQ2U5VEZkTzVn0gG6AUFVX3lxTE1XVU1qVTBXYVhNcFk5VUlqY2Q1aEFfM0g2akNFWFQ3RG40c0I1ZmhVb3BGUFk2bC1FWU1TOW1CU0MxSjJzNU5kbmwzUGVzam1qNXQwYjJPSko0aW1XY01MUXgtQVotUmJLWjE3bkNfbWdrc2N5WHpva0pCRWZsOGtKb0lIREc5M0dIQm1WX2daVmQ3WUlndHFNR1pXbjR1cWVZcE5ubmkzbkVxbXA3cEtadUJ3SHdCNXBodw?oc=5>
-
-**[M33]** Saudi citizens exempt from entry visa requirements for Serbia - Gulf News  
-_policy-news/IN · economy · ↑ tailwind_  
-Saudi citizens exempt from entry visa requirements for Serbia Gulf News  
-<https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEJtTUpaRTBXNEJSd1hkS01iYzBudVFhbkk2MGV3N3FWREtHNGJBMmREbEJkNXd6LWdBR2xJalhzS3ZxQlZQblhqRlJuLVdpUWpBRDctVzVxVnVoekZGV3JaQmRTWW9KMTJhTXVBTUFoU2VZN2tvdThGQjlzaXk5WldhTmhIVTJncVBodENBSDhsXzFNS1ZVaW1jZWJBSUhfYW9oamxlN2tIT1poVTZYYtIBxgFBVV95cUxNdVN2bE5rXzZXWm81dUY5X0cyMHpEeFhVQTczYmVHUGo3aWtaeU9UU19xX3ZTbGI2N3EtR0ZlOWYzUWx6Qm1faXNWcF9hZlVjM0ZYN3pCbjhSOW1MNm04bVp0ZFFNRTBqZ3RvTnE3WFVKdzJDRUV5TGo2c0twc09xVHV0T3k1R2FwdUpIMkNlVmNOTVIyOXlhLUlISUYyWWN0TE4xTVJhM1dBSUdjVE1TaXdqUE9fZGoxb0VXcnFkY2J1WXY2b2c?oc=5>
-
-**[M34]** Canada, India trade deal includes tariff-free access for some Canadian pulses - The Western Producer  
-_policy-news/US · trade · · neutral · sectors: food & beverages_  
-Canada, India trade deal includes tariff-free access for some Canadian pulses The Western Producer  
-<https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE1SX2dVdm9NRWFWU3pRYV9kU1NjbHJRZjJudV9zcHZiaDNpZVhubTlNa0VEdHhFRDhUNFRPNGN0T3NERVo4N0g0dW4taF81c1dYSXhoNVAyelJiU0dQY1hCbnliQ05WNTVuZ2cxdzlqV2ptTHkySzJCeGZJM09ValBUelpyUXdib05Pb2Q5WWdyVUplMTYtMXRwTnp5OS0tNzlrbVZJV2d1QTRa?oc=5>
-
-**[M35]** GST-driven auto demand losing steam, MPC member flags slowdown  
-_BusinessLine Economy · economy · ↓ headwind_  
-Higher EMIs, price hikes and rural distress could weigh on vehicle sales into February  
-<https://www.thehindubusinessline.com/economy/gst-driven-auto-demand-losing-steam-mpc-member-flags-slowdown/article71837875.ece>
-
-**[M36]** ITAT Rules: PWD rates must guide construction cost if old bills missing  
-_ET Economy-Policy · policy · · neutral · sectors: real estate & construction_  
-In a ruling on Jugesh Saluja’s 2017-18 appeal, the Chandigarh ITAT said taxpayers’ decades-old construction expenses cannot be dismissed just because receipts are unavailable. Saluja had claimed ₹1.03 crore in indexed improvement costs for his Chandigarh home when calculating capital gains after…  
-<https://economictimes.indiatimes.com/news/economy/policy/itat-rules-pwd-rates-must-guide-construction-cost-if-old-bills-missing/articleshow/136902861.cms>
-
-**[M37]** How the Hormuz Crisis Is Redrawing India's Energy Map - Crude Oil Prices Today | OilPrice.com  
-_policy-news/IN · economy · · neutral · sectors: oil & fuel_  
-How the Hormuz Crisis Is Redrawing India's Energy Map Crude Oil Prices Today | OilPrice.com  
-<https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHNMazNPb09rcXFhcjFNZmtGa3JRWVdEVGJSNlpJQzV5WWRQeDVLOVNDcjV4WkIzdWlrTDNVZUtnWWhvOVByZUM4OEJKaXA4a0FEUUd0bVdDX2piQXRhVktEZVVHQlhTdHM3dUtkbFBnb19MYXJGREpiLTZWQXVDc3VCZWllVVdjRDV5bndFTG1hbkJnd1N6alpUOVh2emJmUnfSAacBQVVfeXFMTVZ2c2FYeGJMY2FMbk5xYmlBQnVJSG5lSHhVaGRxWEJ5Rm5fck9OZU4tR1hPS0xZQUppQkxRWm1SZ1BLa0RvUEs3eVZBN0RPV1hmT0RtWFFhUkducE5pSFBUSDRGXzYyZ1NrNFpLX0RmZmNSZ3BLakdGTkJreXJzUVVUbUl1bmZUYVlZbEFtZlUyOUZwa01GUncxTzJnTVRwVDBlaXBBN0U?oc=5>
-
-**[M38]** Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet - Livemint  
-_policy-news/IN · policy · · neutral · sectors: stock market_  
-Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet Livemint  
-<https://news.google.com/rss/articles/CBMihAJBVV95cUxNWC1kM3V6V25kV1B1RUpfTVgxT3BhXzZVVExVOWFKM1U0UVlsSTAyU1FYblF3YjZwVjNscEV3dE4wcHhrdU90eHl0VGdCUmFLWjIxdEItcHdHb21BVlhndlQtc0Iya3pWQk1yY2JHbUZtczcwckY3R1hRZTVMbHhrejRJWWxRSVpLQW1wdHpMVU5ZNUVmVTVtQmRWNElhdXNCWXl5ZjdELWZ1aDBZaG5uUE9hVnlhdXBPMXlkaHBESlhYcUtxTi14eWctUkk4M3JRR3FsMkJfMFk5T0pfMkpVdWxPSlp0ZFFSX19xY1MyRm96S3pwa1NQc0tIX0dycnRBaHZkZtIBigJBVV95cUxQN0xPaUdzbW1kY29CR2dadWZfeXlDdjltdTZtbHlKYVEtZXJmT1czQjljaGNZVkVMYVlpMUtwdkIyUlBVTi1Xd04zdU5oaThGNEd5OFhkRFdPVU5VTUxrREJpbWx2X1BNYW4zcTNqMXp2Q0RoMU9LRTdCaTh6ODVGNm1fMVo5N00wNXN1cGlZZ28weGFRN3BwR3NFTHBXZnZZR3FZMHo0RzVxRnhXd3Nsckx5cngzS1hMc1lJcVZ6VGNUakYya3dNQjFicFN0V1JVSGVGaHFuM2Z3NkJoSlNSQkFGRUtrYWVkMWZmUndzaFpKYnE5eE9CR0VjalB6Z2YtTDJXY1dSOVdGdw?oc=5>
-
-**[M39]** RBI minutes signal no immediate rate cuts amid elevated inflation - News On AIR  
-_policy-news/IN · policy · ↑ tailwind_  
-RBI minutes signal no immediate rate cuts amid elevated inflation News On AIR  
-<https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWNweDg5MDdhRy12bjAyb3EyQ19QOGg5Qkt6LVJiVW9mZmNOT0ZFVHV6ZmxTODdPRndiSUphbUR6bDlWSFdHWWMzM2ZpZDZxbWZMZmI2ZnNraEFCcTFtOWxNd3B3U0d6OXFvY1UwV2llV2tLRWpjOEh3d3NFZURyaUJobmVOVWdxdGxyc29QUWY1b2RhU1E?oc=5>
-
-**[M40]** Maize price surge threatens shutdowns at grain-based ethanol plants; industry seeks govt intervention  
-_BusinessLine Economy · economy · · neutral · sectors: government tenders_  
-Industry stakeholders say the widening gap between feedstock costs and administered ethanol procurement prices is threatening the financial viability of investments in grain-based distillation capacity  
-<https://www.thehindubusinessline.com/economy/agri-business/maize-price-surge-threatens-shutdowns-at-grain-based-ethanol-plants-industry-seeks-govt-intervention/article71837905.ece>
+India’s rare-earth magnet push faces a raw material setback from the two state-run firms responsible. Mining leases and clearance delays are holding up IREL’s expansion, while funding hurdles hurt Kabil’s overseas plans, threatening to prolong manufacturers’ dependence on imported raw materials.  
+<https://www.livemint.com/economy/india-rare-earth-magnet-scheme-irel-kabil-supply-chain-hurdles-11797835381250.html>
 
