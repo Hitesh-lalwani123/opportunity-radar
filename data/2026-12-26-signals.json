@@ -1,0 +1,1456 @@
+[
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Christmas HN Edition?",
+  "text": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.",
+  "url": "https://news.ycombinator.com/item?id=51050983",
+  "ts": 1798215703,
+  "engagement": 266,
+  "label": "150 pts · 58 comments",
+  "pain": [
+   "is it just me"
+  ],
+  "score": 10.355
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What's up with all the AI hate?",
+  "text": "Every day, someone or few people will appear on random social channels, hating AI and calling others’ work “slop” being derogatory and disrespectful of their effort and usage of the technology. Why is this happening in the industry? Anyone else experiencing this wave of negativity and toxicity?",
+  "url": "https://news.ycombinator.com/item?id=51049713",
+  "ts": 1798207610,
+  "engagement": 99,
+  "label": "23 pts · 38 comments",
+  "pain": [
+   "i hate"
+  ],
+  "score": 9.256
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Which Editing Skills Actually Pay? (Tier List) #videoediting #freelance #shorts",
+  "text": "Stop wasting time on low-value tasks. Learn which video editing skills actually pay the bills and which ones are a waste of time. I am ranking common editing tasks based on their real-world earning potential. If you want to build a sustainable career, you need to know where to focus your energy. We look at why basic cutting is a foundational skill, while storytelling stands out as the most valuab",
+  "url": "https://www.youtube.com/watch?v=hp4uTExcMQE",
+  "ts": 1798195368,
+  "engagement": 41,
+  "label": "1,565 views · 1 comments",
+  "pain": [
+   "waste of time"
+  ],
+  "score": 6.94
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Hey DigitalOcean, Vultr etc., we need to talk",
+  "text": "I think most of us will agree that a lot of script kiddies/AI scanners/Spammers are running on DigitalOcean/Vultr etc. I would argue that may be even 8/10 of them are using these severs. I am not talking about sophisticated attacks but the script kiddies. I almost never see an aws server in logs but DigitalOcean/Vultr are everywhere. Do they just not care or are they really this bad at stopping spam/abuse ? As the cyberattacks are going to get even worse, can someone please tell them to figure this out ? I am seriously considering banning any requests coming from DigitalOcean, Vultr ASNs for some of our applications and whitelist specific IPs as needed when confirmed it is legit. - Signed, a Frustrated server guy who has to deal with Spam from DigitalOcean/Vultr regularly.",
+  "url": "https://news.ycombinator.com/item?id=51052787",
+  "ts": 1798226045,
+  "engagement": 8,
+  "label": "4 pts · 2 comments",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 6.917
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Folks who post on Show HN, how do you handle spam?",
+  "text": "Every time I post something on Show HN I get at least half a dozen emails from folks offering growth / marketing / exposure services of dubious value. They all follow the same pattern: I've seen <x>, then some generic praise, and close with \"If you're not interested, reply 'stop'. I just block all of them. Am I missing on something here?",
+  "url": "https://news.ycombinator.com/item?id=51047388",
+  "ts": 1798186914,
+  "engagement": 10,
+  "label": "2 pts · 4 comments",
+  "pain": [
+   "how do you handle"
+  ],
+  "score": 6.764
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Claude refused to help organize my session export",
+  "text": "I spent several days working on a project and reviewing the steps along the way. I got some output and received an exported conversation file. I then wanted help turning that export into documentation and a small dataset for personal use, but Claude refused and didn’t explain why. I found the refusal frustrating and difficult to understand. It looks like they don’t want anyone else to train or experiment with anything related to AI models except them.",
+  "url": "https://news.ycombinator.com/item?id=51051634",
+  "ts": 1798219682,
+  "engagement": 4,
+  "label": "2 pts · 1 comments",
+  "pain": [
+   "frustrating"
+  ],
+  "score": 6.246
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "27 tons of frozen pizza recalled after consumer complaints about plastic - Food Safety News",
+  "text": "27 tons of frozen pizza recalled after consumer complaints about plastic Food Safety News",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2VxY1cxVTE3c0dpVzMwVFRDMjJFdkhzU0JrVlIyWlNsZHNHTzBGNG1ObFNxMkJxYjZIZllaOHIzMVZjRXpJZVRvZDBXVGVGVXpCdTY2b2pPNEtWTWZoanVwVERLTmpHZDJ2aUJLUkRQSTBSaW93dlZoM284UWljUndLOWdpdFdXdmNJLXB1MC1Xa2NEMlkyQXl2V2lwR0czanUzdVlUYXNJcDVUdDh6VWxR?oc=5",
+  "ts": 1798252769,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.875
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: I Tried Iman Gadzhi & Mark Tilbury's AI Business Ideas (SCAM?!)",
+  "text": "Bhai, ek proper case study banao jisme Claude se koi tool banao jisme subscription se paisa bane aur usko Meta ya Google se promote karo.",
+  "url": "https://www.youtube.com/watch?v=a_T0pZeH7NQ&lc=UgxBa8YQT2ITV8cBgyR4AaABAg",
+  "ts": 1798217373,
+  "engagement": 0,
+  "label": "0 likes",
+  "pain": [
+   "koi tool"
+  ],
+  "score": 4.547
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Centre Launches ‘SAJAG’ System to Identify Companies Facing Consumer Complaints - The Hindustan Gazette",
+  "text": "Centre Launches ‘SAJAG’ System to Identify Companies Facing Consumer Complaints The Hindustan Gazette",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeVlENmZBWHNobFJRVHRzTzI3RjBVdk9xRzJ5YXYxN1RIMTB3ck53ZWV0bzNGa0VPbjd6U0QxZG5VVXdWWS1kN25ETXpKcFhPUlBxOUx3NmZoajFCWUhTN05seVVMOGpwMXBMZ1dvNTFmcVdSa1EtOEgtZFhmMmpFc2xZV2hWRTZRUk9pUEQ1dngzLWRtcjZuSHh3ZUpOSEE2b2FfN1NxY0ZLb1pyUUVVT0l2TUM1UW4za0tFYk5xclZHQQ?oc=5",
+  "ts": 1798189157,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.286
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Himachal Takes Consumer Complaints Online - Rozana Spokesman",
+  "text": "Himachal Takes Consumer Complaints Online Rozana Spokesman",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUF9QOUx0d1hCX2RFNkJCYXlhWHlfeWdNVXQtMGM2SWtFaEZVNkhZSUJQVTdOU1c4bUY0dGptM0Fpb3VvQ1I4Ni1wOTcwS0xFUm05eFlNUEpZQkZ4VThQNmhUU2FDQk5PR2NHUFJjY2lPbWwyeGU2eFBvMnN6Q1RPeF9VcVI1MmNMTFNIcXRvdGFLNW1mQks4Q1g3Yi1vSzUtX0ctYmJFalFxT3PSAbABQVVfeXFMTlBPMXQ5eG1VU3E2SVl5VTYzMk9rWVhkTVJrLVR3eUFmbGg0Q1dnb1ZsMWQ5NXFEVm1pQV9mQ1lMcnB1V1JxWmNrdWVMV056Q2QtUXBmRldMRDkyR0JWTGFDLV9hYkgtVkFqOTBLQURLaWNUUmNXalU4UnNDeDMtdlREV3BpWkhURmxaZnhaM2JWRlFUbVAyQmZOeTc4eWlpajlFRmRHQWhZVTBLMjZrSEc?oc=5",
+  "ts": 1798182229,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.221
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Freenet 1.0",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51052051",
+  "ts": 1798221716,
+  "engagement": 1559,
+  "label": "927 pts · 316 comments",
+  "pain": [],
+  "score": 8.25
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What fiction books have you been reading in 2026?",
+  "text": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories. I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me. The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.",
+  "url": "https://news.ycombinator.com/item?id=51053147",
+  "ts": 1798228400,
+  "engagement": 1328,
+  "label": "300 pts · 514 comments",
+  "pain": [],
+  "score": 8.145
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Found a backdoor on my NixOS laptop",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51050196",
+  "ts": 1798210750,
+  "engagement": 1447,
+  "label": "553 pts · 447 comments",
+  "pain": [],
+  "score": 8.071
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The Grug Brained Developer (2022)",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51049398",
+  "ts": 1798205744,
+  "engagement": 1017,
+  "label": "621 pts · 198 comments",
+  "pain": [],
+  "score": 7.658
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51053188",
+  "ts": 1798228711,
+  "engagement": 682,
+  "label": "304 pts · 189 comments",
+  "pain": [],
+  "score": 7.454
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "End of an Era",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51054158",
+  "ts": 1798234197,
+  "engagement": 628,
+  "label": "218 pts · 205 comments",
+  "pain": [],
+  "score": 7.419
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "text": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions.",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "ts": 1798212861,
+  "engagement": 677,
+  "label": "287 pts · 195 comments",
+  "pain": [],
+  "score": 7.3
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Inference Cooperative",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51050669",
+  "ts": 1798213794,
+  "engagement": 570,
+  "label": "334 pts · 118 comments",
+  "pain": [],
+  "score": 7.13
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Evil Attractor States in LLMs",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51054983",
+  "ts": 1798240627,
+  "engagement": 365,
+  "label": "161 pts · 102 comments",
+  "pain": [],
+  "score": 6.914
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "食品の消費税1％で飲食店に起こる悪夢",
+  "text": "焼鳥どんフランチャイズ業態転換プラン(加盟金免除プラン)スタート!! 全国でFC加盟店募集中 お問い合わせはプロフから 直営店(駒込店、荻窪店、西巣鴨店)スタッフ募集中!!ご応募はプロフから!!",
+  "url": "https://www.youtube.com/watch?v=SgOGZ0-LfeQ",
+  "ts": 1798196404,
+  "engagement": 11239,
+  "label": "547,200 views · 1,339 comments",
+  "pain": [],
+  "score": 6.834
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Une nouvelle idée business chaque jour",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=GmHEr55HUCA",
+  "ts": 1798221617,
+  "engagement": 8016,
+  "label": "119,442 views · 26 comments",
+  "pain": [],
+  "score": 6.833
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Comment 'LINK' and I will send you the business starter kit. One industry's waste can become another",
+  "text": "Comment 'LINK' and I will send you the business starter kit. One industry's waste can become another industry's raw material. That's what makes this business model interesting. Rice husk is generated in large quantities, but instead of treating it only as agricultural waste, it can be processed into products like plates, bowls, and other disposable items. For aspiring founders, this is worth st",
+  "url": "https://www.youtube.com/watch?v=odpzxyNV4No",
+  "ts": 1798198936,
+  "engagement": 8463,
+  "label": "195,468 views · 1,310 comments",
+  "pain": [],
+  "score": 6.66
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51053511",
+  "ts": 1798230419,
+  "engagement": 312,
+  "label": "152 pts · 80 comments",
+  "pain": [],
+  "score": 6.657
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Challenging projects every programmer should try (2019)",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51052301",
+  "ts": 1798223187,
+  "engagement": 326,
+  "label": "162 pts · 82 comments",
+  "pain": [],
+  "score": 6.636
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Indian Army Is Paying ₹1.5 Crore for Your Idea 🇮🇳 | iDEX Challenge",
+  "text": "The Indian Army is literally challenging Indians: solve their problem and take home up to ₹1.5 crore. 🇮🇳 Link : https://drive.google.com/file/d/1ynsd_UvmNlQl_YgZaDKDIAc-cpwIJ71u/view?usp=drivesdk This is iDEX (Innovations for Defence Excellence), the Ministry of Defence's programme for startups, MSMEs and small businesses. The Army, Navy and Indian Air Force have put out a full list of open probl",
+  "url": "https://www.youtube.com/watch?v=2OfdWXwsXsY",
+  "ts": 1798186340,
+  "engagement": 9288,
+  "label": "221,009 views · 368 comments",
+  "pain": [],
+  "score": 6.608
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "I Built a Ruby Compiler",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51053272",
+  "ts": 1798229139,
+  "engagement": 281,
+  "label": "127 pts · 77 comments",
+  "pain": [],
+  "score": 6.536
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+  "text": "I have several hobby projects dating back few years ago in 2012. I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my email inbox warning me about my repositories being deleted. Support is of course useless and unreachable.",
+  "url": "https://news.ycombinator.com/item?id=51048950",
+  "ts": 1798202823,
+  "engagement": 319,
+  "label": "175 pts · 72 comments",
+  "pain": [],
+  "score": 6.424
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+  "text": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps?",
+  "url": "https://news.ycombinator.com/item?id=51050386",
+  "ts": 1798211976,
+  "engagement": 284,
+  "label": "114 pts · 85 comments",
+  "pain": [],
+  "score": 6.388
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How This Startup Turned Pencil Waste Into Plants!🪴 #shots #businessstory",
+  "text": "How This Startup Turned Pencil Waste Into Plants!🪴 #shots #businessstory Delhi-based entrepreneur Saurabh came up with a unique idea to turn recycled paper into eco-friendly pencils. But BioQ took this innovation one step further by adding seed capsules to its pencils, allowing users to grow plants after using them. This unique concept caught the attention of major companies, including Malaysia’",
+  "url": "https://www.youtube.com/watch?v=YwoatFJ5_lw",
+  "ts": 1798188013,
+  "engagement": 6006,
+  "label": "585,710 views · 149 comments",
+  "pain": [],
+  "score": 6.321
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51049698",
+  "ts": 1798207526,
+  "engagement": 267,
+  "label": "155 pts · 56 comments",
+  "pain": [],
+  "score": 6.283
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Goodbye, Indie Hacking",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51057482",
+  "ts": 1798260048,
+  "engagement": 151,
+  "label": "63 pts · 44 comments",
+  "pain": [],
+  "score": 6.178
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "A proposal for a new KDE design system",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51046184",
+  "ts": 1798173501,
+  "engagement": 324,
+  "label": "154 pts · 85 comments",
+  "pain": [],
+  "score": 6.169
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Post-Millennium Problem 1",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51049767",
+  "ts": 1798207911,
+  "engagement": 232,
+  "label": "128 pts · 52 comments",
+  "pain": [],
+  "score": 6.141
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "C-Portify: USB-B to USB-C conversion kit",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51047663",
+  "ts": 1798189955,
+  "engagement": 269,
+  "label": "181 pts · 44 comments",
+  "pain": [],
+  "score": 6.128
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How He Built ₹200 Crore AI Company in 2 Years😱",
+  "text": "Like & Comment “AI” or WhatsApp on +91 94282 67727 to know more. Today, I had an insightful conversation with @official.gautamjain, the founder of Umirai.ai and co-founder of Claimskills.ai and Appdaddy.ai. Gautam Jain is on a mission to help people understand and make the best use of Artificial Intelligence in their personal and professional lives. He believes AI should not just be limited to",
+  "url": "https://www.youtube.com/watch?v=2qvyoRC8KC0",
+  "ts": 1798196102,
+  "engagement": 4046,
+  "label": "59,442 views · 1,130 comments",
+  "pain": [],
+  "score": 6.121
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "World's largest telescope dome perform its first half-turn",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51051998",
+  "ts": 1798221469,
+  "engagement": 193,
+  "label": "111 pts · 41 comments",
+  "pain": [],
+  "score": 6.075
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Vlog 236: Kya Yeh Banegi Hamari Agli Car???",
+  "text": "QUICK LINKS To avail our services: https://brotomotiv.in/service-enquiry/ Our Pune workshop: https://goo.gl/maps/6XPr8Fzbo4zboFrz5 For Franchise Inquiries: https://forms.gle/91yTT8opWS9p3A2F9 For Barricade Inquiries: https://docs.google.com/forms/d/e/1FAIpQLScU8-3wrgSO-DhKNql4cwHCE5W32fJfsARAqym7jGoMERzNCw/viewform Carlay Enquiry link : https://docs.google.com/forms/d/e/1FAIpQLSevRv_ogXux0S-hlz6N4",
+  "url": "https://www.youtube.com/watch?v=MLh357nZ3bs",
+  "ts": 1798174731,
+  "engagement": 4692,
+  "label": "169,616 views · 60 comments",
+  "pain": [],
+  "score": 6.026
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "가성비 최고의 치킨 ep4. 촬영 오라더니 도망간 사장님 옛날통닭 한 입 반전",
+  "text": "촬영해 달라고 했던 옆집 치킨집을 찾아가자 사장님이 당황하며 인사를 나누었습니다. 유튜브를 보고 혼자 독학해 치킨집을 차렸지만 수익이 200만 원도 안 된다는 사장님의 치킨은 겉보기부터 먹음직스러웠습니다. 직접 먹어 본 뒤 껍질도 바삭하고 맛있다며 뜻밖의 호평을 남겼습니다. 하지만 바로 앞 경쟁점이 옛날통닭 한 마리 칠천 원에 팔고 있고 배달 깃발도 두 개뿐이라 노출이 턱없이 부족한 원인을 짚었습니다. 가격 경쟁 대신 제대로 된 배달 세팅과 상호 전략이 필요하다는 진단을 이어간 뒤, 그럼에도 매콤하고 느끼하지 않아 메리트 있다는 호평으로 마무리했습니다. ■ 가게 정보 상호: 낭만쏘맥x가성비최고의치킨집 (0507-1398-2728) 주소: 경기 안산시 상록구 광덕산안길 14 101호 (월피동, 베스코아트빌",
+  "url": "https://www.youtube.com/watch?v=vJklHl-_E7U",
+  "ts": 1798236013,
+  "engagement": 1733,
+  "label": "104,613 views · 24 comments",
+  "pain": [],
+  "score": 5.902
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "ホリエモン「会長を務めるラジオ局、一方的に報酬20％減額。フリーランス法違反で勧告」→ブラック企業？",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=nS5mUkx0mSI",
+  "ts": 1798196465,
+  "engagement": 2188,
+  "label": "83,217 views · 108 comments",
+  "pain": [],
+  "score": 5.698
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "₹15,000 में EV Scooty अपना खुद का Business शुरू करें! | Baba Bazar Delhi !",
+  "text": "₹15,000 में EV Scooty अपना खुद का Business शुरू करें! | Baba Bazar Delhi ! Keywords: EV Scooty, Electric Scooty, ₹15000 EV Scooty, Baba Bazar Delhi, EV Business, Electric Vehicle Business, EV Dealership, Low Investment Business, Business Idea 2026, Electric Scooter India Hashtags: #EVScooty #ElectricScooty #EVBusiness #ElectricVehicle #BabaBazar",
+  "url": "https://www.youtube.com/watch?v=Z9Yeih6iQ1Y",
+  "ts": 1798166959,
+  "engagement": 3233,
+  "label": "141,665 views · 11 comments",
+  "pain": [],
+  "score": 5.696
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "এবার জলের ব্যবসায় নামুন 😱| New water glass business idea",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=a2KZGZyZkfk",
+  "ts": 1798203732,
+  "engagement": 1960,
+  "label": "68,622 views · 2 comments",
+  "pain": [],
+  "score": 5.688
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "MONETIZATION IS NOW FREE! Get Paid Without 1,000 Subscribers or 4,000 Watch Hours",
+  "text": "📌 BOOK A ONE-ON-ONE YOUTUBE GROWTH SESSION: https://selar.com/962e692mn7 What if you could start earning money online without waiting for 1,000 subscribers or 4,000 watch hours? In this video, I’m introducing a new platform that gives content creators another opportunity to earn without meeting YouTube’s traditional monetization requirements. If you’re a small content creator looking for alterna",
+  "url": "https://www.youtube.com/watch?v=LtO9eriKRS4",
+  "ts": 1798214464,
+  "engagement": 1582,
+  "label": "16,433 views · 964 comments",
+  "pain": [],
+  "score": 5.639
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Unexpected Business Idea. #businessideas #businessgrowth #funnyvideo #comedyvideo #youtubeshorts",
+  "text": "Instant business growth idea, wait end and enjoy the funny business idea.",
+  "url": "https://www.youtube.com/watch?v=hDNMhE5Job4",
+  "ts": 1798173219,
+  "engagement": 2651,
+  "label": "182,629 views · 6 comments",
+  "pain": [],
+  "score": 5.616
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "New Earning App Without Investment | Online Game Earn Money | How to Earn Money Without Investment",
+  "text": "New Earning App Without Investment | Online Game Earn Money | How to Earn Money Without Investment App 👇👇👇 https://tinyurl.com/5f6pmucj New earning app today new earning app 2025 paytm cash earning apps free paytm cash Upi cash New Earning Apps Free Upi Cash Best Upi Cash Earning App best self earning app best self earning app for paytm best self earning apps for android instant paytm cash ea",
+  "url": "https://www.youtube.com/watch?v=O2Y_LwSg3kk",
+  "ts": 1798189168,
+  "engagement": 1841,
+  "label": "5,432 views · 850 comments",
+  "pain": [],
+  "score": 5.51
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "NEW EARNING APP TODAY | Earn Money Online As student | MONEY EARNING APPS | Make Money Online 2026",
+  "text": "NEW EARNING APP TODAY | Earn Money Online As student | MONEY EARNING APPS | Make Money Online 2026 App 👇🏻👇🏻 https://tinyurl.com/2mkedtsb Want to know how to earn money online for students? In this video, I'll show you one of the best work & earn platforms where students, beginners, and anyone looking for an online earning opportunity can start working and potentially earn money from home In",
+  "url": "https://www.youtube.com/watch?v=PwsXcmU9pLo",
+  "ts": 1798177517,
+  "engagement": 2137,
+  "label": "10,746 views · 975 comments",
+  "pain": [],
+  "score": 5.506
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "He Turned Rust Grinding Into A Real Job #shorts",
+  "text": "In Rust, some players aren't just raiding bases—they're outsourcing the entire wood-and-stone grind. As internet access grows across parts of Africa, low-cost farming gigs can bring in roughly $150 a month, turning repetitive survival chores into a real economic debate over wages and opportunity. One person's \"grind\" is another person's paycheck. Smart global side hustle, or race to the bottom? Na",
+  "url": "https://www.youtube.com/watch?v=PQvpHOrK3Ss",
+  "ts": 1798210829,
+  "engagement": 1186,
+  "label": "50,640 views · 14 comments",
+  "pain": [],
+  "score": 5.405
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "삼성·LG·현대차, 'AI·로봇'으로 새해 연다! / YTN",
+  "text": "[앵커] 새해에도 산업계 화두는 AI와 휴머노이드가 될 것으로 보입니다. 더 경쟁력 있는 로봇과 실전 투입을 위한 경쟁도 더 치열해질 전망입니다. 김대근 기자가 보도합니다. [기자] 레인보우로보틱스를 인수하며 본격적으로 로봇 사업을 확장해 온 삼성전자. 올해 초에는 로봇을 통한 생산 현장의 자동화를 목표로 제시했습니다. [노태문 / 삼성전자 DX부문장(지난 1월 CES) : 생산 거점에서의 자동화를 위한 로봇 사업, 로봇의 추진을 최우선으로 먼저 진행을 하고….] 이재용 회장도 취임 4주년을 맞아 로봇 연구개발 현장을 찾으며 힘을 실었는데, 내년 1월 CES에서 자체 개발 휴머노이드를 공개하는 건 물론 AI가 접목된 각종 제품으로 시선을 모을 전망입니다. 엔비디아와 로봇 분야 등의 협력을 공",
+  "url": "https://www.youtube.com/watch?v=O6OdPVz-XAc",
+  "ts": 1798232274,
+  "engagement": 818,
+  "label": "64,029 views · 36 comments",
+  "pain": [],
+  "score": 5.346
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Kishmish Making Machine | Grapes to Raisin Processing Plant | Small Business Ideas in India",
+  "text": "Raisin Making Machine | Grapes to Kishmish Processing Plant | Bubble Washer, Steamer, Dehydrator & Vacuum Packing | Small Business Ideas in India Kishmish (Raisin) Manufacturing ka business ek aisa evergreen aur high-profit food processing business hai, jiski demand har Indian ghar ke kitchen se lekar mithai ki dukaanon, bakeries, dry fruit wholesalers, aur retail markets mein saal ke 12 mahine h",
+  "url": "https://www.youtube.com/watch?v=hvKkfUaFJTE",
+  "ts": 1798190871,
+  "engagement": 1278,
+  "label": "62,708 views · 7 comments",
+  "pain": [],
+  "score": 5.272
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How much does a momo stall actually make? 🥟💰 #business #momos #shorts #youtubeshorts",
+  "text": "₹60 की एक प्लेट, रोज़ 80 प्लेट... तो मोमोज़ वाला महीने का सवा लाख कमाता है? पूरा हिसाब देखिए! 🥟 🥟 एक प्लेट की लागत ₹22, बचत ₹38 💸 किराया, हेल्पर, पानी-बिजली, बर्बादी: ₹1,000 रोज़ 📅 26 दिन: ₹53,040 🌧️ 4 दिन बारिश: करीब ₹47,000 ⏱️ और रोज़ 10 घंटे की मेहनत बिल पर जो दिखता है वो बिक्री है; कमाई सब खर्च के बाद बचती है. 💬 आपके शहर में एक प्लेट मोमोज़ कितने की है? कमेंट में बताइए 👇 A ₹60 plate, 80 pla",
+  "url": "https://www.youtube.com/watch?v=YxNjLU1Q5LU",
+  "ts": 1798192912,
+  "engagement": 1240,
+  "label": "46,967 views · 0 comments",
+  "pain": [],
+  "score": 5.27
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Freelance decision maker",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=21juCSijECM",
+  "ts": 1798233387,
+  "engagement": 664,
+  "label": "8,599 views · 11 comments",
+  "pain": [],
+  "score": 5.212
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Gujarat launches maiden CGD policy, targets LPG-free housing societies",
+  "text": "The policy rests on four pillars—households, transport, trade and industry, and infrastructure—to boost natural gas use across residential, commercial, and industrial sectors",
+  "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-maiden-cgd-policy-targets-lpg-free-housing-societies/article71856926.ece",
+  "ts": 1798213881,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel",
+   "logistics",
+   "real estate & construction"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 9.314
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Viksit Bharat by 2047: Sitharaman outlines five pillars, stresses self-reliance, inclusive growth and skilling",
+  "text": "Union Finance Minister Nirmala Sitharaman outlined five priorities for achieving Viksit Bharat by 2047: inclusive prosperity, self-reliance, stronger financial capacity, continuous skilling and preservation of India’s civilisational values. Speaking at a memorial lecture, she linked the country’s economic foundations to infrastructure and education initiatives during Atal Bihari Vajpayee’s tenure, and called for domestic manufacturing, affordable MSME credit, investment in infrastructure and research, and broader AI training.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/viksit-bharat-by-2047-sitharaman-outlines-five-pillars-stresses-self-reliance-inclusive-growth-and-skilling/articleshow/137045791.cms",
+  "ts": 1798217918,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "real estate & construction",
+   "education",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 7.152
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Indian exporters cautious on US tariff relief for silk, apparel, carpets",
+  "text": "Duty-free access for goods made with US inputs also on the table; product coverage and terms remain unclear",
+  "url": "https://www.thehindubusinessline.com/economy/indian-exporters-cautious-on-us-tariff-relief-for-silk-apparel-carpets/article71856003.ece",
+  "ts": 1798194710,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 6.937
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+  "text": "",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+  "ts": 1798266455,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.4
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "From monsoon shocks to shrinking farm share: How 2026 tested Indian agriculture and what must change in 2027",
+  "text": "The support prices and procurement policies must level the playing field to steer choices towards sustainable crops and activities",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
+  "ts": 1798258187,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "weather",
+  "pain": [],
+  "score": 5.325
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Farmers’ health Capital in MSP: The need for Budget 2027",
+  "text": "Embedding farmers’ health capital into CACP’s A2+FL formula in Budget 2027 will finally align India’s price policy with the biological reality of the farm",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-health-capital-in-msp-the-need-for-budget-2027/article71856789.ece",
+  "ts": 1798257921,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "healthcare & pharma"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.322
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Centre mulls cap on airlines’ bilateral flying rights",
+  "text": "Proposes allocation of international traffic entitlements to new airlines",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/centre-mulls-cap-on-airlines-bilateral-flying-rights/article71856603.ece",
+  "ts": 1798207248,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.853
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Under NAMASTE Scheme, Union Minister of State Shri B. L. Verma Distributes PPE Kits And Ayushman Cards To Safai Mitras In Moradabad, Uttar Pradesh - Press Information Bureau",
+  "text": "Under NAMASTE Scheme, Union Minister of State Shri B. L. Verma Distributes PPE Kits And Ayushman Cards To Safai Mitras In Moradabad, Uttar Pradesh Press Information Bureau",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObUJzb2Rnb0J1b1RnZ3h0WVh2NUJ3YVlvbENnZmNTMTFzeTVwSUVSUWRDTWw4aEZDQXg1alI5NnR1VllRZzF6R3pVd050bnU1NmlpRzB2ejlkNE9sYVlKLWs0U2ZqRUZLTjd5bmxoc1pmZXpNMU9Ud2I2YmpDa2dfVi13?oc=5",
+  "ts": 1798249827,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "healthcare & pharma"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.847
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "HCC bags ₹234-crore contract from IRCON for Sivok-Rangpo railway project",
+  "text": "The 12-month project involves rockfall protection barriers, early warning systems, drainage, erosion control and associated infrastructure development at Melli Yard",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/hcc-bags-234-crore-contract-from-ircon-for-sivok-rangpo-railway-project/article71855852.ece",
+  "ts": 1798184695,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction",
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.644
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Scheme to Promote Manufacturing of Electric Passenger Cars in India (SPMEPCI) - Vajiram & Ravi",
+  "text": "Scheme to Promote Manufacturing of Electric Passenger Cars in India (SPMEPCI) Vajiram & Ravi",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVVRpWDhwbFYxUVZFeURKbWVQRnV5b1ZzT2F2dG5oYUg5ZDg1NjRkS0JKN05SdVB2R2NfbGwzOV96VVF2aDIyY2ZvZTVyOEV4Vk5DUF9iUG5LNUJqNjA2OUprMi1HdVdTUG0xQnNoWHJ3U3VmbkRvLTNvZGJHRFZEMkJwMmtKLXExM0wtYkJYQzZNZGVQdnBoZ1RrRzVUNjNWbUlOQmtvS241eXNJY3dCSw?oc=5",
+  "ts": 1798197569,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.363
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India AI Mission launches Indigenous Varya, a Video Story Generating AI Model Claiming to Offer Quality at Affordable Price - Press Information Bureau",
+  "text": "India AI Mission launches Indigenous Varya, a Video Story Generating AI Model Claiming to Offer Quality at Affordable Price Press Information Bureau",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93RzB5Y3Q0RWtOQjZMd2p2SjVQdGdrMjRaYnBGMVJjRWM4UVcyVl93c205bmpiRE9IXzBESTY0YzZqSFpEd1pmNGQyNVZEY1FGaXNVS2JKT010Y011d0l5UXMtcDhzZ1k1X0pFNjFhSlg?oc=5",
+  "ts": 1798195106,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.341
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Sebi Strengthens Safety Of Gold, Silver ETFs: Vault Managers Mandatory For Gold, Silver ETFs - Outlook Money",
+  "text": "Sebi Strengthens Safety Of Gold, Silver ETFs: Vault Managers Mandatory For Gold, Silver ETFs Outlook Money",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa3dTNGx5QUxWUmw1WTRud1BzNVFZczJESzFadEFOa1lkdmF5d05sOXZ2cXJrNDJGVllaQzBoTm5ESU1leTJZLXExMkQwUzBtWHVSd3AzbXRYWmZSNHJtSXhUTkgtWm1oUGVwSldDX0R5VG5wTmtzd2lsUWNTVmFyem0zdEd5MmNUMzlyQjhlMHBBOUdNU210QXlBVFdNdjNhd2tUOVVGWHpSLU1HWTR6VHFVX1Y1Q3F0NDA0U0RJazZ2MkR4Z1hON9IB1gFBVV95cUxOcmpQaHBKTjdaRnYwc0o1UExPbDZobnd5a05oNlNqYmdobFlOQnYyZWpmME93LVY1MF9CMzNvM25PYlctOGNlbmdDSVRJa29QV2V2OFBRM1JRVU9qcUt2WVlBZE80UVdBdkdXV3VQclJWNG9xOW9fNFJ3SmlwNUFjaEtEbFN3dTExM09OZkktNS12OUk2WlAxVHBrVHFnZWE4NkEwSERlU0xFWW0yd3czNGwyUUx4UTM1bEtZZjd6WjhFaTk1Sll1dnlsQjFKM2g1NVRZN1hn?oc=5",
+  "ts": 1798186248,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.259
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Watch | SEBI tightens IPO rules; what it means for companies, investors - The Federal",
+  "text": "Watch | SEBI tightens IPO rules; what it means for companies, investors The Federal",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSGZCRV9kZm9GdldaLTNGX1hYbjI4TU5fSzgxbWZEMGpzTkRIWU5ReFNKZE1USGVFWnMwcGl2Njc0VWw1bE1vUElyNThxRktCLUpLRTVmbmhVQ1BINlRZdTYwVU16LVZ5LU15a0tCcHlxaFpXemd3U1UwUlBlRWpaZ3piM2Y5S0JGSjBRSVNZY01sazMzWDNqdFFrN1Nvd28?oc=5",
+  "ts": 1798182849,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.227
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+  "text": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on December 15, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1774",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+  "ts": 1798266455,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+  "text": "RBI/DOR/2026-27/345 DOR.GOV.REC.No.289/18.10.014/2026-27 December 22, 2026 Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions, viz. risk management, compliance and internal audit, are contained in various Directions. With a view to strengthening the governance framework and ensuring greater clarity, consistency and harmonisation in the instructions pertaining to these functions, it has been decided to review and consolidate them under these Directions. 3. Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, and all other provisions / laws enabling Reserve Bank of India in this regard, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Directions hereinafter specified. (1) These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026. (2) These Directions shall come into effect on April 1, 2027. (3) These Directions shall modify the Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025 (hereinafter referred to as ‘the said Directions’) in the manner as specified hereinafter. (i) After sub-paragraph (1) of paragraph 4 of the said Directions, the following shall be inserted, namely: - “(1a) ‘Compliance Risk’ means the risk of legal or regulatory sanctions, material financial loss, or loss to reputation a UCB may suffer as a result of its failure to comply with laws, regulations, rules, directions given by Reserve Bank, related self-regulatory organization standards, and codes of conduct applicable to its activities. (1b) ‘Control Functions’ means those functions that have a responsibility independent from business functions to provide objective assessment, reporting and / or assurance. This includes Risk Management Function, Compliance Function, and Internal Audit Function.” (ii) After sub-paragraph (2) of paragraph 4 of the said Directions, the following shall be inserted, namely: - “(2a) ‘Internal Control System’ means a set of rules and controls governing the UCB’s organisational and operational structure, including reporting processes and functions for risk management, compliance, and internal audit.” (iii) After sub-paragraph (3) of paragraph 4 of the said Directions, the following shall be inserted, namely: - “(4) ‘Senior Management’ means the bank’s core management team, excluding Board of Directors, comprising Managing Director / Chief Executive Officer / Whole-time Directors, by whatever name called, and personnel one level below them, including the functional heads.” (iv) The title of Chapter-II, viz., “Constitution of Board and Appointment of Directors” shall be modified as “Constitution of Board and Appointment of Directors / Managing Director / Chief Executive Officer”. (v) After paragraph 8, the following shall be inserted, namely: - “8A. The appointment, reappointment, and termination of appointment of a Managing Director / Chief Executive Officer (MD / CEO) shall, in terms of Section 35B(1)(b) read with Section 56 of the Banking Regulation Act, 1949, require the previous approval of the RBI. However, UCBs having deposits less than ₹100 crore as per preceding year’s audited balance sheet, and Salary Earners’ Co-operative Banks have been exempted from the above requirement, vide Gazette Notification No. DoR.HGG.GOV.668/12.10.000/2020-21 dated March 23, 2021. 8B. Applications in this regard, along with the requisite documents as indicated on the PRAVAAH portal ( https://pravaah.rbi.org.in ), shall be submitted to the RBI through the portal, at least four months before the expiry of tenure of the incumbent MD / CEO.” (vi) In paragraph 16 of the said Directions, for the words, symbols and brackets “Since the primary responsibility of risk management lies with the Board, a UCB with an asset size of ₹5000 crore or above (as on March 31 of the previous year)”, the words, symbols and brackets “A UCB having total assets of ₹5000 crore or above (as per audited balance sheet as on March 31 of the previous financial year)” shall be substituted. (vii) After Chapter V of the said Directions, the following new Chapter shall be added, namely: - “Chapter – V-A Control Functions: Risk Management, Compliance, and Internal Audit A. General 17A. A UCB having total assets of ₹5000 crore or above (as per audited balance sheet as on March 31 of the previous financial year) shall establish Risk Management Function, commensurate with its size, complexity, and risk profile, headed by a Chief Risk Officer (CRO). 17B. Notwithstanding the exemption from the requirement at paragraph 17A, a UCB having total assets below ₹5000 crore is expected to have an appropriate risk management system in place for managing various risks. 17C. A UCB shall establish Compliance and Internal Audit functions, commensurate with its size, complexity and business profile, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively. Provided that establishing an Internal Audit Function shall not be mandatory for a Tier 1 UCB having an effective Concurrent Audit Function. 17D. A UCB shall have policies for each of the three control functions, viz. Risk Management, Compliance, and Internal Audit, clearly articulating the objectives, roles, and responsibilities of each function. These policies shall be approved by the Board and reviewed periodically. 17E. The above control functions shall: (1) have the necessary authority and autonomy to discharge their responsibilities effectively; (2) be independent of the business lines, free from conflicts of interest and business targets and not be involved in revenue generation; (3) not have the remuneration of their heads and staff linked to any business area or financial performance of the bank; (4) have full and unconditional access to any records, file data and physical properties of the bank, including access to management information systems and records and the minutes of all consultative and decision-making bodies, relevant to the discharge of their responsibilities; and (5) not be outsourced, being core activities. However, external experts may be engaged under the oversight of CRO/CCO/HIA for specialised / specific tasks or to support the internal staff as long as it does not dilute the accountability of the internal staff responsible for the control functions. 17F. As part of the overall corporate governance framework, the Board shall be responsible for overseeing the control functions. The Board must set the ‘tone at the top’ and ensure that these functions are adequately resourced and maintain their independence. Further, the Board or the RMCB / ACB, as applicable, shall review the control functions on an ongoing basis to ensure their continued relevance and effectiveness. 17G. Senior management shall ensure effective implementation of internal control system consistent with the bank’s business strategy, risk appetite and policies approved by the Board. They shall respect the independence of the control functions and shall actively communicate and consult with them on the management’s major plans and activities so that they may discharge their responsibilities effectively. Senior management shall take necessary corrective action promptly to address weaknesses in internal control system including breaches in risk limits, non-compliance with the bank’s compliance policy and audit findings and shall keep the Board informed of material matters. B. Appointment of CRO, CCO and HIA 17H. A UCB shall adhere to the following terms for appointment of CRO, CCO and HIA: (1) Appointing Authority and Rank: Subject to paragraphs 17A and 17C, a UCB shall appoint / designate suitably senior employees, not more than two levels below the MD / CEO, as CRO, CCO and HIA, with the approval of the Board. Provided that a Tier 2 UCB may appoint / designate suitably senior officers as CCO and HIA. Provided also that in a Tier 1 UCB, MD / CEO or a senior officer designated by the Audit Committee / Board may perform the role of CCO. Provided further that a Tier 1 UCB not having an effective Concurrent Audit Function may appoint / designate a suitably senior officer as HIA. (2) Knowledge / Experience: CRO, CCO and HIA shall possess adequate domain knowledge and relevant experience in the respective fields, commensurate with the size, complexity, and risk profile of the UCB. (3) Age: The age limits for CRO, CCO and HIA to hold office shall be prescribed by the UCB as a part of its internal policy. (4) Tenure: CRO, CCO and HIA shall ordinarily be appointed / designated for a fixed tenure of not less than three years and shall be eligible for re-appointment. (5) Premature Transfer / Removal: Any transfer or removal of CRO, CCO and HIA prior to the completion of the stipulated tenure shall be subject to the approval of the Board. (6) External Hiring: If considered necessary, suitably experienced and competent external candidates may be hired as CRO, CCO or HIA. However, individuals who are neither on the rolls of the UCB nor have a contractual employer-employee relationship with the UCB shall not be appointed / designated as CRO, CCO or HIA. C. Independence of CRO, CCO, and HIA 17I. CRO, CCO and HIA shall function with independence, objectivity and free from conflict of interest. In addition to paragraph 17E, CRO, CCO and HIA shall: (1) functionally report to the Board or the respective Board Committee and administratively report to MD / CEO; (2) meet the Board or the respective Board Committee at least once in a quarter, without the presence of the Senior Management. Even otherwise, they shall have direct and unrestricted access to the Board or the respective Board Committee to enable them to communicate concerns without management interference; and (3) have their final performance review carried out by the Board or the respective Board Committee. Note: Provisions of this paragraph, other than those related to functional reporting and performance review, shall not apply to a Tier 1 UCB, where MD / CEO performs the role of CCO. D. Risk Management Function 17J. The Risk Management Function shall: (1) be responsible for overseeing that the UCB operates within its risk appetite and risk management policy and for assessing risks and related issues, independent of the business lines; (2) implement a bank-wide risk strategy aligned with the Board-approved risk appetite, including clear risk limits and structured allocation of risk parameters to business units and risk takers; (3) engage with business and IT functions so as to ensure robust information infrastructure to support accurate capital and liquidity assessments and granular risk monitoring at business-unit levels; (4) continuously evaluate risk exposures against defined limits, challenge decisions proposed / taken by the business functions and promptly escalate critical issues to senior management and the Board / RMCB, ensuring timely adjustments to maintain alignment with risk appetite; (5) enhance the capability of business line managers to identify and assess the risks critically rather than relying on the oversight conducted by it; and (6) be separate from the credit sanction process. Any association of CRO or any official of the Risk Management Function (RMF) with the credit sanction process shall only be as an advisor. Where a UCB follows committee approach for sanction of high value proposals and CRO or any other RMF official is required to be a member of such committee, he / she shall not have voting power. The advice of the CRO shall be supported with proper rationale and shall be duly recorded. Further, assumption of any risk / exposure, contrary to the advice of the CRO, without incorporating adequate risk mitigation measures, shall rest with the next higher authority in the UCB’s delegation matrix for credit sanction, except where the sanctioning authority is the Board; all such cases shall be reported to the Board / RMCB. E. Compliance Function 17K. The Compliance Function shall: (1) prepare and maintain a compliance programme that sets out its planned activities, supported by an annual compliance risk assessment placed before the Board or the ACB and monitor and test compliance by inter-alia performing sufficient and representative compliance testing; (2) ensure adherence to statutory and regulatory requirements, standards, and internal policies including those on fair customer treatment and sound market conduct; (3) proactively identify, assess, and manage compliance risks, including those relating to new products and processes; (4) independently report to the Board or the ACB on the effectiveness of compliance policies, controls, and remediation of breaches, to be in state of compliance and for the improvement in compliance culture; (5) vet internal policies and communications to confirm they are consistent with statutes and regulations; and (6) act as a reference point for regulatory interpretation. The CCO shall be the nodal point of contact between the UCB and the RBI. F. Internal Audit Function 17L. The Internal Audit Function shall: (1) provide independent evaluation of the bank’s internal control, risk management and governance systems and processes, including the outsourced activities, so as to provide assurance across the organisation; (2) ordinarily have the tenure of its staff fixed at not less than three years; and (3) audit all significant activities over a defined cycle (ordinarily not exceeding three years), with high-risk areas reviewed more frequently, using Risk-Based Internal Audit (RBIA) approach, focusing on areas of higher risk, materiality, systemic relevance, and supervisory concerns, as given herein. 17M. Risk-Based Internal Audit (1) Objective RBIA is an audit methodology that focuses on identifying, assessing, and prioritising the most significant risks faced by an organisation, and allocating audit resources accordingly. Unlike traditional compliance-oriented audits, RBIA aligns audit activities with the UCB’s risk management framework and strategic objectives. The aim is to provide independent assurance on whether material risks are being managed effectively and in line with the UCB’s risk appetite. (2) Policy for RBIA Under the RBIA framework, the focus moves away from exhaustive transaction testing towards identifying and assessing risks, prioritising audit areas, and deploying resources in line with risk assessment. A UCB is expected to adopt a clear internal policy on RBIA that defines the respective roles of the Risk Management and Internal Audit Functions, sets out a sound methodology for assessing risks and identifying key areas to guide the audit plan, and stipulates the maximum interval within which even low-risk activities must be subject to audit. (3) Scope (i) The primary objective of RBIA is to provide the Board and its committees with reasonable assurance on the adequacy and effectiveness of the institution’s risk management and internal control system. In fulfilling this role, RBIA should assess whether risks are being properly identified, monitored, and reported, and whether significant exceptions or excesses are duly recorded and addressed. While transaction testing continues to have relevance, its extent should be driven by the outcome of risk assessments—high-risk areas may warrant comprehensive testing, whereas low-risk areas can be covered selectively and at longer intervals, supplemented by surprise checks to ensure vigilance. (ii) The scope of RBIA should be comprehensive and proportionate to the size, complexity, and risk profile of a UCB. At a minimum, it should evaluate the adequacy of risk management processes, the robustness of the control environment, the reliability of information and reporting systems, and the UCB’s adherence to internal and regulatory requirements. RBIA should also focus on fraud-prone areas, emerging vulnerabilities, and the effectiveness of remedial actions. Its ambit extends further to system and process audits of critical functions, scrutiny of anti-money laundering and related compliance frameworks, and assessment of risks arising from new or evolving business lines, with appropriate recommendations and follow-up to ensure timely corrective measures. (4) Risk assessment (i) There should be an independent risk assessment process within the internal audit function to identify material risk areas and set audit priorities. The methodology should be proportionate to the size and complexity of a UCB. This assessment shall form the basis of the audit plan, covering risks at the entity, business line, branch, portfolio, and transaction levels. At a minimum, it should identify inherent risks, assess the effectiveness of control mechanisms, and produce a risk exposure matrix [as indicated at sub-paragraph (4)(iii) below] integrating both dimensions to guide focused and dynamic audit coverage. (ii) The methodology for risk assessment should draw on internal and external inputs such as past audit findings, supervisory concerns and auditor reports, business and management changes, industry trends, and performance outcomes of internal control system. Both quantitative and qualitative techniques may be applied, with risks assessed for their level and trend and documented transparently. Reliable MIS and data integrity are essential, and the Internal Audit Function must be kept informed of all material developments, including new products or policy changes. Risk assessments shall be updated periodically to reflect evolving risks, ensuring that audit plans remain current and responsive. (iii) Risk Exposure Matrix (Inherent v/s Control Risks) should focus on the quality of controls vis-à-vis inherent risks (how strong/weak controls mitigate or amplify inherent risks). (a) Inherent business risks represent the intrinsic level of risk associated with a specific activity or area of a UCB, independent of the quality of internal controls. These risks may be grouped into three categories - low, medium, and high - depending on their severity. (b) Control risks arise from inadequate systems, process gaps, or failures in existing control mechanisms. Like inherent risks, they may also be categorised as low, medium, or high. (c) The overall risk rating for any activity must factor in both inherent and control risks. The Risk Matrix illustrates how these two dimensions interact to determine the final risk level, which guides audit prioritisation. (d) Cells in the Risk Exposure Matrix denote: A. High Risk: High inherent risk with low control risk. B. Very High Risk: High inherent risk combined with medium control risk. C. Extremely High Risk: Both inherent and control risks are high. This requires immediate audit attention, maximum resource allocation, and ongoing monitoring by top management. D. Medium Risk: Medium inherent risk with low control risk. E. High Risk: Medium inherent risk with medium control risk. F. Very High Risk: Medium inherent risk with high control risk. G. Low Risk: Both inherent and control risks are low. H. Medium Risk: Low inherent risk with medium control risk. I. High Risk: Low inherent risk with high control risk. (e) Dynamic Risk Trends: In addition to the static assessment, a UCB must analyse whether inherent and control risks are stable, increasing, or decreasing over time. For instance, if a business activity falls in cell B or F and shows a rising risk trend, it should be treated with the same urgency as cell C. (f) Application The Risk Exposure Matrix should be prepared separately for each business activity. This ensures that audit resources are directed to areas of greatest materiality and evolving risk. (5) Audit Plan (i) The audit plan shall cover all material risk areas, with frequency and intensity of coverage determined by the level and trend of risk. Areas classified as high or very high risk must receive proportionately greater audit attention and resources, while medium-risk or low-risk areas may be covered at relatively longer intervals, consistent with regulatory guidance. ii) In prioritising audits, a UCB may use a structured framework that combines the magnitude of risk (potential impact) with its frequency (likelihood of recurrence) (refer Risk Audit Prioritisation Matrix given below). This approach ensures that both severe risks, even if infrequent, and frequently occurring moderate risks receive appropriate focus. High-magnitude and/or high-frequency risks should be subject to more frequent and detailed audits, whereas low-magnitude, low-frequency risks may be covered less often but should not be excluded from the plan. (6) Communication Communication between RBIA staff and management should be open and constructive, enabling sensitive findings to be reported without hesitation. Serious deficiencies merit immediate attention at the appropriate level, and issues with significant risk implications should be escalated by the Internal Audit Function to the Board / ACB, or Senior Management in a timely manner. (7) Performance Evaluation RBIA activities should be periodically reviewed against the approved audit plan, with a focus on the effectiveness of the function in addressing key risks and improving the bank’s risk management and internal control system. (8) Audit Resources A UCB is expected to adapt its RBIA practices in line with evolving best practices and to view them as part of a broader internal control system. In doing so, it may draw upon internationally recognised standards and ensure availability of adequate and competent staff. G. Intimation to the Reserve Bank 17N. Any appointment (including interim appointment and re-appointment), premature exit, or change in the tenure of CRO, CCO and HIA in a Tier 3 or Tier 4 UCB shall be reported to Department of Supervision, RBI at least five working days in advance. Intimation of appointment / interim appointment / re-appointment shall be accompanied with the candidate’s profile and a confirmation from the competent authority stating that the candidate is fit and proper for the position. The appointment / interim appointment / re-appointment may be communicated to the candidate only after the lapse of five working days from the date of receipt of intimation by the Reserve Bank, provided no communication to the contrary is received from the Reserve Bank.” (viii) Chapter VII of the said Directions shall be deleted. (Scenta Joy) Chief General Manager",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+  "ts": 1798266455,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Indian animal agriculture in 2026: Key trends, challenges, and the road ahead for 2027",
+  "text": "Cold chains, processing, farmer-producer organisations, and traceability can reduce losses and widen markets affordably",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-animal-agriculture-in-2026-key-trends-challenges-and-the-road-ahead-for-2027/article71857237.ece",
+  "ts": 1798258777,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.13
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "2026: A review of India’s agricultural achievements, key industry developments, challenges and priorities for 2027",
+  "text": "Agricultural progress should be measured not merely by what is sown or estimated mid-season, but by how much of the country’s yield potential reaches the final harvest and how sustainably farmers earn from their land",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/2026-a-review-of-indias-agricultural-achievements-key-industry-developments-challenges-and-priorities-for-2027/article71856759.ece",
+  "ts": 1798257074,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.114
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Govt policy, push by India's drone makers can't break chokehold of Chinese components",
+  "text": "Despite domestic investments in critical components such as flight controllers, and propulsion systems, adoption remains limited, with Chinese-made alternatives continuing to feature in defence procurement.",
+  "url": "https://www.livemint.com/economy/govt-policy-push-by-indias-drone-makers-cant-break-chokehold-of-chinese-components-11798182272503.html",
+  "ts": 1798244419,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "government tenders"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.997
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Petrol, Diesel Rates Today: Check Whats Happening in Major Cities - Dynamite News",
+  "text": "Petrol, Diesel Rates Today: Check Whats Happening in Major Cities Dynamite News",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QNWxKY2s2VjNzNnBxNUtfU1dtZHhCaGpnelplcmdwSHF0N1NMcVBNQ1JCNGdtYUFHaWNIYnVCR1RxVU9jOTRlQlUxb0lscC00cHhxZlVFTjAwUHFXekp3c2taajk4eHNaX2xvVWRyVTFUZVVrLXVPYkV30gF_QVVfeXFMT0NZZGdLUGg3N2tHeGNjSVdfOHZBQXVzNWR5RGp3YVI3dkhjNGdET04wQU1pTGtGb0gtMEU0YXh0UmExSWRxc1VjSU5IbVVXTEJsTlZZNTRHMzVXYmxDd2U2WlIwdHMwMW1STmpMWXFvSlRYMW41UEhvSGpNMWM2SQ?oc=5",
+  "ts": 1798260583,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.947
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Andhra discom, EESL explore 4 MW battery storage projects to strengthen power network - ET EnergyWorld",
+  "text": "Andhra discom, EESL explore 4 MW battery storage projects to strengthen power network ET EnergyWorld",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYkx0enVNemlRQ2dmMzBteENPbHpwbUNOeG14ekF4TGxacmF2aHZfV0pMekoxVmh4Skg3VkFONFZlem1uaFk2Z25tQlhBbHVWSWN6VHNKdE5IaXc0Q0pVZEdadUxjRndNQ1RSQlBCQXphUzNXNGNXZGhSSlBRbDY1UC1HVks4Q2tYdGpsNngtSHhfSkRPRlMxUmlvRC1LaVdkZGVzSlNTaUhYWVlkcjY3OXZnVV9fUmRaZ0ZhZFVlLXNIaUE1dVhrM2xiWHlRSk9KTzVwMFZvS2REempBa3BIWUZ6Y9IB6AFBVV95cUxQbFJCTmptcXhvMEhjTzRmZmQ3TVRVRXJMdnJCTW9EeERCdy1JMVBZdDlpYlN3R1dWM2o4VTRjYUp3SmJZNnpTX1VZdVI0LVByQlc1bnZSUTVDUHd3QUdWQ3RRRUhJemI1MnRXUU5kSGxyVURFeUtsMmRralVya3Q5WkE5Q2NkNkFycVFEV3l0NnV3R3FMWWdLU1V3eFdpN3U3Q0hxdW5rMnNiRXNJN2tVWHktakFHTzFydWw3aGFWelpWa25NOEVRTm16RHJ4bWRieGFBQUdveDVrcHJwbXJkODdwSDJDZkRQ?oc=5",
+  "ts": 1798260419,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.945
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "India has signed its trade deals. Now it must make them work for its exporters - ThePrint",
+  "text": "India has signed its trade deals. Now it must make them work for its exporters ThePrint",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcnQ5OXJYTXF6N1hyYm5DcE1ZcERyb1VIU2VYQ3RLX193MjFMSmxDU0VZT3FMU2R5dFk5WjRNWk5RMGtsS0ExX0pJU3l6UVl3RnVvaFlnWWFhbFAyODNGU2V2b2ZlcmVVWjhQb256NllRcno2Qkp2X01fS2c2SGFyN2JIb2Z6UTVxTEdsYzd0NUxwaFl5Z3FINmxOTVh2SU00Zk5QVHFSTHVWdXBRQ1p6TTY5SGTSAboBQVVfeXFMUDZWNGtMdUVBNE1qU0ZfOVpsTTZoLU1NOVlWWnU2OHA3T192R3Z0QnZUTXZSWEJ4Z2xSSmZSYmI2Q1JDYVFDX3VXaW1XM2FlVzRYWkxXOEVveGRWMUZCYjlMaEFzMGZKeXFJMG5RVVFyTlk2V0xtOC02TDdGWFhUSDYtOVRLWFVqTnVrblRkWmNnZTN6QndORmRZcmhpblE0eTlwM1h5OHA4TGJoWVU5US1oaWhoQTJuN0pR?oc=5",
+  "ts": 1798260314,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.944
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Dormant demat account rules: SEBI's proposal and its real flaw - Value Research",
+  "text": "Dormant demat account rules: SEBI's proposal and its real flaw Value Research",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaFdjUmxic0Z5ejNrVFVzQmNRZjhvNE9RSEZUaEdrWVhRdWlCVWNaNjY5M2IzN20yMXVDRmVIVk5sX2wyTU5lTTBqS0tXcGNTSnFlazdTZWVkR0VOenFmSlZSNkZYaDBFSGt0RGFmdms4a215S1V4dk1vTkhIRFZPN09iUnduQ3h4dHpGVkpFSGc?oc=5",
+  "ts": 1798259400,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.936
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "India trade pacts may add $6.6 bn in exports by FY31: ICRA - Fibre2Fashion",
+  "text": "India trade pacts may add $6.6 bn in exports by FY31: ICRA Fibre2Fashion",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbHMtTjNXMnU3YTMzTEFxTUsyVGFaM0FSRng3aVZrekxMdjlqTXplMmFUaXpsbHYyZEJ4cExfbGFaM0hCMjFOVjllR3QyWWdXd290dkRudVBFb2NpZnZ3c1J2eDFJV2ZJM2pYU3NxVllTc3lEVHRaaTRKZzI1cS1MalpPUmFweWZPVHNkZG0wOWk3Uk1Lbl9mdTdONEhBNzlrUTRjTjhQYkpqSFJEZFZVZzhGdVl3M1Fmd1NxejZxZU90S01oOEE?oc=5",
+  "ts": 1798257748,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.921
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India's Oil Demand To Rise 410,000 Bpd In 2027: OPEC - BW Businessworld",
+  "text": "India's Oil Demand To Rise 410,000 Bpd In 2027: OPEC BW Businessworld",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXp4MGZXalMxeW01NmxsYjFWbVBlQ18zZzJJbDh4Zm42NkYxbnZhb0l3WVQ1MU1OZ0hkM0xWMWUwOGNQLUlSY1hBNDBCa0dYSkp3bTU3cUZ0dFk2MDN5bWtkTkVITmIzZFFVZW52azh5bjlqTjNOSUhseDBhb2F4SFJlQzJrVFhwbFFRM19HWVJSb2ZhX0ItcE1oVQ?oc=5",
+  "ts": 1798255522,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.9
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Gujarat CM launches 'Gujarat City Gas Distribution Policy, 2026' on Good Governance Day - ET EnergyWorld",
+  "text": "Gujarat CM launches 'Gujarat City Gas Distribution Policy, 2026' on Good Governance Day ET EnergyWorld",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWWN0RlBFbHFSM0Qxb0pzenhfWG1Ub3VlRjBuUktibERXbXVrTm9NZzAwVENKTE9BdU9UWEJCWmxVVEhNN190SjdLcE56NHJhZ2xyYjEtZmtPU1pqSlFsNVF3VWNwb0pMdjhzTHFpWnc2d1l1bEowNFFJSWRZNldUcGgxUjFFSzFzR3YtYmxUN3ZzTUFpaXRzaUZfamtXZ25EQzJjaGRsQXZUR1F1bDl4d295TlZhaTRMeURWUExSUUMyeGxMVUNWVXVBWHNMbWdtRzZnWlVYUXY5emJqUzJnVkYyblg4RnVibXVB0gHwAUFVX3lxTFBVMl9IYjRlREVQZHJyR0R4VmFXQTMxSXJQTTVMRHptQ1FSYVAwN3FhWUdzNzliX0NIWXBORHlVQnU1YWJ6b0gzUkw2czFSVHg5VExQdFZwU0VFQ2NzeU1fQ3VzUy1keXFITWdnbzVsUVFkQ2JMZVRCOGpCbWpxZGFtX2pkd3BkQ25wc3pTZnZkNHNoRFB1STFpTzRsb1JxcU4xV3o0RXVOVno1Tlc5ZDdoYmRjY2pVTi1SMG91NzhBVnlleGQ4cEVBeG1MQklPTDNlOUVCdEhfeXhKclozNlJ2Z1Nfd2JBc1I2cDQ0VTU2eQ?oc=5",
+  "ts": 1798254070,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.887
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Budget 2027: CEA V Anantha Nageswaran calls for reforms based on outcome, simpler digital services",
+  "text": "\"The outcome budget already sets out targets for about 400 central schemes,\" he said, speaking at an event organised by the National Centre for Good Governance (NCGG). \"The next step is to make such measurement something that actually shapes decisions going forward,\" he said, highlighting that to achieve this outcome, the Centre, states and local bodies need to undertake record spending in a common framework. Evaluation is needed by people who didn't design the programme, CEA V Anantha Nageswaran said.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-cea-v-anantha-nageswaran-calls-for-reforms-based-on-outcome-simpler-digital-services/articleshow/137047702.cms",
+  "ts": 1798222358,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.793
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 cr AMCA prototype deal",
+  "text": "The first prototype of AMCA is expected to come out of the factory within 24 months of the contract signing",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15000-cr-amca-prototype-deal/article71856587.ece",
+  "ts": 1798216113,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.735
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "India will become world's 3rd-largest economy by 2028, $5 trillion by 2027: NSA Ajit Doval at Jamia convocation",
+  "text": "NSA Ajit Doval said India could become a $5 trillion economy by 2027 and the world’s third-largest economy by 2028. At Jamia Millia Islamia’s convocation, he urged students to use education not only for careers but also to serve society and the nation.",
+  "url": "https://www.livemint.com/economy/india-will-become-worlds-3rd-largest-economy-by-2028-5-trillion-by-2027-nsa-ajit-doval-at-jamia-convocation-11798214237600.html",
+  "ts": 1798215452,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "education"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.729
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India's MSMEs face ₹29.2 lakh crore credit gap despite growing digital and technological capabilities: SIDBI",
+  "text": "The Annual MSME Report 2025-26 highlights market access, skilled workforce, and timely finance as key enablers for the sector’s next growth phase",
+  "url": "https://www.thehindubusinessline.com/economy/indias-msmes-face-292-lakh-crore-credit-gap-despite-growing-digital-and-technological-capabilities-sidbi/article71856634.ece",
+  "ts": 1798211387,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.691
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Mustard area rises 70% in Rajasthan’s Alwar district as FPOs help create clusters",
+  "text": "The pilot project comes in a year when the price soared to a record high encouraging farmers to expand the coverage",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/mustard-area-rises-70-in-rajasthans-alwar-district-as-fpos-help-create-clusters/article71856770.ece",
+  "ts": 1798209259,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.672
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "TN clears 17 projects worth ₹97,060 crore; Parandur airport shelved: Inside CM Vijay's big push to create 40k jobs",
+  "text": "The state government said the new investments would strengthen Tamil Nadu's industrial ecosystem, attract multinational companies and create employment opportunities, particularly in economically backward districts.",
+  "url": "https://www.livemint.com/economy/tn-cabinet-clears-17-industrial-projects-worth-rs-97-060-cr-aims-to-create-40k-jobs-parandur-airport-expansion-cancell-11798205398086.html",
+  "ts": 1798209246,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "jobs & gig work"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.672
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "India-US trade deal offers Gurugram’s auto, garment units new growth hopes - The Tribune",
+  "text": "India-US trade deal offers Gurugram’s auto, garment units new growth hopes The Tribune",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVm9WNjFKLVhONzR3dk5FV1dCVG8wMkplTGhad2FTTEtDZkw3ckdaWGREdUsxOExST1pEd25odi1ORldlOHBPVDRwNThEQ3FfZmE5c19MQVEtbVNBVkZUV0Q1WXJvanI2aW5lS1VZazc0eVZIcXE5RmZ0clZnREttY2lfNVpsR0I3aGxUZnUzRDJfWUlTQWVWcnppclY4dmJybGZVYUM2b1ZfZXpYWnJ0NVlHWElXU0JPM2RsQjhZbjRCbUhNOE9NRkdiY3hiaU5lYTRNTlh30gHWAUFVX3lxTE9Wb1Y2MUotWE43NHd2TkVXV0JUbzAySmVMaFp3YVNMS0NmTDdyR1pYZER1SzE4TFJPWkR3bmh2LU5GV2U4cE9UNHA1OERDcV9mYTlzX0xBUS1tU0FWRlRXRDVZcm9qcjZpbmVLVVlrNzR5VkhxcTlGZnRyVmdES21jaV81WmxHQjdobFRmdTNEMl9ZSVNBZVZyemlyVjh2YnJsZlVhQzZvVl9lelhacnQ1WUdYSVdTQk8zZGxCOFluNEJtSE04T01GR2JjeGJpTmVhNE1OWHc?oc=5",
+  "ts": 1798229179,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.656
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Jakson Powergen files IPO papers with Sebi via confidential route - ET EnergyWorld",
+  "text": "Jakson Powergen files IPO papers with Sebi via confidential route ET EnergyWorld",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDdvaEd3eWxrbFVjVWo2T1p0NlVTZ01PMW1iZ0htS3NJRVNBQXRLQ09mRmtFZG1SNVRaay1hNWYxV1UxRDE4cFhhZU9zdTM5OVQ1aDkyYmpLUWREWHR1eEh4U1BzZkFlZFk4QWwyREFoZ1NDOEVYTlNocEIwQ3lQaG5mUnlZMFVZTDFBMnNVYTFtUEhOOWxFcnJES3M5MS1NVFlEdjVXQWNBVlBya2xzSlJQUzN3SFZwTEFKekVFMVVJUGFNRm5aWEZB0gHPAUFVX3lxTFBvUlBtRGdyWnlDZXZFZE8wWnVlV0ZuWUZieXh0STUtZ0pZcF9ocDZGc0xNMzE4by1QRUJlbFZaOXdKcm54MEY3WTF2SVZYVHpwc1ExbUFlaU9OYzhxal9IdDJ1dTAzUXZxdk1ua1IxazdRTDcwOTlWX2tBNDBOTVVmeE9TUFVBOTU3SnB2STQ2NkNxZnNaRzBUblhuc0dLRnNUNWYxZzV0MXY5ZkVtTjZpN0JmbW9sWUxpd1RYTUZUUUlkOU54c3N0TUsydVY2Zw?oc=5",
+  "ts": 1798228037,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.646
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "SEBI Settlement Order In The Matter Of Stakeboat Capital Trust II - Legal 500",
+  "text": "SEBI Settlement Order In The Matter Of Stakeboat Capital Trust II Legal 500",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMmV1RVVzQlNTTkJ6SmxfMG5sNkt6dDBKYlVmSWFPZjdTMDJDcHRWOU5vOU5CZGpERUpmX0xZTUxKeUt1V29PdVRQWUcyVkEwdUpPY3dIUnhoZWtXWEM2VDY3ZF96WmpUWjRUQVNKVElZMnU4bkxqZEZZamlPYXZGXzFnR21XbzViQlNzS0pBSERnQ1ItWERQLW5PMlZobTZIalFKZ1hoRzlkWTlRWjJEMmxVenVRcFlSVTNVQnRoNXo4ZWU4YnVIaA?oc=5",
+  "ts": 1798226621,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.632
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "OpenAI’s Altman Pushes For AI Oversight Agency – Brad Gerstner Says ‘Never Been More Cooperation’ Between Tech Giants On Safety - Stocktwits",
+  "text": "OpenAI’s Altman Pushes For AI Oversight Agency – Brad Gerstner Says ‘Never Been More Cooperation’ Between Tech Giants On Safety Stocktwits",
+  "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNTzh2WVItbXkzb0otRjNYMWxpMjNOUkxuV2tlZFNLRkNVUTh0Qzc1cjFMaDNqdmwxSkZmLXAwdDJvQ3NZRHRJYXNxb3NQWnZncXNIblR6aVIwLTBFRldqX0ZfLTYyTVo3NjVqOG8wN2ZoMTBNU2hBVVQ5YXpYQW01S2o1VFo4YU5BWDJXZGtrbFRmUi0tQkZscDgyRzJOTE50bkhTb1E0QTJsREI1Y2JMVUhwQll4cjRvOFQ4ODBnVHdkMjNFdTFKNFlHR2NFZGdlOXVsVk1wRksxbjF6Qk5WR0t4VE5pMUtDcmRRMDQyMGxwUHZsbHBiY01ORE5taDZWNVhsQkFCWFc5UGdPWmcxYURUY1Uycng2SGktb21yMXZWazBMeTVvOTUzSkFTYmM5eDVB?oc=5",
+  "ts": 1798222749,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.597
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Guj rolls out policy to provide ₹6K to households switching from LPG to PNG - Business Standard",
+  "text": "Guj rolls out policy to provide ₹6K to households switching from LPG to PNG Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2kzNzZ3MHJOalJvOTFmdXJEaXd5UW9fQUJnN1RnYVdGbFhXMFBpNXFEUEhwaC10bFdTMjFMQlF2TnFpNV80RklxdjM5SUNEaVQ5d1NjMmF5STN1VU80V1NxdlJmOWc3bzZiM0gwa2JRX2wtQXdmekJfOXBLblRkT2hEWV9RemRSbnRSUlFDY2xwYWtMMXZzblBidlZMN2tBTGlCYnBYR2IyVTc1c045WGJ5dHg5N2ZQVXRVX1lIbGZiNEhVRzg3amMzR1BVZ9IB0wFBVV95cUxQc2NZekhmSjlSdHhHVHZHdXcxU3daQ2kzVHNIZ0ltZmpRVUhsV0NicTJEZDl3eUlaMC1vZjJrSnFSRW9IemZPSUN2cFh0ZFNCcFNmSlRXc0o1SzJ0UDlNZ1ZPbkVoa0ZLTmN2UjRkeE5XQ3NiZ2NObTN6WWlxZnMydHluN1YxQkRVSzREeDN6Yi1mMFJoNlVkSGhON25hZlJJNlVLYWFZUFVfS0EzQTMxSmZLMmNYRkV0VWJubW0teW1WZTVELTdhZ2F1VkdHOExnSEhR?oc=5",
+  "ts": 1798221120,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.581
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Oil Industry seeks removal of windfall tax on fuel exports - The Hindu",
+  "text": "Oil Industry seeks removal of windfall tax on fuel exports The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSlR1c3puYkxnZzZQNk1Zdl9kQlpXREtKVkhEcHUza0tvRFR3eHVLOEpJMDhPaXJyNzc2WjliT3VyVnZGaUxQTHZENERFcWlqdHdsdEFCRFBkeWtpdUFsQXlCb2Vzdm1ncmJobkZmU3BPZzVTOG40UkN1NWdOdDB1VkxqN3pRZlF1UFEzTE96ZDY4WEpPeXFYX3cxc29peERwRjliWmM5SGJtR2RMZldRVG45dElURzhXR1kyN3R30gHEAUFVX3lxTE84UWtaeWstRjJzSEZFeWlLWG9HckhWUE5qdGthdW8wNkdDZ0YzcjFQaHYtNWRMbkI5VzFjU2haMWVUMVZtallXOGZqeFBBT29DQi1sVkE5ZTdMa3lQeDlOVWppWEUxRDJxajctMmdnbGpaNklKVElINm1xcENMM0lKSjcwOUN2ZlZGR1RJREZXNG1EU0JzU1hVdHpteFpaZ0JJc3ppU0dreHBDLWxFTlU2U1M3LXRsNDVJTkc3LTM1MnA3T0Q?oc=5",
+  "ts": 1798219459,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.566
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Quality Infrastructure, Clean Energy and Consumer Safety Take Centre Stage at the National Celebration of World Standards Day 2026 - Press Information Bureau",
+  "text": "Quality Infrastructure, Clean Energy and Consumer Safety Take Centre Stage at the National Celebration of World Standards Day 2026 Press Information Bureau",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56Y08tcHBWTG1fdk8zYmNMUHk4QTRMeHYzMnFleDFzTGNnTGRzTnA5d09WT0FvQ2dEcGlqSXRGS2M3Zndhb0w3Y3BvMWFMMlRmVVp5QzV0WmZxcWdoVnpoeThvYTZEU29TWGxNdUpyV3BBdFNGNDVSelJB?oc=5",
+  "ts": 1798216383,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.538
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Tiruppur exports to US, EU markets may grow 15-20% in three years: TEA President KM Subramanian",
+  "text": "Labour availability is one of the biggest challenges facing the industry",
+  "url": "https://www.thehindubusinessline.com/economy/tiruppur-exports-to-us-eu-markets-may-grow-15-20-in-three-years-tea-president-km-subramanian/article71855709.ece",
+  "ts": 1798193070,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.522
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "U.S. to Maintain Tariff-Free Access for Indian Generic Drugs Under Trade Agreement - INDIA New England News",
+  "text": "U.S. to Maintain Tariff-Free Access for Indian Generic Drugs Under Trade Agreement INDIA New England News",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUhrWGRfbmF4VTVmRzRvX2E3OEpibnhKVkpiOFREX29ZRTY1MTRDYU1vZlpCQ09SN3J1OEVLRUZjbEtuX29EOG1hZUxHSFZWMDFtQ0d4ZVdiTGd4RjZoa0x3R3c4M3hKMTBQMTA3QnJaMU1sby15eDE3b0w1d0F3VTZLakRYa19sN1BJVWFEVHZzSjNkVjFTVHFVVzRnckwxWTdHNUtwTUFYNGlPU2tv?oc=5",
+  "ts": 1798213153,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "healthcare & pharma"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.508
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 191 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798266320,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 99.3505 — -2.08% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1798266320,
+  "engagement": 208,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 8.08
+ },
+ {
+  "source": "weather",
+  "origin": "open-meteo",
+  "title": "Cold alert: Ludhiana (Punjab farms) — 3 of next 14 days (peak 3.5°C min on 30 Dec)",
+  "text": "Forecast window 26 Dec–08 Jan. Who is affected: winter wear, heaters and geysers, cold-related illness, frost risk for crops.",
+  "url": "https://open-meteo.com/en/docs#latitude=30.9&longitude=75.85",
+  "ts": 1798266320,
+  "engagement": 3,
+  "label": "3 alert days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "textiles & apparel",
+   "cooling & appliances",
+   "healthcare & pharma",
+   "agriculture"
+  ],
+  "pain": [],
+  "score": 8
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Patna — PM2.5 daily mean up to 154 µg/m³ (3 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798266320,
+  "engagement": 3,
+  "label": "3 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 8
+ },
+ {
+  "source": "weather",
+  "origin": "open-meteo",
+  "title": "Cold alert: Jaipur — 1 of next 14 days (peak 5.9°C min on 30 Dec)",
+  "text": "Forecast window 26 Dec–08 Jan. Who is affected: winter wear, heaters and geysers, cold-related illness, frost risk for crops.",
+  "url": "https://open-meteo.com/en/docs#latitude=26.91&longitude=75.79",
+  "ts": 1798266320,
+  "engagement": 1,
+  "label": "1 alert days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "textiles & apparel",
+   "cooling & appliances",
+   "healthcare & pharma",
+   "agriculture"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "weather",
+  "origin": "open-meteo",
+  "title": "Heavy Rain alert: Ludhiana (Punjab farms) — 1 of next 14 days (peak 72.2mm rain/day on 26 Dec)",
+  "text": "Forecast window 26 Dec–08 Jan. Who is affected: delivery delays, crop and stock damage, waterproofing and home repair, flood insurance, rain gear.",
+  "url": "https://open-meteo.com/en/docs#latitude=30.9&longitude=75.85",
+  "ts": 1798266320,
+  "engagement": 1,
+  "label": "1 alert days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "logistic*",
+   "agriculture",
+   "insurance",
+   "real estate & construction"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Lucknow — PM2.5 daily mean up to 144 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798266320,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 92.89 — +0.48% in 30 days (rupee weaker)",
+  "text": "exporters, IT services and freelancers paid in dollars gain; imports, electronics, fuel and study/travel abroad get costlier.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1798266320,
+  "engagement": 48,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "neutral",
+  "sectors": [],
+  "pain": [],
+  "score": 1.48
+ }
+]
