@@ -1,0 +1,1390 @@
+[
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+  "text": "There's no shortage of doomerismm about software engineering as a profession and given recent advances in AI, it's easy to imagine the most negative scenario of the job being automated away. However there's also probably a more optimistic probable scenario too. What might that look like?",
+  "url": "https://news.ycombinator.com/item?id=51088098",
+  "ts": 1798468245,
+  "engagement": 372,
+  "label": "68 pts · 152 comments",
+  "pain": [
+   "shortage"
+  ],
+  "score": 10.605
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Hit a Guardrail- File a Chargeback",
+  "text": "I was working on my personal website project last night and hit claude's guardrails for no reason. I filed a chargeback, and cancelled my subscription. I paid for a service and the service was not provided as advertised. I encourage others to do the same if you feel frustrated and willing to switch.",
+  "url": "https://news.ycombinator.com/item?id=51095831",
+  "ts": 1798498388,
+  "engagement": 49,
+  "label": "23 pts · 13 comments",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 8.789
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Erie Insurance Cyberattack",
+  "text": "Erie Insurance, a large national insurance company has undergone a cyberattack. Currently, their website is down and customers have to call in to make payments and wait on hold for over an hour. The most frustrating part is the automated phone bot repeatedly suggesting you paying through their non working website. Their website has been down for about a week. Is this what happens when you prioritize profits over everything?",
+  "url": "https://news.ycombinator.com/item?id=51089923",
+  "ts": 1798475159,
+  "engagement": 16,
+  "label": "12 pts · 2 comments",
+  "pain": [
+   "frustrating"
+  ],
+  "score": 7.45
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+  "text": "Hi HN - I'm Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. We tried stacked PRs which helped some, but still lost a lot of the initial context and reasoning around changes. We also tried spec-driven development with specs posted alongside the PR, codemap tools like CodeRabbit, and AI summaries on all PRs. None were enough to solve the review bottleneck. I think the answer is multi-modal review at different levels of abstraction. Some changes require clicking around a live preview. Others require understanding an architecture diagram and reviewing a few key spec files. Still others require actually going through code walkthroughs and program structure changes. I also think verification (not the formal kind, but the \"show me\" kind), including tests, live previews, and performance profiles, takes a lot of cognitive load off of review and moves the focus from 'does it work' to 'is it designed well'. Chorus Review is an app designed to make it as easy as possible to review agent-written code. Its core feature is the change request, which contextualizes agent-drafted changes with specs, architecture diagrams, design canvases, user journey maps, prototypes, live previews, performance profiles, playwright traces, screenshots, and code walkthroughs. We also support comment overlays on all reference artifacts to make it easy to deliver feedback to both humans and agents. Its free to try and I made a demo environment accessible with a sample change ( https://buildwithchorus.com/app/share/s8GQtLq8yjf4NVywVqX695... ). I'll be here to answer any questions and reply to all feedback. Thanks for taking a look!",
+  "url": "https://news.ycombinator.com/item?id=51098368",
+  "ts": 1798514126,
+  "engagement": 10,
+  "label": "8 pts · 1 comments",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 7.357
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Why Businesses Fail | Common Business Mistakes & Solutions",
+  "text": "Why Businesses Fail | Common Business Mistakes & Solutions Learn how to handle customer complaints and improve your business management system. Repeated customer complaints can damage your business reputation, customer trust, and sales. In this video, learn: - How to Handle Customer Complaints - How to Identify the Root Cause of Business Problems - How to Prevent Repeated Mistakes - How to Main",
+  "url": "https://www.youtube.com/watch?v=jPw92Z75Kv8",
+  "ts": 1798437956,
+  "engagement": 51,
+  "label": "1,545 views · 0 comments",
+  "pain": [
+   "complaints"
+  ],
+  "score": 6.898
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "From Zero Orders to Sold Out: How Quality Builds a Successful Business #Shorts",
+  "text": "What turns a first-time buyer into a loyal customer? In conversation with Kapil Vyas, Bilona House founder Swaroop Maheshwari shares a powerful business lesson about product quality, customer retention and building a brand that earns trust instead of simply chasing sales. Subscribe to @thekvpodcast. Watch the full podcast on YouTube @Thekapilvyas. #BusinessSuccess #Entrepreneurship #CustomerRet",
+  "url": "https://www.youtube.com/watch?v=QT3R21qxK_o",
+  "ts": 1798463768,
+  "engagement": 28,
+  "label": "1,954 views · 0 comments",
+  "pain": [
+   "sold out"
+  ],
+  "score": 6.731
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Rant HN: The company that's coming for your car",
+  "text": "If you live in a community with private, communal parking that has worked without issue and on the basis of simple community rules and the mutual consideration of your neighbors and yourself, no you don't. And Mathieu Boileau is here to solve the problem you didn't have.^1 He's the CEO of ParkingPass.com (formerly National Parking Management, which definitely did not change its name to make it nigh impossible to find information or commentary about it). It's a platform that \"allows\" property managers and HOAs to \"manage\" the registration of resident vehicles and reporting to law enforcement and towing services. (Note, they do not tow or manage physical parking directly. PP is a glorified database.) Here's the website: https://www.parkingpass.com/ Here's the subreddit: https://www.reddit.com/r/parkingpass/ Here's the app \"agents\" will use to patrol your neighborhood: https://apps.apple.com/us/app/parkingpass-patrol-app/id6752872788 https://play.google.com/store/apps/details?id=com.parkingpass.patrol.android&hl=en_US You'll notice that the first two put heavy emphasis on... monetization. Not safety, not resident convenience. In fact, it will probably make the lives of residents who are subject to the \"service\" more difficult: active patrol of state registration issues, problems with the database, and so on will lead to tows that otherwise would not have happened, forcing residents to deal with impoundment fees of hundreds of dollars and the inconvenience of retrieving their vehicle. Visitors will have to register their cars via a virtual visitor's pass, of which each resident has a limited free amount, or else also be subject to towing. Have a visitor, and don't have access to the platform? shrug Guess you have to run it by nanny management. Further, with this scheme, data concerning the property and location of residents and visitors is submitted to an out-of-state third party, where it will be subject to breaches and sale (legally or otherwise). All of this, for the low, low price, that you weren't paying before, of $48 a year - for now; expect Netflix-ization of fees as the company gains more leverage. Don't care for such headaches? Too bad! Management companies are changing community rules and putting requirements to sign up for this third-party service in the leases residents have to sign upon move-in or renewal. If you don't like it, spend upwards of 4 figures to move; hopefully you get your deposit back, and hopefully your new community doesn't contract with the same company. Kudos to Mr. Boileau. He followed the tech grift playbook beautifully. His company identified a necessity: storage for the embodied access to work, goods, services, and transportation that is a car in a car-dependent country. And then, the people least likely to be able to resist his company's appearance as an interloper: renters who are generally required to accept whatever terms their corporate landlords thrust in front of them, or else face lease non-renewal/eviction. It's a 21st century protection scheme that allows him to build his personal wealth by skimming an ounce of flesh from everyone else. Note that kickbacks to property owners from tow companies are illegal under many state laws, but this scheme seems (or at least claims) to circumvent that. ParkingPass.com might be less management, more Law Sidestepping-As-A-Service. This Rant HN is meant as a case study. What it describes is not a new business model - anyone forced buy their professor's overpriced, self-published textbook in college knows the game - but it's coming for you in new areas of your life, with the added bonus of increasing your attack surface for data/surveillance shenanigans. What happens next depends on if people resist this ridiculousness, or if they acquiesce. I don't see the changes going away once they're rolled out. ^1 Here's his LinkedIn: https://www.linkedin.com/in/mathieu-boileau",
+  "url": "https://news.ycombinator.com/item?id=51089830",
+  "ts": 1798474746,
+  "engagement": 6,
+  "label": "4 pts · 1 comments",
+  "pain": [
+   "overpriced"
+  ],
+  "score": 6.521
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: This is Bad... AI has Audio Plugin Companies Panic Mode",
+  "text": "The vibe coding thing is only feasible because so many of the audio algorithms used are all open source or freely available. It was never rocket science for anyone to create a compressor or eq plugin etc. It was pretty easy. I still think some of the more esoteric plugins like Massive or Arturia use techniques that won't be easily replicated. Technically you could get ai to try to reverse engineer the code somehow, but thats just basically stealing proprietary code. So it sort of depends if plugin makers want to innovate sound wise. If they do, I dont think it will be easy to replicate. Maybe the most interesting question is whether we need anymore plugins? Have we reached peak plugin? Is there any sound that hasn't been done yet? Thats an even bigger issue.",
+  "url": "https://www.youtube.com/watch?v=JUK5ZRJ3cFs&lc=UgwWvN3A3KOBfsLuHxd4AaABAg",
+  "ts": 1798481664,
+  "engagement": 6,
+  "label": "3 likes",
+  "pain": [
+   "is there any"
+  ],
+  "score": 6.416
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Don't Carry 2026 Business Problems Into 2027#celebration #exploreinnovation #trevyktechnologies",
+  "text": "Don't carry your 2026 business problems into 2027! A new year brings new business goals, but real business growth starts with changing the way you work. Are you struggling with missed customer enquiries, manual business processes, delayed follow-ups or an outdated website? Trevyk Technologies helps Indian businesses explore smarter ways to operate through: • Professional Website Development •",
+  "url": "https://www.youtube.com/watch?v=I9PU2ecwRBY",
+  "ts": 1798459209,
+  "engagement": 16,
+  "label": "54 views · 10 comments",
+  "pain": [
+   "struggling with"
+  ],
+  "score": 6.318
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "I Built a FREE AI Agent That Finds SaaS Ideas People Are Begging For",
+  "text": "🚀 Meet Monid Free Social API, your shortcut to discovering real market opportunities. Analyze Reddit discussions, YouTube Videos and TikTok Videos, uncover customer pain points, and discover SaaS ideas backed by real conversations. 🔗 Try Monid's Free Social API here: https://monid.ai/lp/free-social-api?fpr=nova-designs&utm_source=youtube&utm_campaign=free-social&utm_content=nova 🔗Validly GitHub",
+  "url": "https://www.youtube.com/watch?v=r7-4VTYfL0o",
+  "ts": 1798519868,
+  "engagement": 6,
+  "label": "124 views · 0 comments",
+  "pain": [
+   "pain point"
+  ],
+  "score": 6.263
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "7 Everyday Problems You Can Turn Into a Business",
+  "text": "What if the problems people complain about every day could become your next business opportunity? 💡 Discover 7 everyday problems people are willing to pay to solve — from saving time and finding reliable help to attracting customers and improving business operations. You don't need a revolutionary invention or huge capital to start. Sometimes, the best business opportunity is simply solving a pr",
+  "url": "https://www.youtube.com/watch?v=wuNwE0yBaCY",
+  "ts": 1798454689,
+  "engagement": 3,
+  "label": "10 views · 0 comments",
+  "pain": [
+   "willing to pay"
+  ],
+  "score": 5.271
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "AI eases financial complaints in Korea but adds to firms' workload - Chosunbiz",
+  "text": "AI eases financial complaints in Korea but adds to firms' workload Chosunbiz",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWHNQLXJMNGFFaDJySzBVVERGakhZOWNpQkxrWDBwb1lVU3lkdUZsdllfVWtDeW1hWHd6S1JsYkI0NFF2Q3J1aEowN2ZuOHBqcEdVOTF0N1F5U3pqaFlQMnRyN0FPZmE1SlBlelB1VzNyRWlidXpzTHQ5Nkk2QjFZR9IBlAFBVV95cUxOeDAxVDNrWEppOENnV21NcjBBLUhFZTMtZ1BJd2ZHbHlSQmk5eWZ6X05sSFFEeGxXUFhkdThmVXJoQ3NZYktDYmFHTU9SZzhGd2dqRnR1RUdkRktvQ1JXOW9McDhqSFFiZlIxamx4SWliQUR4LWpjZzl2RVI0QWpYdVRCaEp2Nk5KcUQ0aThfREdRTDht?oc=5",
+  "ts": 1798522980,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.94
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Petition update · We Need Formal Complaints! - Change.org",
+  "text": "Petition update · We Need Formal Complaints! Change.org",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JNENwSERMZ0NEZDM1UWVUY0NITWRKdUVHVkZUWHdUeVFqMG9oVjRJYjZaaTBRMU12eFFlTkc3UDlCNkNqU0lpZjVOQmtfNFQwVEgxcWVObmFlb0lLUUI1SGV4bDVXYnV3aGZnTXlTU0J1NlhpZHhQZFZlWWU?oc=5",
+  "ts": 1798520741,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.919
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Slow Complaint Resolution Puts Customer Loyalty At Risk, 42% Of Indian Shoppers Frustrated: Report - BW Businessworld",
+  "text": "Slow Complaint Resolution Puts Customer Loyalty At Risk, 42% Of Indian Shoppers Frustrated: Report BW Businessworld",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQlZQbjNwNENJSjNjR3Vnb1hFb0FVMXkzdkhjWHVPWHFsd2Z6b3BiaUVfZmc3S0FNZlYySmg3Y2FLOWExLWFJYmNfMWJsdGFPSTB1X290WEs3Zm9xbWowTEhvXzk2SEZzT0JxMVZCNl9ES2FXVTJzRi00enBpUU9jS21KTHpKR3p4WDB0OFlzWElReEVCN19mRVVCb3lZVmpIdkJhWTZWNkwyTEZXY0gzYjlZVDYyNmhFU0t1bU1hNExRSmY1dXU2RExKbUF4OEtPdHpmUFdR?oc=5",
+  "ts": 1798519851,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 4.911
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "China's answer to HBM shortage—chip that stacks its own memory - digitimes",
+  "text": "China's answer to HBM shortage—chip that stacks its own memory digitimes",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONkFLa0hrVlFsaHNLeXJEaHRXV01OdDRlUHBia2VfMV9PM1FFZkliS0tkQmVaUDhQd0tFeVVWelpxak9mSGpjaWJlZlI3RTNKTHJHYmR0d0NpLTJJbkprLWt2OTJhb1RDM19Mb0hLc1NsZEpYT2tzRmJsNVpOYktpb0NmRjhmZlpWb2RfbVNvdVVOVGpsZ2hCUHBzal9CX1hvYk1vdTF0SQ?oc=5",
+  "ts": 1798510255,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.822
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "TSMC 2nm shortage reportedly forces Nvidia to adjust Feynman GPU design - Crypto Briefing",
+  "text": "TSMC 2nm shortage reportedly forces Nvidia to adjust Feynman GPU design Crypto Briefing",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDVIVHFIQWxhMWpGanhYcXo4OVZnX2xkMU9sWWlIbUh5akpZVTJsekt0b0FIME81ZVI3SUc5WUlwSmh1NFZZZkowRjdwVTdRWjh1T3cxcVJiZTE5YWU5QWozSkR4UHZpRVNJU0F5QzJBUXVKdjVpekk1SEFqM0YxZWJRUU1UQ29ydVRiajE2ZG1mN25CQ1pEWXYtWFdTcGlq?oc=5",
+  "ts": 1798508803,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.808
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Hidden charges, false health claims in focus as Karnataka plans consumer watchdog - The Times of India",
+  "text": "Hidden charges, false health claims in focus as Karnataka plans consumer watchdog The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNGZrNXpPUDR5VG10MUp2R0p2WTJOTHBLcVA0QjlCSXduRFZNbmhGMUcybTZscmlld2VhRU1idzFkd0JTb2VJY2QyOW9RTS1yX1lDcUt6S3gyamEtZ1hwenhyVm9vWHUxMmJyQWpHdWxkVzNkOVhwSFNDY3lSeEhzLWx1c0twVXRMaDFMNzltVnhVZDhTbkQweTBDZk5rV2NSN2FHZGdUMXBadmpoOU5UYVNDTHgxcTlkcEJ2ZGFWcUhSYUZHTVk5YXdhR0hHOFZ3Y2FpemU3SFhKdVI3dFFUaU80NDV6ZkJFbUhjYVVB0gHzAUFVX3lxTE94VkNtS1A0WWdMTG5TYXhWMWx1a1lDdmlfNk15RU56UFQwZHBIemt2blVsSFJXcU5WcllDS2ptdWVPQlAtS2MyNERSSmlNQ3lZaDBNT3BDckJVN0ZDQVFfYW54Q2IwVTdsYmFUdHVKVGRoWEN5aDdIbmtqRFpHZ3VSU2tqLVV3Szgwa2ktcE5KcWpVTXZFNXFWaTJaWjFrZUVSaE1fYlJHUnR2Y3pubEdiV2FvaUtXckM4ck5TcG1FR0NSVjFGcEFqQTQxcUVsX2xWRmVxQ003RTJxejg1eXptbU96ZV94XzByVHBqNVdxbVV6VQ?oc=5",
+  "ts": 1798503720,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "hidden charges"
+  ],
+  "score": 4.761
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "FlyArystan fined 17.3 million tenge after passenger complaints - TengriNews",
+  "text": "FlyArystan fined 17.3 million tenge after passenger complaints TengriNews",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZkl0NWxubDZoZkMzSERqaHAzWUYxN3FHd09fZ0xNZWlSV05hb0F3cnhJV2ZpZVF4d3VIcTJ3NzlNYS1nVTU1ZjdwSXB4MTZ6VF9SaFNGVzV5bElJbTlWOXdKX193cFpPaGYzdENpWk5uUjg2dURPVUJsUHNvTzFoMWhqaUU2emdjMkJXVFZhcUY3NE1WbHpEZg?oc=5",
+  "ts": 1798475081,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.496
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Complaints against digital loan apps this year cross previous two years' total, RBI preparing whitelist: Sitharaman - Goa Chronicle",
+  "text": "Complaints against digital loan apps this year cross previous two years' total, RBI preparing whitelist: Sitharaman Goa Chronicle",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZXoxcUdDd3JReHNnM3FKVm9XN2pmeEI5M2lYeEJYMk1CZVRfWGVsbXFXdzdORVU3cEhudVBlUF9jZ1o1cGtJd2VfQmRfYjBFNjktVnU4b21SOXF1bmo5NExCY3B1SFppekN4TG5MaHRUT2dWRURWbmptUE5Ld1UtM0dmRjBJTlZfQ2xsNUY0aW1tZHRfMU5Nb09OXzhzazlVU1hMUTF3MVo4Qlk1Y0FjQ1dPNmV3QWNNZXZUSXR2ei1DRHNRbWxSUUtJMUg4VEZBMWE0RA?oc=5",
+  "ts": 1798473709,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.483
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "La Laguna OMIC: 760 complaints and 80% success in 2026 - La Voz Canaria",
+  "text": "La Laguna OMIC: 760 complaints and 80% success in 2026 La Voz Canaria",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnp2dmYxUlB3SW9mZXBYaWVwOXp3TEZGRjJod3E5emphT0xPX1JKeUdoRlI4WUFTNlBTY3l3ODBjQ1ppWmZDUHM5VUZSVlVXQ0UwLUtDcmF4SERkc0RYb0dNeDVfOEgzdUF1QmwwWXVfMzNCRzJDMUhfd1EydFpMQ09XcEVjSmdWZkFLclpCTjgxSU01QTlldlRKa3gyQ2ROMUVOY3JoX1NJckVIMjRVekNKdGczWEs0MFVENURtdldSRDhQUW42cEdZUng?oc=5",
+  "ts": 1798469878,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.448
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Govt: Complaints about illegal loan apps have over doubled in four years - FlipItMoney",
+  "text": "Govt: Complaints about illegal loan apps have over doubled in four years FlipItMoney",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaGpBUGNrZ200dW5YMW4tbnpRUHl5cDdzblBjY2NXZUJLaHE0YzVmY1JUalVBaTdEdFF6YlJNVEpiR1ZRU0k1ZEJ5bjBGdFRWTVpMM3czZWlqZFgzcnJBbkhOZmlXODNSbU9VR201NzgtOXV1VEZMTW5TdXlpWU1kQk03QmFMZ3A2ZjNnUUpCTURqa21iSWh2TGQwRmlpS3M?oc=5",
+  "ts": 1798463991,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.393
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "French emergency doctors warn of bed shortages as winter calls surge - London Daily News",
+  "text": "French emergency doctors warn of bed shortages as winter calls surge London Daily News",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGpUVXpVNm4yaDMzS0g1T0FjUlo5MHBuQ3EwaThyTlI3Q2FEMERjMFhhZ2psQ3dSVkgxTWZ6SWR0YlU0YnZjS0Z1VEwtVWxSeURFaHFWMkpYNjZyM3lVSEYtSHhITG1UTjJwZXNORmtBOFVzdGF0ZGpNMDYwNEROYU80dTBTVDd3X0x0bWg0bGpKQ3RrdjlGS3RmVWNDc1E?oc=5",
+  "ts": 1798460678,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.363
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Vertex Group: Indian Consumers Frustrated By Service Delays - Rediff.com",
+  "text": "Vertex Group: Indian Consumers Frustrated By Service Delays Rediff.com",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUJIVzRwOC1fSFl6RjcwbDU5VWpaSzlZT1c2UUQ1aV9zWURBSzUxS1hGRFJ2NnphOC1Dd0g0WmQzbkJ2UXRxX3ZvS3FPa0RSWHVINTJ0dDlkQWw5SG9VenlOUEdfMHYydUVXVEFOMGlPTThIQUtFQ0xhQkVWNzF1VF9ncUJzdFlIODBjUkJVaVpIdDVjcFY1ODJISXJYT2t5R0FSZFlHOXRLbVJsN0tv0gGyAUFVX3lxTFBFQ1E3bjNURlA2X2gydXJ4V1JNWU9rcER2S1Z5TUdraHJKMlBQWUgzS2tSWlVwSjhvYlNJWWNTYVNLcm5pZUhOQ3hRanE3TWFTV2FKZFdzNEN1NXNRdk1qLVVKSmtxMWE1YkZGV1hwc0xDSC1BLUFKd2ZHblVvTER3cG1XLThTX2hzQVRESHZneTVlRFNVZG5wTE5JaER3elJaR0xickhJbnpvOXVDUklnY3c?oc=5",
+  "ts": 1798450814,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "frustrated"
+  ],
+  "score": 4.271
+ },
+ {
+  "source": "rss",
+  "origin": "Inc42",
+  "title": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+  "text": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year with the RBI Sachet portal receiving 8,936 complaints…",
+  "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+  "ts": 1798449239,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.257
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Revolut and Monzo Account for 26 Percent of UK Fraud Complaints - cwibc.co.id",
+  "text": "Revolut and Monzo Account for 26 Percent of UK Fraud Complaints cwibc.co.id",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VR2RzZV80aXEtSUZ2dWYxeE1PeWk1b1B3ZVZHT2gtR0x0dV9pWkhmZ2QxSDhUVy05ZVV6N1M5THotZFA0bmZMS1JrMGNnVEt6NElLS1lEV3VaV1lMSzROeXZzQUNCWE0?oc=5",
+  "ts": 1798444322,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.211
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "RBI's SACHET portal gets 8,936 complaints against digital lending apps: FM - Business Standard",
+  "text": "RBI's SACHET portal gets 8,936 complaints against digital lending apps: FM Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOFU0SFQ5dlhlVkhZV3F4cXpNNWJzYW5fVFc3U0NIZFFVdFU2LVpBYm13d19URXFtWEFxcmNUNHFkcFVEODB4ZlhUVGRtTTdabWtxXzBLb3ViRnRueTlBUHJBOXNKeTljQkN2STRjb201Qk8tcnpjd25CZ1g3X1htVDVUNmhnV21Ta3lHMVUtbjNZeUdsRnRicUk5eGlYemlIQVdUZTN5a1NMNmRfQW9GZmVYWUVnTHFOczczMkpEblFOaDBEaGZJQU1mTHlXQkN2VGVGSmw1SdIB3AFBVV95cUxQT2ZfeXgxWWZud3F5VV9aSnJUWmlISHdYazZGU2NUSHdKekwxcTlJdjBURlFIeGNieGwySXZtT2tlSF9qRW9ReklvZEIyclZGU2pYcnFCakFKbW5QUnlSMWZwa3pOTHBRNHRrSGMydkFsQmcwMXZtWE5iSFVPb3lMcHZqcWZ2YjYwU2E2MUtvNGtPYnM3WC1MTEZuMGhSZ1hIYl9qVXZjMVliaG1ZdlItT3htbkstVjY1NW92cEhLRUVRR2R2NEhTdE9yTDRieC1BZE5QMzFSUExrNTJn?oc=5",
+  "ts": 1798443633,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.205
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "US launches airstrikes on Cuba",
+  "text": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr...",
+  "url": "https://news.ycombinator.com/item?id=51083354",
+  "ts": 1798443571,
+  "engagement": 5308,
+  "label": "1012 pts · 2148 comments",
+  "pain": [],
+  "score": 9.144
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "I'm Exhausted",
+  "text": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what. It's not just software. Life is changing too. We now talk to AI about everything and ask it for advice. If the baby runs a fever at night, we ask it what to do. We consult it for recipes. We tell it about the problems we have with our friends and get its opinion. But all of this is very tiring, because it isn't natural. I'll have a post on 2026 next week. I don't want to talk about AI and 2026 here, but if I can give a mini spoiler: it completely threw me off. As if the loneliness of remote work wasn't enough, now AI has been added to the mix. We used to ask a coworker, and maybe spend hours looking at the problem together, trying to understand it, racking our brains. Now it's done in seconds. That's perfect, but it isn't natural. It ends relationships. At least I think so. On top of all this, because of the dopamine we release in this speed, we've started working more. And not just me. I see it, I read it, everyone is worn out and bent out of shape. The industry wants this, what can we do. Everyone is shipping apps. Everyone is building something. In this environment, I can't close the computer, take a novel and a coffee, and just sit down. Even while watching a movie, I have app ideas in my head. Even while reading a book, I think maybe I should build a competitor to Goodreads. While eating, a diet app idea; while working out, a fitness app idea. Ugh! I'm very tired. Maybe this chaos and speed make me look productive from the outside. I have projects, ideas, products, but I'm tired. And the absurd part is that this isn't a well-earned kind of tiredness. You know, the kind where you feel satisfied and the fatigue feels sweet? It's not like that. It's plain exhaustion. Really strange. All I can say is that I'm tired. I pointed to AI as the cause, but I don't think it is. The cause is people. Our hunger, and the way we accept everything right away and rush at it as a herd. No creature other than humans is in a hurry. They have no concern other than living. We have plenty of concerns. While AI tries to soothe our troubles, it keeps producing new ones. In short, I'm very tired. How are you?",
+  "url": "https://news.ycombinator.com/item?id=51083345",
+  "ts": 1798443527,
+  "engagement": 3742,
+  "label": "2038 pts · 852 comments",
+  "pain": [],
+  "score": 8.78
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Time to DeClaude",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51093837",
+  "ts": 1798490167,
+  "engagement": 2288,
+  "label": "1586 pts · 351 comments",
+  "pain": [],
+  "score": 8.699
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Check if Claude Desktop's hidden device check ran on your computer",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51093851",
+  "ts": 1798490216,
+  "engagement": 1515,
+  "label": "899 pts · 308 comments",
+  "pain": [],
+  "score": 8.27
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Linux man-pages are no longer maintained due to lack of funding",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51093501",
+  "ts": 1798488985,
+  "engagement": 1459,
+  "label": "749 pts · 355 comments",
+  "pain": [],
+  "score": 8.219
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Removing a fraud prevention test from Claude",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51097445",
+  "ts": 1798507133,
+  "engagement": 991,
+  "label": "419 pts · 286 comments",
+  "pain": [],
+  "score": 7.984
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The Mind of a DeepSeek Engineer",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51093131",
+  "ts": 1798487519,
+  "engagement": 1005,
+  "label": "497 pts · 254 comments",
+  "pain": [],
+  "score": 7.817
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Pani Puri Business Idea",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=zzD8QpZBPao",
+  "ts": 1798506505,
+  "engagement": 23717,
+  "label": "309,787 views · 319 comments",
+  "pain": [],
+  "score": 7.787
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Claymation with Three.js",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51090336",
+  "ts": 1798476769,
+  "engagement": 1056,
+  "label": "786 pts · 135 comments",
+  "pain": [],
+  "score": 7.769
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Major breach of Ansible's official registry",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51090466",
+  "ts": 1798477254,
+  "engagement": 812,
+  "label": "536 pts · 138 comments",
+  "pain": [],
+  "score": 7.5
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Tell HN: I am still not convinced",
+  "text": "I still don't think AI code output is that great. I don't think that humans can reason about all the code LLMs output. And I don't think that not knowing your codebase in any strong capacity is a sustainable solution for any business. I think we are still at a point where a lot of businesses have a core of engineers that have been around before AI got better (I think the middle of this past year) who have the mental models to keep things going. I also think there are many angry and insecure men out there who seem really get off on thinking AI will take away software engineering jobs. I still think the process matters, and this thinking we have now is the result of a decades long VC marketing campaign that made us believe the next Facebook is simply an idea away. Queue the oft linked \"No Silver Bullet\" essay. My prediction is that development will go back to a cursor-esque balance where people can reason about things but have easy IDE access to spot bugs, typos, and ideate. But I think the firms, if any, that have kept a balance approach will win out. I think that some things will go back to on-prem. I think if it comes out that these AI labs are training on private IP people will protect it. I think the smaller models have gotten good enough. I think that AI mental load will be a real thing, where catching a whiff of an AI generated ouput or text will cause the reader to turn away immediately. I have always felt that if AI were actually that great, the people who would be most afraid would be big tech. Microsoft, Amazon, Google, etc. They don't seem too worried. I also don't think I have used anything new that was made by AI? I use the LLM's themselves all the time - but I really cannot think of anything new I use that was made by AI. Some positives: I think Replit and Loveable make sense though. Other than wordpress and substack there was no real solution to get a blog up quickly or any site. Even just a landing page. I think that integrations are no longer a thorn in everyone's side. I think parsing through endless documentation on sites that didnt implement even intermediate search functionality was a huge chore. I am glad to not have to do that as much, or at least be way more easily pointed to the page I need to get to. Just my thoughts - I think tooling for more human driven development will be hot in the coming years.",
+  "url": "https://news.ycombinator.com/item?id=51092820",
+  "ts": 1798486124,
+  "engagement": 743,
+  "label": "277 pts · 233 comments",
+  "pain": [],
+  "score": 7.49
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Every \"rogue AI\" incident was prompted to go rogue",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51098769",
+  "ts": 1798517601,
+  "engagement": 527,
+  "label": "255 pts · 136 comments",
+  "pain": [],
+  "score": 7.424
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "What will enter the public domain in 2027?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51092981",
+  "ts": 1798486772,
+  "engagement": 658,
+  "label": "416 pts · 121 comments",
+  "pain": [],
+  "score": 7.37
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "When businesses use AI for posters and flyers",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=HW_BmsnM8e0",
+  "ts": 1798474521,
+  "engagement": 17382,
+  "label": "266,113 views · 225 comments",
+  "pain": [],
+  "score": 7.275
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "QBasically",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51089265",
+  "ts": 1798472459,
+  "engagement": 451,
+  "label": "253 pts · 99 comments",
+  "pain": [],
+  "score": 6.844
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Mosquito biting preferences at a large music festival",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51092939",
+  "ts": 1798486616,
+  "engagement": 368,
+  "label": "174 pts · 97 comments",
+  "pain": [],
+  "score": 6.764
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Humane",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51097400",
+  "ts": 1798506830,
+  "engagement": 307,
+  "label": "169 pts · 69 comments",
+  "pain": [],
+  "score": 6.763
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "OpenRouter for Uncensored Models",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51097527",
+  "ts": 1798507804,
+  "engagement": 294,
+  "label": "152 pts · 71 comments",
+  "pain": [],
+  "score": 6.727
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The recovery of the Morris Worm's original source code, after 38 years",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51095312",
+  "ts": 1798496002,
+  "engagement": 269,
+  "label": "191 pts · 39 comments",
+  "pain": [],
+  "score": 6.525
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Vanilla Farming in India: The ₹30 Lakh Crop Nobody Grows 🌱 | Business Ideas 2026",
+  "text": "Vanilla is one of the most expensive spices in the world, second only to saffron. And it's used everywhere: ice cream, chocolate, perfume and cosmetics. 🍦 Yet very few farmers in India grow it. Here's the part most people miss: the biggest margin isn't in selling raw beans. It's in what you make from them. Vanilla extract, vanilla sugar and baking kits for home bakers, sold straight to customers",
+  "url": "https://www.youtube.com/watch?v=v4t6URQ7OUk",
+  "ts": 1798449379,
+  "engagement": 5549,
+  "label": "89,841 views · 13 comments",
+  "pain": [],
+  "score": 6.249
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Comment 'LINK' and I will send you the business starter kit. A simple product can solve a serious pr",
+  "text": "Comment 'LINK' and I will send you the business starter kit. A simple product can solve a serious problem and create a recurring business opportunity. These cup covers give bars, clubs and event organisers a practical way to add another layer of protection against drink spiking. And because they're single-use, venues need to keep restocking them. The opportunity isn't just in selling the sticke",
+  "url": "https://www.youtube.com/watch?v=CvHYE4_KVkk",
+  "ts": 1798457733,
+  "engagement": 4648,
+  "label": "166,993 views · 354 comments",
+  "pain": [],
+  "score": 6.203
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "₹2,37,000 Mahine Ki Sale? 😳 | Unique Coffee Business Idea ☕ #Shorts",
+  "text": "What if you could sell moods with coffee? ☕🤎 Meet SIPMOOD — a creative coffee business concept featuring mood-based coffee, unique packaging, personalised messages and QR codes that unlock music playlists. ₹79 × 100 Cups × 30 Days = ₹2,37,000 Monthly Sales! ━━━━━━━━━━━━━━━━━━ 📥 FREE COFFEE BUSINESS GUIDE • Complete Stall Setup Ideas • Estimated Investment & Expenses • Menu & Pricing Strategy",
+  "url": "https://www.youtube.com/watch?v=PizIM2P5nFQ",
+  "ts": 1798446501,
+  "engagement": 5344,
+  "label": "123,250 views · 155 comments",
+  "pain": [],
+  "score": 6.196
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "AI Is Making Everything Sound the Same",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51099528",
+  "ts": 1798523267,
+  "engagement": 150,
+  "label": "80 pts · 35 comments",
+  "pain": [],
+  "score": 6.172
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The Only 17 Proven Ways To Make Money With AI in 2027",
+  "text": "If you're still wondering which business model to start with, watch this next where I break down the laziest way to make money online: https://www.youtube.com/watch?v=6KB9h-FcD8Q&list=PLVJqjXe7R02DH-10GwFkNzTFIpQqfDl3Q",
+  "url": "https://www.youtube.com/watch?v=_6zbGuaUApQ",
+  "ts": 1798481462,
+  "engagement": 3238,
+  "label": "79,053 views · 262 comments",
+  "pain": [],
+  "score": 6.172
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "why femboys should buy from us :3 #femboy #fashion #clothing #lgbtq #thighhighs",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=dbrOJSKJnd8",
+  "ts": 1798499998,
+  "engagement": 2460,
+  "label": "17,812 views · 49 comments",
+  "pain": [],
+  "score": 6.153
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Biyyam Thokkatho ₹7.5 Lakh Business! Rice Husk Plates 😱",
+  "text": "Biyyam thokkatho eco plates business! 🌱 In this Telugu Short, discover a rice husk business idea — turning rice husk waste into eco-friendly plates. This small business Telugu idea explores eco plates, biodegradable plates, and a sustainable business opportunity in India. Keywords: rice husk business, eco plates, small business Telugu, rice husk plates, biodegradable plates business, eco friendl",
+  "url": "https://www.youtube.com/watch?v=Oi9AliahNQg",
+  "ts": 1798439746,
+  "engagement": 5294,
+  "label": "131,214 views · 148 comments",
+  "pain": [],
+  "score": 6.127
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Old cRPGs on a Cheap Plastic Handheld",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51093092",
+  "ts": 1798487323,
+  "engagement": 197,
+  "label": "121 pts · 38 comments",
+  "pain": [],
+  "score": 6.121
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Springer Nature websites offline for days after cyberattack",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51097345",
+  "ts": 1798506350,
+  "engagement": 165,
+  "label": "81 pts · 42 comments",
+  "pain": [],
+  "score": 6.114
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "5 Business Ideas: ఏ Shop ఎక్కడ పెట్టాలి? 😱 Location Strategy",
+  "text": "Ee shop ekkada open cheyali? Ee video lo 5 location examples dwaara customers unna chota business pettadam, demand and supply concept enduku important o 3D lo chusthaam. Gym bayata Wholesale Eggs shop, car wash center bayata barber shop, mall bayata car wash center, kids hospital bayata toys shop, colleges bayata luxury and private cafe: akkada students koorchoni gantala tharabadi maatlaadukunela",
+  "url": "https://www.youtube.com/watch?v=9yOrZ_RpjSQ",
+  "ts": 1798428190,
+  "engagement": 4203,
+  "label": "121,005 views · 177 comments",
+  "pain": [],
+  "score": 5.86
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "New Business idea💡 #cat #viral #funny #asthetic #trend #fypシ #relatable #ytshorts",
+  "text": "audio by:TypingTales-18 #fypシ゚viral #friends #catmemes",
+  "url": "https://www.youtube.com/watch?v=JW_FtACUtpg",
+  "ts": 1798434866,
+  "engagement": 3168,
+  "label": "108,815 views · 46 comments",
+  "pain": [],
+  "score": 5.725
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Kabad se... lakhon ka business!",
+  "text": "Ek aisa business jahan log kabad samajhkar purane mobile phones bech dete hain, wahi phones kisi ke liye lakhon ki kamai ka source ban rahe hain! Is business model mein old keypad phones, second hand smartphones aur damaged mobiles ko kabadi se low price par kharida jata hai, phir repair aur refurbish karke affordable price par sell kiya jata hai. Ye story hai Mobile Refurbishing Business, Used",
+  "url": "https://www.youtube.com/watch?v=X_zh5CqOt1Y",
+  "ts": 1798458302,
+  "engagement": 1841,
+  "label": "56,003 views · 5 comments",
+  "pain": [],
+  "score": 5.565
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Earn $15–$200/Hr Training AI! (Zero Tech Skills Needed) 💸 #Shorts #MakeMoneyOnline #SideHustle",
+  "text": "Want to earn in US Dollars just by training AI—without needing any coding or technical background? Save this video right now and explore these 4 platforms where companies pay you to work on live AI training, data validation, and generative AI projects from home. Here are the 4 websites to start exploring: 1. Mindrift (mindrift.ai): Work on live AI training projects with base pay starting around",
+  "url": "https://www.youtube.com/watch?v=ndFq8LVx0tY",
+  "ts": 1798461001,
+  "engagement": 1610,
+  "label": "21,863 views · 7 comments",
+  "pain": [],
+  "score": 5.497
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "₹80,00,00,000",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=TUcPz6rN7Xs",
+  "ts": 1798466779,
+  "engagement": 1289,
+  "label": "40,797 views · 1 comments",
+  "pain": [],
+  "score": 5.396
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "amazing tool for the housework and business work #trending #work#business#ideas# #beautful #wood",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=fPDhOeSlpRY",
+  "ts": 1798466298,
+  "engagement": 1098,
+  "label": "65,619 views · 0 comments",
+  "pain": [],
+  "score": 5.28
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "₹50,000 की मशीन से शुरू किया ऐसा बिजनेस, जानिए पूरा खेल! #shorts",
+  "text": "₹50,000 की मशीन से शुरू किया ऐसा बिजनेस, जानिए पूरा खेल! #BusinessIdeas #OnionPowder #SmallBusiness #BusinessIdea #FoodProcessing #StartupIndia #ManufacturingBusiness #HindiShorts #KadirKhan01 #Shorts onion powder business, onion powder making business, onion dehydration business, प्याज का बिजनेस, प्याज से पाउडर कैसे बनाएं, 10 रुपये का प्याज 250 रुपये में, small business ideas in hindi, low",
+  "url": "https://www.youtube.com/watch?v=5e8r2oppmXw",
+  "ts": 1798461420,
+  "engagement": 1058,
+  "label": "105,803 views · 0 comments",
+  "pain": [],
+  "score": 5.209
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Copy these YouTube Ai Channel Ideas and go Viral in 30 Days",
+  "text": "The Complete Blueprint to Build a Faceless YouTube Channel and Start Making Money Using AI CHOOSE YOUR PLAN 🥳🚀 PLAN - 1 COMPETE YOUTUBE BUNDLE Enroll Here 👇🔽 https://beinglimitlessacademy.graphy.com/courses/Youtube-Ai-Automation--6adf4a967fbcc9e27eb0ee53 PLAN - 2 🌟 COMPLETE CREATOR BUSINESS MASTERY Enroll Here 👇🔽 https://beinglimitlessacademy.graphy.com/courses/Youtube-Fastlane-Blueprin",
+  "url": "https://www.youtube.com/watch?v=W6lcn6lZFq8",
+  "ts": 1798462237,
+  "engagement": 823,
+  "label": "16,984 views · 73 comments",
+  "pain": [],
+  "score": 5.043
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "This Free AI Tool Can Run a Restaurant",
+  "text": "Restaurants are paying monthly for automation that you can now build using open-source AI. Meet an AI-powered restaurant monitoring system that turns existing CCTV cameras into a smart management tool. Here's what it can do: - Green Table: Table is empty and available. - Red Table: Customer is seated and a timer starts. - No Service: If nobody attends the customer for 5 minutes, an alert is trig",
+  "url": "https://www.youtube.com/watch?v=7Eu8cmnUhw4",
+  "ts": 1798461033,
+  "engagement": 825,
+  "label": "12,403 views · 91 comments",
+  "pain": [],
+  "score": 5.033
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Sirf Smartphone Se AI Digital Product Business Kaise Start Karein? 🚀 #ai #digitalproducts #ytshorts",
+  "text": "2027 start hone se pehle ek aisa AI Business Model samajh lo, jise aap apne smartphone ki help se explore kar sakte ho! 🤯🚀 Aaj AI tools ki help se digital products create karna, online present karna aur unhe sell karne ka business model samajhna pehle se accessible ho gaya hai. Is video mein maine AI Digital Product Business ke baare mein bataya hai, jise beginners bhi step-by-step seekhna start",
+  "url": "https://www.youtube.com/watch?v=5h3l_GhFg50",
+  "ts": 1798430352,
+  "engagement": 1167,
+  "label": "7,273 views · 669 comments",
+  "pain": [],
+  "score": 4.99
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "3 Tiny Mobile Businesses With Huge Money Potential #shorts #sidehustle",
+  "text": "3 Tiny Mobile Businesses With Huge Money Potential #shorts #sidehustle #businessideas #entrepreneur #diy #youtubeshorts",
+  "url": "https://www.youtube.com/watch?v=_L90FTzjhzM",
+  "ts": 1798470031,
+  "engagement": 678,
+  "label": "13,498 views · 2 comments",
+  "pain": [],
+  "score": 4.98
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Super Water: भविष्य वाला business 🚀 #business #shorts",
+  "text": "2027 के लिए नए वाटर फिल्टर सिस्टम के बारे में जानें। आरओ वाटर का बेहतरीन विकल्प अपनाकर अपने पानी को शुद्ध और क्षारीय बनाएं। इस वीडियो में हम पानी को साफ करने और उसे स्वास्थ्यवर्धक बनाने की नई तकनीक दिखा रहे हैं। यदि आप अपने घर के लिए पानी के बेहतर समाधान की तलाश में हैं, तो यह जानकारी आपके लिए उपयोगी है। इसमें हमने विशेष वाटर फिल्टर और बोतलों का प्रदर्शन किया है जो पानी को क्षारीय बनाने में मदद क",
+  "url": "https://www.youtube.com/watch?v=AaLrfT3UYdU",
+  "ts": 1798427697,
+  "engagement": 1142,
+  "label": "48,867 views · 9 comments",
+  "pain": [],
+  "score": 4.95
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "India's industrial output growth slows in November as manufacturing, mining lose steam",
+  "text": "Industrial production growth fell to 2.8% from a revised 14.2% in October, as core sector growth slowed to 4.5%, weighed down by contractions in fertilizers, cement and energy output.",
+  "url": "https://www.livemint.com/economy/indias-industrial-output-growth-slows-to-2-8-in-november-11798438781181.html",
+  "ts": 1798456055,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "manufacturing",
+   "real estate & construction"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 9.12
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook",
+  "text": "As inflation risks stay elevated and growth-inflation dynamics shift, the RBI’s MPC has kept its calibrated tightening stance, lifting the repo rate by 75 bps in total since October 2026",
+  "url": "https://www.thehindubusinessline.com/economy/inflation-outlook-food-prices-weak-winter-sowing-and-west-asia-risks-cloud-2027-outlook/article71867504.ece",
+  "ts": 1798522568,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages",
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.536
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Gujarat unveils new tourism policy; rolls out sops for concerts, gaming & creative industries",
+  "text": "The new policy offers capital subsidies to smaller entrepreneurs, incentives for large events and customised packages for high-investment projects",
+  "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-unveils-new-tourism-policy-rolls-out-sops-for-concerts-gaming-creative-industries/article71864532.ece",
+  "ts": 1798449534,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "gaming & media",
+   "travel & hospitality"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.859
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Budget 2027: The Gen Z makeover India’s old economy has been waiting for",
+  "text": "Budget 2027-28 must accelerate AI adoption across India's traditional businesses to unlock the next wave of productivity and growth. From MSME factories and agriculture to healthcare, logistics and financial services, targeted technology credits, shared AI centres, workforce training and startup procurement can help businesses move beyond experimentation. The goal is to improve efficiency, reduce costs and raise output per worker.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-the-gen-z-makeover-indias-old-economy-has-been-waiting-for/articleshow/137103838.cms",
+  "ts": 1798448565,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "logistics",
+   "healthcare & pharma",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 6.851
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Exports withstand global trade turbulence in 2026; focus shifts to FTA gains, diversification in 2027",
+  "text": "The US-Israel military strikes on Iran on February 28 further compounded the challenges, disrupting shipping routes and adding to costs for domestic exporters",
+  "url": "https://www.thehindubusinessline.com/economy/exports-withstand-global-trade-turbulence-in-2026-focus-shifts-to-fta-gains-diversification-in-2027/article71867614.ece",
+  "ts": 1798526815,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.375
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Stock market tax revenue rises 8.4 times in 9 years, trade body seeks investor relief in Budget 2027",
+  "text": "CTI urges cut in LTCG tax to 10% and STCG to 15% in Union Budget 2027; seeks higher exemption limit of ₹2 lakh and relief on STT",
+  "url": "https://www.thehindubusinessline.com/markets/stock-market-tax-revenue-rises-84-times-in-9-years-trade-body-seeks-investor-relief-in-budget-2027/article71867445.ece",
+  "ts": 1798522328,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.334
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India boosts duty-free sugar imports after global prices slump",
+  "text": "Imports could climb as high as 3 million tonnes in the 2026-27 season, which runs from October to September, after the government earlier this month extended its duty-free program through July in a bid to tame local prices",
+  "url": "https://www.thehindubusinessline.com/economy/india-boosts-duty-free-sugar-imports-after-global-prices-slump/article71867430.ece",
+  "ts": 1798521921,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.33
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s rabi sowing tops 90% of normal area, even as wheat acreage trails by 10%",
+  "text": "Oilseeds emerge as the standout performer of the week, while the deficit in nutri-cereals narrows and paddy acreage lags",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rabi-sowing-tops-90-of-normal-area-even-as-wheat-acreage-trails-by-10/article71865043.ece",
+  "ts": 1798475694,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.902
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Centre approves semicon SEZ proposed by Lam Research subsidiary in Karnataka",
+  "text": "The project has a proposed investment of ₹5,848.31 crore and is expected to generate exports of ₹8,161.19 crore over five years",
+  "url": "https://www.thehindubusinessline.com/economy/centre-approves-semicon-sez-proposed-by-lam-research-subsidiary-in-karnataka/article71865451.ece",
+  "ts": 1798466947,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.821
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "IEEMA seeks ₹25,000-crore national mission for electrical equipment sector in Union Budget",
+  "text": "The Indian Electrical and Electronics Manufacturers' Association (IEEMA), in its pre-budget submission, has set a target of $200-235 billion in annual production and $60-75 billion in annual export by 2035",
+  "url": "https://www.thehindubusinessline.com/economy/ieema-seeks-25000-crore-national-mission-for-electrical-equipment-sector-in-union-budget/article71864911.ece",
+  "ts": 1798459270,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.75
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Finance ministry think tank bats for wholesale-stage alcohol tax collection",
+  "text": "The NIPFP recommends that states collect all taxes on alcoholic beverages, including state excise duty and sales tax, at the wholesale stage before releasing stocks for retail distribution",
+  "url": "https://www.livemint.com/economy/nipfp-bats-for-wholesale-stage-alcohol-tax-collection-state-excise-duty-sales-tax-retail-distribution-11798441730943.html",
+  "ts": 1798458469,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages",
+   "fmcg & retail"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.742
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Oil companies' LPG under-recovery rises for third straight month to ₹339 per cylinder in November: Govt",
+  "text": "Under-recovery is the gap between the market price and the government-fixed retail price, representing the amount oil marketing companies cannot recover per cylinder",
+  "url": "https://www.thehindubusinessline.com/economy/oil-companies-lpg-under-recovery-rises-for-third-straight-month-to-339-per-cylinder-in-november-govt/article71864519.ece",
+  "ts": 1798453298,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fmcg & retail",
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.694
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Telangana bags ₹1,600 cr Central incentive for AgriStack push",
+  "text": "Telangana leads country in AgriStack rollout, says Tummala",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/telangana-bags-1600-cr-central-incentive-for-agristack-push/article71864626.ece",
+  "ts": 1798451811,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.681
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Deendayal Port Authority in Gujarat signs 30 year concession pact with Essar",
+  "text": "The project, to be developed under the PPP model on a BOT basis, will comprise four berths and will be capable of handling Capesize vessels of up to 1,70,000 DWT",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/deendayal-port-authority-in-gujarat-signs-30-year-concession-pact-with-essar/article71864451.ece",
+  "ts": 1798449146,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.656
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Centre proposes risk-based inspections of port facilities; stevedores seek clarity on safety accountability",
+  "text": "Draft scheme envisages technology-driven selection of ships, docks and cargo-handling equipment for inspection; FAS flags ambiguity over statutory responsibilities of different port stakeholders",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/centre-proposes-risk-based-inspections-of-port-facilities-stevedores-seek-clarity-on-safety-accountability/article71864201.ece",
+  "ts": 1798440664,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.577
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+  "text": "Today, the Reserve Bank of India released its annual web publication entitled ‘ Statistical Tables Relating to Banks in India: 2025-26 ’ covering the activities of the Indian banking sector. 2. The publication presents entity-wise information on major items of liabilities and assets along with their maturity profile; income and expenses; select financial ratios; capital to risk weighted asset ratios (CRARs); number of employees; movement of non-performing assets (NPAs); exposure to sensitive sectors and contingent liabilities of scheduled commercial banks (excluding regional rural banks). In addition, details of priority sector advances, unclaimed deposits of scheduled commercial banks, and state wise distribution of consolidated balance sheet of rural co-operative banks are also presented 1 . 3. The publication can be accessed on the RBI’s Database on Indian Economy (DBIE) ( https://data.rbi.org.in ) portal under the ‘ Publications ’ tab, where updated time series data are available. (Brij Raj) Chief General Manager Press Release: 2026-2027/1786 1 The main points of these data are covered in the ‘ Report on Trend and Progress of Banking in India 2025-26 ’ which is being released simultaneously",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+  "ts": 1798529611,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Report on Trend and Progress of Banking in India 2025-26",
+  "text": "Today, in compliance with Section 36 (2) of the Banking Regulation Act, 1949, the Reserve Bank of India released the Report on Trend and Progress of Banking in India 2025-26 . This Report presents the performance of the banking sector, including commercial banks, co-operative banks and non-banking financial institutions, during 2025-26 and 2026-27 so far. Highlights The commercial banking sector in India remained resilient during 2025-26, supported by double-digit balance sheet growth along with sound asset quality and strong capital buffers. Deposit and credit growth of scheduled commercial banks (SCBs) accelerated during the year. The capital to risk-weighted assets ratio (CRAR) of SCBs was 17.7 per cent as on March 31, 2026 and 17.6 per cent as on September 30, 2026. Asset quality of the SCBs strengthened further, with gross non-performing assets (GNPA) ratio declining to a multi-decadal low of 1.7 per cent at end-March 2026 and 1.5 per cent at end-September 2026. Profitability of the SCBs remained robust with return on assets (RoA) at 1.4 per cent and return on equity (RoE) at 13.2 per cent in 2025-26. During H1: 2026-27, their annualised RoA and RoE stood at 1.4 per cent and 13.6 per cent, respectively. Deposit and credit growth of urban co-operative banks accelerated during 2025-26, accompanied by sound asset quality and comfortable capital buffers. Their annualised RoA and RoE improved in H1:2026-27, after recording a slight moderation in 2025-26. Non-banking financial companies (NBFCs) recorded double-digit credit growth in 2025-26 coupled with sound asset quality. They maintained strong capital buffers, while their profitability ratios remained broadly stable. (Brij Raj) Chief General Manager Press Release: 2026-2027/1785",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+  "ts": 1798529611,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Auto Industry braces for cost surge as new regulations kick in",
+  "text": "From tighter fuel-efficiency and emission norms to mandatory safety technologies, nearly two dozen policy interventions threaten to raise vehicle prices and squeeze automakers’ margins",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/auto-industry-braces-for-cost-surge-as-new-regulations-kick-in/article71850353.ece",
+  "ts": 1798528972,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.195
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "After Hasina's failed bid to return to Bangladesh, trade resumes at South Bengal's border land ports",
+  "text": "Cargo movement at Petrapole began at 8.30 am; passenger movement process also resumed shortly before 11 am",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/after-hasinas-failed-bid-to-return-to-bangladesh-trade-resumes-at-south-bengals-border-land-ports/article71867741.ece",
+  "ts": 1798527167,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.178
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Vizhinjam port gets dedicated land acquisition unit to fast-track projects",
+  "text": "The dedicated unit is expected to accelerate the acquisition process",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/vizhinjam-port-gets-dedicated-land-acquisition-unit-to-fast-track-projects/article71864773.ece",
+  "ts": 1798520844,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.12
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Centre restoring Old Pension Scheme for central govt employees? MoS Finance Pankaj Chaudhary clears the air",
+  "text": "Centre restated refusal to restore OPS for government employees, citing fiscal strain on public finances. Chaudhary said India's OPS shifted to contribution-based NPS for central employees effective January 1, 2004. Existing regulations do not allow accumulated contributions or investment returns to be transferred to states that restored OPS. Chaudhary said no amendment is proposed to enable transfers, while five states had reported decisions to restore OPS.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/centre-restoring-old-pension-scheme-for-central-govt-employees-mos-finance-pankaj-chaudhary-clears-the-air/articleshow/137125781.cms",
+  "ts": 1798512121,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.039
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Rupee fell the most in six months on slower FII inflow",
+  "text": "Market participants cited a low-volume year-end backdrop and tighter liquidity as key drivers, with analysts warning the near-term resistance sits near 94.30 and downside support around 93.15",
+  "url": "https://www.thehindubusinessline.com/money-and-banking/rupee-fell-the-most-in-six-months-on-slower-fii-inflow/article71865755.ece",
+  "ts": 1798475662,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.701
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s commodity exporters brace for EU’s deforestation rules",
+  "text": "Rules kick in on Dec 30, putting $2.9-b Indian exports under pressure",
+  "url": "https://www.thehindubusinessline.com/economy/indias-commodity-exporters-brace-for-eus-deforestation-rules/article71865846.ece",
+  "ts": 1798475238,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.697
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Growth of factory output dips sharply to 2.8% in November",
+  "text": "The moderation in growth is partly attributable to the shift in the festive calendar and the consequent reduction in the number of effective working days during November",
+  "url": "https://www.thehindubusinessline.com/economy/growth-of-factory-output-dipped-sharply-to-28-in-november/article71864768.ece",
+  "ts": 1798475225,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.697
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India-Bangladesh trade through Petrapole likely to resume on Tuesday",
+  "text": "After the Petrapole-Benapole border closed for import/export, about 650–700 export trucks were stranded at Petrapole on the Indian side, about 80 km from Kolkata",
+  "url": "https://www.thehindubusinessline.com/economy/india-bangladesh-trade-through-petrapole-likely-to-resume-on-tuesday/article71866017.ece",
+  "ts": 1798473700,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.683
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 99.8255 — -2.04% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1798529510,
+  "engagement": 204,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 8.04
+ },
+ {
+  "source": "weather",
+  "origin": "open-meteo",
+  "title": "Cold alert: Ludhiana (Punjab farms) — 3 of next 14 days (peak 4.9°C min on 30 Dec)",
+  "text": "Forecast window 29 Dec–11 Jan. Who is affected: winter wear, heaters and geysers, cold-related illness, frost risk for crops.",
+  "url": "https://open-meteo.com/en/docs#latitude=30.9&longitude=75.85",
+  "ts": 1798529510,
+  "engagement": 3,
+  "label": "3 alert days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "textiles & apparel",
+   "cooling & appliances",
+   "healthcare & pharma",
+   "agriculture"
+  ],
+  "pain": [],
+  "score": 8
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 166 µg/m³ (2 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798529510,
+  "engagement": 2,
+  "label": "2 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 7
+ },
+ {
+  "source": "weather",
+  "origin": "open-meteo",
+  "title": "Cold alert: Delhi — 1 of next 14 days (peak 6.0°C min on 30 Dec)",
+  "text": "Forecast window 29 Dec–11 Jan. Who is affected: winter wear, heaters and geysers, cold-related illness, frost risk for crops.",
+  "url": "https://open-meteo.com/en/docs#latitude=28.61&longitude=77.21",
+  "ts": 1798529510,
+  "engagement": 1,
+  "label": "1 alert days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "textiles & apparel",
+   "cooling & appliances",
+   "healthcare & pharma",
+   "agriculture"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Ludhiana (Punjab farms) — PM2.5 daily mean up to 123 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798529510,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 93.5 — +0.54% in 30 days (rupee weaker)",
+  "text": "exporters, IT services and freelancers paid in dollars gain; imports, electronics, fuel and study/travel abroad get costlier.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1798529510,
+  "engagement": 54,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "neutral",
+  "sectors": [],
+  "pain": [],
+  "score": 1.54
+ }
+]
