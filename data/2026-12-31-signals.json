@@ -1,0 +1,1285 @@
+[
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+  "text": "got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismiss a keychain prompt, notarize something, etc. I also have tried a lot of the other screenshare apps but I hated the subscriptions. so we added native p2p screen sharing to strict. - screen capture via screencapturekit - hw accelerated hevc via videotoolbox (h.264 fallback) - zero copy gpu decode via iosurface - streams directly over tailscale / wireguard - native macos shortcuts, clipboard, multi display, system audio, keep awake etc. - works standalone if you have no use for the github actions runner or computer use mcp. uses tailscale identity to auto approve connections between machines you own (otherwise you'd need to be physically present to approve the request which somewhat defeats the purpose). free, native, apple silicon, macos 26+. no strict account or relay servers of our own. https://strict.ai/features/screen-sharing iOS coming soon, pending apple approval... as always",
+  "url": "https://news.ycombinator.com/item?id=51122864",
+  "ts": 1798658195,
+  "engagement": 116,
+  "label": "60 pts · 28 comments",
+  "pain": [
+   "i hate"
+  ],
+  "score": 9.572
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "This Capsule Hotel Can Make You Rich? #Business #ideas #hotel",
+  "text": "A capsule hotel offers a unique solution for travelers stuck at the station needing quick rest. Learn how this model works.This video follows a passenger who chooses a short-term sleeping pod while waiting for his train. It explains the mechanics of an hourly rental system, perfect for anyone struggling with travel fatigue or unexpected delays. You will see how paying for a temporary stay can of",
+  "url": "https://www.youtube.com/watch?v=nBRDlMoYNng",
+  "ts": 1798633837,
+  "engagement": 849,
+  "label": "33,888 views · 1 comments",
+  "pain": [
+   "struggling with"
+  ],
+  "score": 9.07
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Why is RAM expensive on SoC?",
+  "text": "Why is RAM expensive when it is simply part of the main chip, in the SoC format? The RAM is just part of the fabricated chip. It seems the shortage is in RAM as its own component, which would be on its own modules that you can put into other systems. I’m not clear how SoC capacity has much relationship to RAM scarcity. It’s not like the RAM shortage can be addressed by taking Apple’s M series chips and slapping them into any system supporting a frontier model. All that notwithstanding, I appreciate the idea of a loose knock-on effect where anything that is labeled RAM would have a price increase, not because it can address the RAM shortage, but just because it has RAM in its specifications. But it still seems that the pricing shouldn’t have a dramatic impact since there is not artificial scarcity of the SoC chips.",
+  "url": "https://news.ycombinator.com/item?id=51122939",
+  "ts": 1798658546,
+  "engagement": 18,
+  "label": "8 pts · 5 comments",
+  "pain": [
+   "shortage"
+  ],
+  "score": 7.681
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: Crumbl - The Rise and Fall?",
+  "text": "Working here was a legitimate nightmare. 😭",
+  "url": "https://www.youtube.com/watch?v=ZdUlXQV7AmQ&lc=UgyLwEDHGDT4iZVdibp4AaABAg",
+  "ts": 1798668103,
+  "engagement": 10,
+  "label": "7 likes",
+  "pain": [
+   "nightmare"
+  ],
+  "score": 6.991
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: Crumbl - The Rise and Fall?",
+  "text": "This is never going to work. Honestly, it's just a freaking cookie. There's a specific reason it works in Utah, but that's not going to apply anywhere else in the world. Modern Americans just aren't going to line up for an 800-calorie, overpriced cookie on a regular basis. It's an idea that's 30 years too late.",
+  "url": "https://www.youtube.com/watch?v=ZdUlXQV7AmQ&lc=UgyVt-WErB7SEYmvUjB4AaABAg",
+  "ts": 1798659605,
+  "engagement": 10,
+  "label": "10 likes",
+  "pain": [
+   "overpriced"
+  ],
+  "score": 6.913
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: Crumbl - The Rise and Fall?",
+  "text": "Crumbl became a passing fad with being such an overpriced cookie bar, when there’s now competition in cookies in many local bakeries that sell cookies at less the cost!",
+  "url": "https://www.youtube.com/watch?v=ZdUlXQV7AmQ&lc=Ugyku0LgX0TvSsHSmZh4AaABAg",
+  "ts": 1798658145,
+  "engagement": 5,
+  "label": "5 likes",
+  "pain": [
+   "overpriced"
+  ],
+  "score": 6.32
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: A catalogue and marketplace for old computers, consoles and games",
+  "text": "I developed RetroTechCollector to help manage my old computers, video game consoles and games. The original spreadsheet had become several pages long and was just a nightmare to keep track of. I can now search for items, add them to my list and check what they have sold for. You can import your own spreadsheet (in CSV format) or bring your collection over from other apps. It's available on web, iPhone and Android. There is also a marketplace, where items can be sold and traded. I do not currently charge a fee for selling, and payments are made via Stripe. There is not a great deal for sale on it yet, so I am seeking people to list some of the first items. You do not need an account to browse the database, which has around 105,000 items (mainly games). You will need one to view prices, make a list or sell. My \"fuzzy\" matching process removes the manufacturer's name, so the Commodore 64 and Nintendo 64 were both identified as \"64\". I had to add extra checks to distinguish between the two. It's free for any number of items. There are paid plans at £5 and £15 per month, primarily for more photos per item and more AI identifications. The app uses React and Capacitor, and the server uses Express and MariaDB. If you own an unusual item, check whether it is in the database and tell me in the comments if it is missing or incorrect. If you have a spare computer in your loft, try listing it on the marketplace.",
+  "url": "https://news.ycombinator.com/item?id=51126490",
+  "ts": 1798675358,
+  "engagement": 2,
+  "label": "2 pts · 0 comments",
+  "pain": [
+   "nightmare"
+  ],
+  "score": 5.912
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Used Car Complaints Surge This Year, With 70% Over Performance and Condition Not Matching Descriptions - news.sbs.co.kr",
+  "text": "Used Car Complaints Surge This Year, With 70% Over Performance and Condition Not Matching Descriptions news.sbs.co.kr",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sODlGWjZWWW1IeU1PcnZxVzFtLW9JMXVFZ29zY3BiS0xHTktTYkR5bzE0cENBdlVtaktaRnRfTlROV2E5YTJJT0RDSlhDeXNncmQya3pXWkU2aUREcHdIdTFhVVVVNmI3SGZ4aWZ3?oc=5",
+  "ts": 1798691864,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.92
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "How Nairobi water cartels are cashing in on a biting shortage - Daily Nation",
+  "text": "How Nairobi water cartels are cashing in on a biting shortage Daily Nation",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFlTdzFYNVFZZkdfakx0UHpaelliOC1xc0N0djN3cnRQaTg0WEx3QlQxcm93SzFFRkhsb29YM2luOW1YX3RxU0hISV9ZUmdvNjV1VTJvZDhNblNaQWI2a3JrVzA0cFNPVy1EWGhJbUxIdXNmRi1aem02Mi1nSk5ZcFhlaHU0a3hWdnVhWU5TbUtNbEJRZXFXcTA3ZkNrRGJmdW9LeTdrZHlTLUFQSHU3TGVrYUZZdw?oc=5",
+  "ts": 1798686000,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.866
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Consumer Watchdog Deepens Apple Probe Over iOS 18 Update Complaints - Industry Odisha",
+  "text": "Consumer Watchdog Deepens Apple Probe Over iOS 18 Update Complaints Industry Odisha",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObjd4OVRrNFA1Y0hMT3hxQmU4S3M3ZklMNlcwZUg0NG9ZV2NsV1EzWUZadjZ3UXprMlhkNm1JT0Jmc003RFY0cmlaNVlQTC1YY0czNjBfZDVKOTdsMTVua2pmeVNtTlR1WU95MHprWkVvTkR2R3ZiT1lldW44MldMMGtqY3JheTBjRlQ1SnhEeVZtNWNISGdwZUpGNlFWc2NDUzBZcmhn?oc=5",
+  "ts": 1798675205,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.766
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "5 Common Complaints Customers Make About Freddy's - Tasting Table",
+  "text": "5 Common Complaints Customers Make About Freddy's Tasting Table",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZeE94bUtLOWV3OGlpQkVIdDZBSjFtS1ZMX204SW9WOUxaRTVFMm5FX19mQ3I5OEVzdE9TaWk4MTlMVGlYcXNaUWZRSEw2OHpjLVVmaU11NHZXWnpYc0xDSllkOU5STldfWTBWanZJdjFLR28?oc=5",
+  "ts": 1798664400,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.666
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Telenet faces investigation after switch to e-invoices raises complaints - Telecompaper",
+  "text": "Telenet faces investigation after switch to e-invoices raises complaints Telecompaper",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRl9HVnRheWFRRFBqUkhlYUhvaXdMR3FQT21pQ3FxUDNtX1lhNDZUcGkwNk9obDlNR2o1VUQ3UzRhZWNQNWltZGdzRGFYWFY3b1Z6NkhmeC1LekVtWWpxR3M2c3RSMGZZRU54LTVyVUNDR0NxMUk0cVlLSUxtRDZOeTg5MmQ0dmNfcWR5dkhkTW4wRzNVVUo2QlhTZnJWbEdKcXgwbURkSG1ndGszN0d1TnFENUx2Zw?oc=5",
+  "ts": 1798644812,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.484
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "“$100 Fades?”: The American haircut has become too expensive for many working families — barbershops are feeling the consequences as customers stop coming through the door - NewsBreak: Local News & Alerts",
+  "text": "“$100 Fades?”: The American haircut has become too expensive for many working families — barbershops are feeling the consequences as customers stop coming through the door NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOZFpmekM3N2RDQ1RCNHl4OTVMVzRQZXBRYkVkNUxKcTdYRHVIVjZmdERZZWNTUjNjWkpaSERTV2lsSGpwa2U1c0xWal9wZXBfc2VJRE1XLWticnZnVHEzaDh5ZEtHNWdyeDVNRzZZMUJVVjVxbzl0dl9wYXVveTBZWVgzcnlmNXlKU1R2S2Jnb3g2d3p4dXJuWUVLTTYxTms0NkwyM2VSR0h5U1JGV2JTWHdGSVAzSjlFTE41OEh0Uk5wd3l4dDRlaVB4YnBSRy1pMHktMGxuSHFnb3FPVUY2Ynd3dUNleTZQU0NNSG5tTUNlaWVrdjR3SVU0M3F2VjMwVHd4NUZuNGplZDk1SEVka3Nzak1uM05aajB6SG5IR0JjUGNMRG9yTEJyaEcxdHg4SG9vbktOcWc5NmZ2Ykp4SklUMlJHVG05bU05bFl3?oc=5",
+  "ts": 1798644716,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "too expensive"
+  ],
+  "score": 4.484
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Consumer Protection Commission Handles over 50,000 Complaints and Enquiries in Bulgaria in 2026 - БТА",
+  "text": "Consumer Protection Commission Handles over 50,000 Complaints and Enquiries in Bulgaria in 2026 БТА",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWlxRTVkQTNaTksxX1VMRkpGblRDLW1CTDRoWExnaE1MRmtERWZpMWNIS1JEQlF2bThFSkpuZDhWRWhRaXpqc0h6Nld3M2pSOVlaWXh6aWJiTEVHc180UlRoSzR3SUJiU0xfLXQyQlZNMkpub0FaeTVBTGRrM0JqeDhUZU5IWklWbll3OGJfSUN1SnpXN2k5U0dSd2c5Y1c3YzFURlYwenZJeHhGQVk3NjhIRkZNX091cW5udHhiRDI?oc=5",
+  "ts": 1798637849,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.42
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Exclusive | Hong Kong student hostel complaints soar tenfold as alert raised over law loophole - South China Morning Post",
+  "text": "Exclusive | Hong Kong student hostel complaints soar tenfold as alert raised over law loophole South China Morning Post",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeWpuVDdaTXBTSWpydWN5aDhIdDVma1Nid0RlMm5kdlJDbnhXSE95cGJlS19KRUlpRWt6d21MUEpqWnpGY1lfN3ZQbUk1V1RmcWNQM0hLWTRZSFBRTnB1eFdXVkVPOXVUSFk0SUtVZE1KVWdZZlcxdVU1aHlzaFY2UDlmazhOb2EwdkFCWUhDbFk1bjlaUHdRRl9KMlVEZWREOGtOZkI0ZVcwLXdGd1k2VDlsVElJYjh6SmktZXUtYkMtSmI3eEM1WmNiZkZLWlRhRlVRRWhSSHnSAdgBQVVfeXFMTk5RcXhaOTBQMDFCSXVrbHI1R3UzcXl3ak9EZFJWZ1YwYVRicU4zRFc4ZkZwNzk3X1V4bTZ5SFdhc3N1RFBoOUtJYkx6eEJ4ekQwMWc0c0o4Tm5xQTRzOFpKRkl2WjVBeXd2cGYzRTNPTjBuTVdDR0dmY3VZS1hxMUw4SzRRc0RTLTZ4bVhIeEtCX0h6UEVVdzVndnFrS1RfS3llc1d4U21LdzE0OGgyTFpYZmxtbDFVTjNqcllzUE1MV0Ryb0lSY0V1VHljMGQ4NTlxMlpvSTdV?oc=5",
+  "ts": 1798636817,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.41
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Why AI-Driven Insurance Complaints Are Set to Increase in 2027 - - Insurance Edge",
+  "text": "Why AI-Driven Insurance Complaints Are Set to Increase in 2027 - Insurance Edge",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUhlTlhVWURpZ2JNV2Nxd3ViZmJhM3JLcnlJWi1UVmh2c2JsN3lLWjhRcWJCZGt5SkFBSDBiSktaanAtWEthVWFnYTlnNk5uM1RoVm9nS05GN1E4WmNlSnZZSkJZa0RVMWNxd3hXV1N2TGtNVEtLZFNDUWtsOHRWMHZfWDdRSkxwVUVZS2tGUFRTdmljQl9Mb2VJOUNJM2NtekJj?oc=5",
+  "ts": 1798628603,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.334
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "AI chatbots respond instantly, but are they resolving customer complaints? - Business Standard",
+  "text": "AI chatbots respond instantly, but are they resolving customer complaints? Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSnVmZl8wekFHR0dDakw5bFN6YWtWNFppeWZUX2gxSzRTZlBpbERhTXNNcXBEM1hPUnBYcENRdU81ODhWM3FZUE1VSF9iSHBZQU5IWnd3b29TVHVOWDZURHVxQi0tczAwNnJwbWpNZ280SVFrTGdZVjFwZHRzalpmdnFYeTJrNGRmWVVzTkQ1Z21iU2FmYm05UFhTSU9oaVVLekJwc2k0dTBfUXBJdDJTUTByWDhPYVpYOWpwQmZKRGlRSG03ZnpoVmRQem1wSWFuUVNLeDRNZ2xELVF0MHdLVl9qQkdOYnEzX1cyaTcyVW9NSDDSAfgBQVVfeXFMTjd2Q1ZUUnZoelJyLWk0UjBNNXZfZnhEN1pqVWtWRlJKWXlxR0xTV1dMWFA2cWhlaTVjTzBYaWhKWV9ZOXJCb25QcHBieGo0Y3JPaEhwX1ppNVpuZXN2YW5RMHpVNTEtYy1UUWRnLUhraXBweENEZTdMdlFDS1ZTWHZsRFpaUFBwTXctek40MkpKNXVENklweGRvWElIc1BQTVRPNmZMbGRES0lfQUszNWlTaFpqN0lwSVdtd1JfNkowUHE0MnlGektuYlRaWE52NUtqXzZKSDFOS1N1X1N0WGRfX2lDa00yRmZMSHVMUFNfaUNyWmVpazU?oc=5",
+  "ts": 1798625610,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.307
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Ombudsman Receives Record 17,762 Complaints in 2026, Consumer Rights Top List - БТА",
+  "text": "Ombudsman Receives Record 17,762 Complaints in 2026, Consumer Rights Top List БТА",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMEs4eC02WFZpRFhGMksxY0E0VF82NnpmejZqR1BXR2RpYUNjX3dkSXItaC13Y1JYYzVRMjB3dmVBNGFEeDFPNGcxVmtkLXRaREUwZWZNaWFrcEZQSzdlMUZ4SzFTNENvQTNKSThDb1Jmb2NCQThWYlZWV3d3Vld1bmg1ekFxck5BdzRTTHVTVnY0bzkzTG1qOHN3NEVaNXAtQ0xtbWR0elpLVm9GdEMwbkFJZUMtTmp3N1BMRw?oc=5",
+  "ts": 1798616371,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.221
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Postal services: More items handled, fewer staff, more complaints - Δημοκρατική της Ρόδου",
+  "text": "Postal services: More items handled, fewer staff, more complaints Δημοκρατική της Ρόδου",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMWxScVl4T2NqLXRiUjl3U0JJSUEtM2lnQXNSbTI3QWtnOFpYdlpQZkF5ZXJ3SzU1VUpXSWtmOFZKQk9JWVppcGt2Snh0Rm9BZ0ZyczBiR1JoSTJTeXpqdWMzV2N0eU56S2ZyNDhxd3JJUlB0LVNLZ1Nob2Vwd01vMzlyVXVVZ3FuOTZmS0lTOHlTbjdJTHdrVHNvZExFLXJCU3ZSNjNEeWM0MnZNQWNLcEdjaVBaMWZkLWRmM0dCWW9ETDA?oc=5",
+  "ts": 1798614638,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.205
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "This Tree's Leaves Sell at ₹2000/Kg! 🤯 Moringa Farming Business",
+  "text": "Moringa Farming Business Idea: stop growing only wheat and rice. Plant moringa (drumstick) on 1 acre, sell the pods AND turn the leaves into moringa powder. 🌿 📘 Full PDF Guide (Hindi + English): https://superprofile.bio/vp/moringa-khet-business-guide In this Short: ✅ ODC-3 moringa: direct seed, 2 harvests a year ✅ 7x10 ft spacing, drip and vermicompost ✅ Leaf powder under your own brand ✅ Small",
+  "url": "https://www.youtube.com/watch?v=o-igMFJv0r8",
+  "ts": 1798597830,
+  "engagement": 536045,
+  "label": "9,963,227 views · 14,692 comments",
+  "pain": [],
+  "score": 9.216
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Ladybird is now available for Windows",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51120999",
+  "ts": 1798649414,
+  "engagement": 2051,
+  "label": "1067 pts · 492 comments",
+  "pain": [],
+  "score": 8.476
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Cryptographic Algorithm Transitions",
+  "text": "https://www.reuters.com/business/finance/after-weeks-specula...",
+  "url": "https://news.ycombinator.com/item?id=51125724",
+  "ts": 1798670852,
+  "engagement": 1130,
+  "label": "492 pts · 319 comments",
+  "pain": [],
+  "score": 8.054
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "How LLMs work, an intuitive and visual guide",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51120884",
+  "ts": 1798648709,
+  "engagement": 1309,
+  "label": "921 pts · 194 comments",
+  "pain": [],
+  "score": 8.002
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Down the USB-C rabbit hole",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51121362",
+  "ts": 1798651288,
+  "engagement": 856,
+  "label": "388 pts · 234 comments",
+  "pain": [],
+  "score": 7.584
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51121758",
+  "ts": 1798653153,
+  "engagement": 833,
+  "label": "315 pts · 259 comments",
+  "pain": [],
+  "score": 7.573
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51127182",
+  "ts": 1798679672,
+  "engagement": 633,
+  "label": "427 pts · 103 comments",
+  "pain": [],
+  "score": 7.532
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51120843",
+  "ts": 1798648475,
+  "engagement": 793,
+  "label": "491 pts · 151 comments",
+  "pain": [],
+  "score": 7.478
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "RSS is the modern web at a more sensible pace",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51123718",
+  "ts": 1798661543,
+  "engagement": 685,
+  "label": "383 pts · 151 comments",
+  "pain": [],
+  "score": 7.447
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "₹15 लाख की पुरानी Bus से ₹75,000 महीना कमाई! 😱 | Bus Rental Business Idea",
+  "text": "Can an old 40-seater bus generate ₹75,000 monthly net profit? 🚌 Discover how a smart bus rental business can earn through school contracts, wedding bookings and pilgrimage trips. Watch till the end for this interesting business calculation! #BusBusiness #BusinessIdeas #BusRental #NewBusinessIdea #VanshDecoded",
+  "url": "https://www.youtube.com/watch?v=DbUxDmLq46s",
+  "ts": 1798608411,
+  "engagement": 29190,
+  "label": "911,020 views · 35 comments",
+  "pain": [],
+  "score": 7.292
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Vegetables are now half as nutritious than 60 years ago?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51120890",
+  "ts": 1798648722,
+  "engagement": 636,
+  "label": "330 pts · 153 comments",
+  "pain": [],
+  "score": 7.251
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Vada Pav Business Model",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=QuFRAP2ITMs",
+  "ts": 1798594757,
+  "engagement": 30745,
+  "label": "441,103 views · 392 comments",
+  "pain": [],
+  "score": 7.201
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Which Linux distros are your favs?",
+  "text": "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me. I'm planning to try Arch too, what ones would you guys recommend?",
+  "url": "https://news.ycombinator.com/item?id=51122670",
+  "ts": 1798657394,
+  "engagement": 529,
+  "label": "85 pts · 222 comments",
+  "pain": [],
+  "score": 7.139
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "메가·컴포즈 웃었는데…백종원 빽다방만 울었다, 왜? / 한국경제TV뉴스",
+  "text": "대용량에 저렴한 가격을 내세워 시장을 선점했던 더본코리아의 빽다방이 빠르게 추락하고 있습니다. 다른 저가커피 경쟁사들은 매장과 매출이 모두 늘어났지만 원조격인 빽다방은 정반대의 길을 걷고 있는 모습입니다. 산업부 이오늘 기자가 현장 취재했습니다. #더본코리아 #메가커피 #저가커피 [기사원문보기] https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300090 △ 대한민국의 경제를 보세요! △ 구독과 좋아요👍 그리고 알람⏰ 설정하세요! △ '한국경제TV 뉴스' 유튜브 구독 https://bit.ly/3nlLPEu #한국경제TV뉴스 #뉴스플러스 #경제 #투자 #한경",
+  "url": "https://www.youtube.com/watch?v=Q8FRzekgY1o",
+  "ts": 1798623266,
+  "engagement": 15736,
+  "label": "1,059,232 views · 2,396 comments",
+  "pain": [],
+  "score": 7.0
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Request Your Claude Data",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51128612",
+  "ts": 1798690923,
+  "engagement": 271,
+  "label": "223 pts · 24 comments",
+  "pain": [],
+  "score": 6.754
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51125217",
+  "ts": 1798668602,
+  "engagement": 326,
+  "label": "192 pts · 67 comments",
+  "pain": [],
+  "score": 6.74
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "#AI video, freelancing guide, Affiliate marketing,",
+  "text": "#AIvideo# freelancing guide# Affiliate marketing#ytshorts #trendingshorts#subscribe #@kalpnaDhanwade-n2b #likeandsubscribe #trendingnews #aishorts please like and subscribe to are my channel 🙏",
+  "url": "https://www.youtube.com/watch?v=23yRezVIB7w",
+  "ts": 1798605562,
+  "engagement": 12729,
+  "label": "430,300 views · 40 comments",
+  "pain": [],
+  "score": 6.689
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Terminal Graphics Kit",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51123381",
+  "ts": 1798660265,
+  "engagement": 321,
+  "label": "155 pts · 83 comments",
+  "pain": [],
+  "score": 6.646
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Crumbl - The Rise and Fall?",
+  "text": "After years of rapid growth, the cookie store chain has been having some tough times. This video identifies some of the reasons behind the struggles. To submit ideas and vote on future topics: https://companymanideas.com Patreon: https://www.patreon.com/companyman Twitter: https://twitter.com/MikeCompany17 A very special thanks to this wonderful group of Patrons: Library of Scars, Craig Mews,",
+  "url": "https://www.youtube.com/watch?v=ZdUlXQV7AmQ",
+  "ts": 1798657203,
+  "engagement": 4923,
+  "label": "118,194 views · 684 comments",
+  "pain": [],
+  "score": 6.507
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Computer, Please",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51127216",
+  "ts": 1798679972,
+  "engagement": 225,
+  "label": "141 pts · 42 comments",
+  "pain": [],
+  "score": 6.46
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How to Cheat when Selling Firewood",
+  "text": "Forty Years of Selling Firewood, Finally Figured out the Cheat Code. Eastonmade EVO Firewood Processor. #firewood #smallbusiness #eastonmade",
+  "url": "https://www.youtube.com/watch?v=2eDExxMy59Y",
+  "ts": 1798660825,
+  "engagement": 4249,
+  "label": "74,679 views · 99 comments",
+  "pain": [],
+  "score": 6.438
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51125212",
+  "ts": 1798668589,
+  "engagement": 243,
+  "label": "153 pts · 45 comments",
+  "pain": [],
+  "score": 6.434
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Debunking the cats vs. snakes response time myth",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51119282",
+  "ts": 1798640932,
+  "engagement": 294,
+  "label": "116 pts · 89 comments",
+  "pain": [],
+  "score": 6.376
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51118740",
+  "ts": 1798637853,
+  "engagement": 300,
+  "label": "194 pts · 53 comments",
+  "pain": [],
+  "score": 6.369
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "We live in a poorly written sci-fi movie",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51128534",
+  "ts": 1798690211,
+  "engagement": 188,
+  "label": "102 pts · 43 comments",
+  "pain": [],
+  "score": 6.368
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "From Housewife To ₹90 Lakh Businesswoman🔥..#shorts",
+  "text": "From Housewife To ₹90 Lakh Businesswoman🔥..#shorts . . A Delhi housewife turned a small room into an ₹80–90 lakh Cordyceps Militaris business! Discover how Suman Sukhija built OrangeHerb by cultivating vegetarian Keeda Jadi in a laboratory. Contact details - (90347 59766)-(74041 53908) Website - https://orangeherb.com/ . An inspiring Indian women entrepreneur story featuring an innovative farmi",
+  "url": "https://www.youtube.com/watch?v=YT3dYJWD08E",
+  "ts": 1798635750,
+  "engagement": 4969,
+  "label": "492,559 views · 44 comments",
+  "pain": [],
+  "score": 6.315
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Running Windows NT on a PlayStation 2",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51125610",
+  "ts": 1798670247,
+  "engagement": 189,
+  "label": "77 pts · 56 comments",
+  "pain": [],
+  "score": 6.189
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Crazy Business Idea - Pt. 2 #viralvideo #businessideas",
+  "text": "Join this channel to get access to perks: https://www.youtube.com/channel/UCYoUuK_uXILQmvip-6jDZ-A/join",
+  "url": "https://www.youtube.com/watch?v=4v2UZiXnYRM",
+  "ts": 1798649747,
+  "engagement": 3443,
+  "label": "35,360 views · 46 comments",
+  "pain": [],
+  "score": 6.189
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Best Ways To Make Money Online in 2027",
+  "text": "Best Ways To Make Money Online in 2027 | How to Make Money Online | Online Income Ideas 🎁 Register For Video Editing Cohort Annvel Academy : https://annvel.com/academy/?from=yt Most online earning methods you see on YouTube are either outdated, oversaturated, or already being replaced by AI. But in this video, I reveal 10 real ways to make money online in 2027. that have the potential to grow",
+  "url": "https://www.youtube.com/watch?v=zUAc5KGZBpQ",
+  "ts": 1798633804,
+  "engagement": 4066,
+  "label": "86,925 views · 170 comments",
+  "pain": [],
+  "score": 6.157
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Roz Sirf 120 Sandwich = ₹2,16,000 Mahina? 🤯 | Sandwich Business Idea #shorts",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=BysT0mzx8_c",
+  "ts": 1798624906,
+  "engagement": 4451,
+  "label": "83,428 views · 61 comments",
+  "pain": [],
+  "score": 6.138
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Which is better? Freelancing vs 9-5",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=u5EHA0ZEPxk",
+  "ts": 1798616879,
+  "engagement": 4452,
+  "label": "127,328 views · 21 comments",
+  "pain": [],
+  "score": 6.064
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Who gets the moon's radio spectrum?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51119713",
+  "ts": 1798643209,
+  "engagement": 211,
+  "label": "87 pts · 62 comments",
+  "pain": [],
+  "score": 6.053
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Why I love Julia",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51116563",
+  "ts": 1798622540,
+  "engagement": 229,
+  "label": "125 pts · 52 comments",
+  "pain": [],
+  "score": 5.946
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51122603",
+  "ts": 1798657120,
+  "engagement": 146,
+  "label": "88 pts · 29 comments",
+  "pain": [],
+  "score": 5.8
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "New business idea unlocked 😂 #babytalks #latest #trending",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=QB_s3lWQBnI",
+  "ts": 1798615628,
+  "engagement": 2925,
+  "label": "108,473 views · 6 comments",
+  "pain": [],
+  "score": 5.76
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
+  "text": "Find out if your business is agent-first: https://clickhubspot.com/o37g Ras Mic comes back on the pod to talk through where we see opportunity in 2027. He sorts ideas by barrier to entry: the easier a business is to start, the better you have to be to win. From there we get into four bets, which are fine-tuning small models for companies, selling proprietary data, building mobile apps, and making",
+  "url": "https://www.youtube.com/watch?v=HXrD7kddf9A",
+  "ts": 1798671621,
+  "engagement": 845,
+  "label": "23,900 views · 43 comments",
+  "pain": [],
+  "score": 5.417
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The most creative Business Idea EVER 💡",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=ntfEZcuiwsY",
+  "ts": 1798642156,
+  "engagement": 1211,
+  "label": "24,523 views · 13 comments",
+  "pain": [],
+  "score": 5.394
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Ek ne ₹45,000 bachaye, doosre ka thela band! Golgappa Business 😱 #shorts",
+  "text": "Dono ne golgappe ka thela khola. Kokas ke mahine mein ₹45,000 bache, aur Pappu ka thela band ho gaya. Farak kahan tha? Pappu ki 3 galtiyan: ❌ Sab kuch bechna ❌ Sunsaan gali mein thela ❌ Usi haath se paisa, usi se golgappa Kokas ke 3 ideas: ✅ Free sookhi puri, aloo masale wali ✅ Ghar le jaane wala dibba ✅ Record board: record todo, agli plate free Poora guide chahiye (thela kaise kholein, paani",
+  "url": "https://www.youtube.com/watch?v=3yBWXMwNjlc",
+  "ts": 1798599126,
+  "engagement": 1954,
+  "label": "42,150 views · 5 comments",
+  "pain": [],
+  "score": 5.327
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "KERJA SAMPINGAN?? #bahasainggris #funny #challenge #shorts",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=TwO4G-e3prw",
+  "ts": 1798617633,
+  "engagement": 1475,
+  "label": "50,325 views · 19 comments",
+  "pain": [],
+  "score": 5.303
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "새로운 일자리 외벽청소 드론",
+  "text": "사람이 직접 높은 건물에 매달릴 필요 없이 공중을 날아다니며 외벽을 세척하는 외벽 청소드론입니다. 외벽 청소드론 / 고층 건물 외벽 세척용 드론 🚁 무선조종 드론에 세척용 분사장치를 결합해 사람이 접근하기 어려운 높은 건물의 외벽을 청소하는 장비입니다. 💦 공중에서 물줄기를 분사해 건물 외벽이나 유리창에 쌓인 먼지와 각종 오염물질을 제거하는 방식입니다. ⚙️ 지상에서 드론의 비행 방향과 위치를 조종하면서 필요한 구간의 세척 작업을 진행할 수 있습니다. 🏢 기존의 고소작업차나 로프를 이용한 외벽 청소 방식보다 작업자의 고소작업 부담과 추락 위험을 줄이는 데 도움을 줍니다. ✨ 대형 빌딩의 유리창부터 상업시설 외벽, 공장 외벽 등 사람이 직접 접근하기 어려운 시설물의 유지관리에 활용할 수 있습니다.",
+  "url": "https://www.youtube.com/watch?v=w7yv7AuSmd4",
+  "ts": 1798606825,
+  "engagement": 1693,
+  "label": "103,193 views · 8 comments",
+  "pain": [],
+  "score": 5.299
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Rooftop solar plan set for a ₹1.2 trillion push, battery storage mandate",
+  "text": "The government may unveil a new ₹1.2 trillion rooftop solar push in the upcoming budget, with higher subsidies for households in regions getting less sunlight and mandatory battery storage to widen the scheme’s reach and make solar power available to households even after sundown.",
+  "url": "https://www.livemint.com/economy/pm-suryaghar-2-0-allocation-budget-renewable-energy-bess-11798620063677.html",
+  "ts": 1798677007,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility",
+   "solar & energy"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.383
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "India's Rs 40,000 crore electronics component scheme could create over 81,000 direct jobs",
+  "text": "Projects approved under the government's Electronics Component Manufacturing Scheme (ECMS) are expected to generate production worth Rs 5.73 lakh crore and create 81,755 direct jobs, with 118 applications covering 34 products cleared across 16 states as of November 30, 2026, the Lok Sabha was informed on Wednesday.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/indias-rs-40000-crore-electronics-component-scheme-could-create-over-81000-direct-jobs/articleshow/137166865.cms",
+  "ts": 1798626853,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "jobs & gig work"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.918
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Cost disadvantage threatens India’s battery manufacturing ambitions",
+  "text": "Cell manufacturing capex 20% higher than China; incentives available but upstream ecosystem gaps risk limiting indigenous value addition in 2027",
+  "url": "https://www.thehindubusinessline.com/economy/cost-disadvantage-threatens-indias-battery-manufacturing-ambitions/article71869546.ece",
+  "ts": 1798615742,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility",
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 6.815
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "RBI releases the Financial Stability Report, December 2026",
+  "text": "Today, the Reserve Bank released the December 2026 edition of the Financial Stability Report (FSR) . The FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stability. Highlights: The global financial system remained resilient amid heightened geopolitical uncertainty and a reassessment of artificial intelligence (AI) investment prospects, even as financial conditions tightened. Despite the resilience, underlying vulnerabilities—including elevated global public debt, growing financial interconnectedness linked to AI-related financing, and increasing operational risks driven by cyber-attacks—could amplify global financial stability risks over time. The Indian economy has demonstrated considerable strength and resilience in the midst of substantial global headwinds, anchored by strong macroeconomic fundamentals, sound corporate balance sheets, a well-capitalised banking system and prudent policies. The domestic economy and the financial system, however, remain exposed to geopolitical shocks, and emerging cyber and AI-related risks, warranting continued vigilance. The strength of the domestic financial system is underpinned by strong bank and non-bank balance sheets, characterised by adequate capital and liquidity buffers, improved asset quality and sustained profitability. Macro stress tests reaffirm the banking system’s resilience, with aggregate capital ratios remaining well above regulatory minima even under adverse hypothetical scenarios. Non-banking financial intermediaries, including non-banking financial companies (NBFCs) and insurance firms, remain financially sound and resilient, supported by strong capitalisation, healthy profitability, low non-performing assets and adequate solvency buffers. (Brij Raj) Chief General Manager Press Release: 2026-2027/1810",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+  "ts": 1798700636,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.4
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India proposes local sourcing rules for battery storage equipment, allows cell imports",
+  "text": "Draft guidelines outline localisation requirements, project timelines and financial incentives as the country seeks to expand its energy storage capacity by 2030-31.",
+  "url": "https://www.thehindubusinessline.com/economy/india-proposes-local-sourcing-rules-for-battery-storage-equipment-allows-cell-imports/article71875410.ece",
+  "ts": 1798699067,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.387
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "RBI governor Sanjay Malhotra flags key risks to financial stability",
+  "text": "RBI Governor Sanjay Malhotra cautioned that inflation, borrowing costs, shifting capital flows and cyberattacks could threaten financial stability. India’s banks remained resilient, he said, but global debt, AI-related financing and increasingly sophisticated attacks warrant vigilance. Stress tests showed major banks could absorb severe shocks, while some non-bank lenders might breach capital requirements.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-governor-sanjay-malhotra-flags-key-risks-to-financial-stability/articleshow/137181450.cms",
+  "ts": 1798675200,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 5.166
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "India plans policy roadmap to bring senior citizens back to work",
+  "text": "India is developing a framework to help people over 60 return to part-time, flexible employment. Options include age-inclusive hiring, incentives, remote work, mentorship and a government-backed portal for retired workers. Tax changes may protect pensions, while digital training and workplace adjustments could support returning employees. Elderly workers could support the silver economy and maintain memory, physical activity and social connection through employment.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/india-plans-policy-roadmap-to-bring-senior-citizens-back-to-workforce-considers-flexible-jobs-tax-changes-and-hiring-incentives/articleshow/137180831.cms",
+  "ts": 1798656978,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "jobs & gig work"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.997
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Chhattisgarh’s tilapia exports to US may get a boost from trade deal",
+  "text": "So far, 382 tonnes of tilapia produced by tribal communities in Korba and Kanker districts have been exported to the US",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/chhattisgarhs-tilapia-exports-to-us-may-get-a-boost-from-trade-deal/article71872239.ece",
+  "ts": 1798634506,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.789
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Indian economy shows resilience; remains exposed to AI-related risks: RBI",
+  "text": "In its Financial Stability Report (FSR), the central bank said the economy has demonstrated considerable strength and resilience in the midst of substantial global headwinds",
+  "url": "https://www.thehindubusinessline.com/economy/indian-economy-shows-resilience-remains-exposed-to-ai-related-risks-rbi/article71872531.ece",
+  "ts": 1798634189,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.786
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Govt extends textile PLI application deadline by 2 months till Feb 28",
+  "text": "The application window for the fourth round, which opened on November 1, 2026, was earlier scheduled to close on December 31, 2026",
+  "url": "https://www.thehindubusinessline.com/economy/govt-extends-textile-pli-application-deadline-by-2-months-till-feb-28/article71872614.ece",
+  "ts": 1798631879,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "textiles & apparel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.765
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Despite El Nino impacting crops, no shortage of foodgrains: Shivraj Singh Chouhan",
+  "text": "El Niño’s impact tests crops, but official data show no looming foodgrain shortage as state-specific drought plans and export-ready farming strategies take shape",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/despite-el-nino-impacting-crops-no-shortage-of-foodgrains-shivraj-singh-chouhan/article71872618.ece",
+  "ts": 1798631736,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.763
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Chennai Port achieves all-time record in pig iron export handling",
+  "text": "The record shipment, via the IVS Trader at Jawahar Dock – IV, surpassed the 14,778-tonne mark set by Supra Monarch on Sept 14",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/chennai-port-achieves-all-time-record-in-pig-iron-export-handling/article71872405.ece",
+  "ts": 1798631581,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.762
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "India tests homegrown AI for translation of Parliament proceedings",
+  "text": "Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks, the Ministry of Electronics and Information Technology (MeitY) informed the Lok Sabha on Wednesday.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms",
+  "ts": 1798624366,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.695
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI press releases",
+  "title": "Scheduled Banks’ Statement of Position in India as on December 15, 2026",
+  "text": "(Amount in ₹ crore) SCHEDULED COMMERCIAL BANKS (Including RRBs, SFBs, PBs and LABs) ALL SCHEDULED BANKS 15-Dec-2025 30-Nov-2026 15-Dec-2026 15-Dec-2025 30-Nov-2026 15-Dec-2026 I LIABILITIES TO THE BKG.SYSTEM (A) a) Demand & Time deposits from banks 308549.36 444532.04 459056.53 315722.70 452263.11 467011.21** b) Borrowings from banks 83821.58 87363.52 89918.16 83903.92 87966.01 89963.25 c) Other demand & time liabilities 34245.87 54688.66 53354.33 34757.91 55396.00 54055.98 II LIABILITIES TO OTHERS (A) a) Deposits (other than from banks) 24131870.09 28335254.00 28049514.15 24642295.19 28900673.39 28615419.04 i) Demand 2919952.48 3491913.49 3356288.74 2971583.16 3554286.93 3419382.38 ii) Time 21211917.61 24843340.52 24693225.40 21670712.03 25346386.46 25196036.66 b) Borrowings @ 842291.95 1040934.05 1050792.77 847946.53 1045892.97 1055733.25 c) Other demand & time liabilities 1283932.29 1327145.69 1521522.31 1299846.30 1344085.88 1541021.24 III BORROWINGS FROM R.B.I. (B) 26568.00 127817.00 165156.00 26568.00 127817.00 165156.00 Against usance bills and / or prom. Notes IV CASH 81335.39 88521.63 81375.54 83916.11 91071.44 83793.94 V BALANCES WITH R.B.I. (B) 747480.68 872632.81 831018.36 763833.32 888533.03 847077.24 VI ASSETS WITH BANKING SYSTEM a) Balances with other banks i) In current accounts 9745.39 8648.34 20514.74 11584.10 11489.43 22813.56 ii) In other accounts 255110.97 326258.22 318597.67 316517.68 402201.51 394469.19 b) Money at call & short notice 34277.34 24527.09 26721.97 51556.63 48930.97 51420.30 c) Advances to banks (i.e. due from bks.) 33205.60 43987.85 45619.12 34126.31 44750.13 46345.08Â£ d) Other assets 61415.19 105617.22 93957.59 67357.35 109260.23 98034.46 VII INVESTMENTS (At book value) 6881357.58 7607863.50 7635872.96 7054529.55 7797044.19 7823700.43 a) Central & State Govt. securities+ 6880903.53 7607690.61 7635701.09 7040796.26 7782337.07 7808966.29 b) Other approved securities 454.05 172.89 171.87 13733.29 14707.12 14734.14 VIII BANK CREDIT (Excluding Inter-Bank Advances 19695372.35 23488439.52 23543535.91 20181568.99 24015072.81 24072008.04 a) Loans, cash credits & Overdrafts $ 19318008.40 23005711.77 23058817.47 19802340.61 23530213.73 23585164.18 b) Inland Bills purchased 89932.43 118403.01 120551.72 90144.11 118427.54 120576.36 c) Inland Bills discounted 251492.13 327893.02 328804.43 252532.01 329403.55 330300.33 d) Foreign Bills purchased 12860.20 15499.49 14409.48 13088.85 15740.85 14647.35 e) Foreign Bills discounted 23079.18 20932.22 20952.81 23463.42 21287.14 21319.82 NOTE (A) Demand and Time Liabilities do not include borrowings of any Scheduled State Co-operative Bank from State Government and any reserve fund deposits maintained with such banks by any co-operative society within the areas of operation of such banks. ** This excludes deposits of Co-operative Banks with Scheduled State Co-operative Banks. These are included under item II (a). @ Other than from Reserve Bank, National Bank for Agriculture and Rural Development and Export Import Bank of India. (B) The figures relating to Scheduled Commercial Banks' Borrowings in India from Reserve Bank and balances with Reserve Bank are those shown in the statement of affairs of the Reserve Bank. Borrowings against usance bills and/ or promissory notes are under Section 17(4)(c) of the Reserve Bank of India Act, 1934.Following a change in the accounting practise for LAF transactions with effect from July 11, 2014, as per the recommendations of Malegam Committee formed to Review the Format of Balance Sheet and the Profit and Loss Account of the Bank, the transactions in case of Repo / Term Repo / MSF are reflected under 'Borrowings from RBI'. Â£ This excludes advances granted by Scheduled State Co-operative Banks to Co-operative banks. These are included under item VIII (a). + Includes Treasury Bills, Treasury Deposits, Treasury Savings Certificates and postal obligations. $ Includes advances granted by Scheduled Commercial Banks and Scheduled Cooperative Banks to Public Food Procurement Agencies (viz. Food Corporation of India, State Government and their agencies under the Food consortium). Food Credit Outstanding as on (Amount in ₹ crore) Date 15-Dec-2025 30-Nov-2026 15-Dec-2026 Scheduled Commercial Banks 83949.79 137906.05 136454.92 Scheduled Co-operative Banks 51974.00 52074.00 52074.00 The expression ' Banking System ' or ' Banks ' means the banks and any other financial institution referred to in sub-clauses (i) to (vi) of clause (d) of the explanation below Section 42(1) of the Reserve Bank of India Act, 1934. No. of Scheduled Commercial Banks as on Current Fortnight : 120 No. of Scheduled State Co-operative Banks as on Current Fortnight : 26 No. of Scheduled Primary(Urban) Co-operative Banks as on Current Fortnight : 55 Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1813",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291",
+  "ts": 1798700636,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "RBI notifications",
+  "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+  "text": "RBI/DOR/2026-27/359 DOR.RAUG.AUT.REC.No.302/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2) These Directions shall be effective immediately. 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8. The following instructions shall be applicable for banks offering digital banking services: (1) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (2) Reserve Bank of India (Urban Co-operative Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (Chapters II, III, IV and V of the MD are extended to RCBs) (3) Reserve Bank of India (Rural Co-operative Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager",
+  "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+  "ts": 1798700637,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.2
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Farmers shift to best suited crops amid water scarcity",
+  "text": "Amid 31 per cent rainfall deficit across the country, the government is confident of minimal impact on Rabi crops betting on higher yield in the main winter crops growing states",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
+  "ts": 1798689593,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "weather",
+  "pain": [],
+  "score": 3.099
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Key rabi, zaid crops at stake as 413 Indian reservoirs are half-empty",
+  "text": "Central Water Commission data show 49 of 847 additional reservoirs are empty, while storage in 58 is less than 10% of capacity",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece",
+  "ts": 1798689569,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.099
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "As severe drought affects livelihoods, Maharashtra readies relief package, water conservation measures",
+  "text": "Ground-truthing inspections across 303 talukas confirmed severe drought in 266 talukas, moderate conditions in 33, and normal status in just 4",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/as-severe-drought-affects-livelihoods-maharashtra-readies-relief-package-water-conservation-measures/article71872889.ece",
+  "ts": 1798689465,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "weather",
+  "pain": [],
+  "score": 3.098
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s inflation rises to 6.17% in November, stays above RBI’s comfort zone",
+  "text": "Higher consumer prices are adding to monetary policy pressures after the central bank delivered its biggest interest rate increase in over four years",
+  "url": "https://www.thehindubusinessline.com/economy/indias-inflation-rises-to-617-in-november-stays-above-rbis-comfort-zone/article71875197.ece",
+  "ts": 1798686930,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 3.074
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Centre takes lead in finding investor for cash-strapped SpiceJet",
+  "text": "Potential fund infusion contingent on an agreement between prospective investors and the airline’s stakeholders",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-revival-now-centre-engages-with-prospective-investors-say-sources/article71873116.ece",
+  "ts": 1798649132,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.724
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Health & pharma: Resilience, in an action-packed year",
+  "text": "India’s health and pharma sector weathered global uncertainty and domestic challenges, including patent expiries, price controls and tough trade negotiations",
+  "url": "https://www.thehindubusinessline.com/economy/year-ender-health-amp-pharma-resilience-in-an-action-packed-year/article71872217.ece",
+  "ts": 1798644977,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "healthcare & pharma"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.686
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "India gets 22 FDI proposals in space sector after policy liberalisation; 10 approved, 4 under process: Govt",
+  "text": "India has received 22 foreign investment proposals since liberalising its space policy: ten approved, four under review, one rejected, one withdrawn and six closed. Approvals average ten months. A government-backed fund invested nearly Rs 60 crore each in Dhruva Space and SatSure Analytics. Private firms can use ISRO launch facilities or build pads with IN-SPACe authorisation and safety clearances. Skyroot flew Vikram-I in July 2026; Agnikul targets fiscal 2027-28.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/india-gets-22-fdi-proposals-in-space-sector-after-policy-liberalisation-10-approved-4-under-process-govt/articleshow/137175279.cms",
+  "ts": 1798644301,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.68
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Last-minute RoDTEP, RoSCTL extensions leave exporters guessing",
+  "text": "With the latest three-month extension ending on December 31, exporters fear losing orders amid uncertainty over refunds on embedded taxes",
+  "url": "https://www.thehindubusinessline.com/economy/rodtep-rosctl-export-benefits-set-to-expire-on-december-31-government-yet-to-decide/article71871720.ece",
+  "ts": 1798642545,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.664
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Coffee Board steps up support for small exporters, growers to comply with EUDR",
+  "text": "In addition to its India Coffee App platform, the Board plans to empanel two more service provider platforms for digital coffee traceability",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/coffee-board-steps-up-support-for-small-exporters-growers-to-comply-with-eudr/article71873213.ece",
+  "ts": 1798641035,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.65
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "High Malaysian stocks will likely rein in palm oil prices in 2027",
+  "text": "El Niño-related risks and firm underlying demand will likely put a floor for edible oil prices, say analysts",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/high-malaysian-stocks-will-likely-rein-in-palm-oil-prices-in-2027/article71872935.ece",
+  "ts": 1798638448,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.626
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 137 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798700486,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 99.2725 — -1.61% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1798700486,
+  "engagement": 161,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 7.61
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Ludhiana (Punjab farms) — PM2.5 daily mean up to 137 µg/m³ (2 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798700486,
+  "engagement": 2,
+  "label": "2 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 7
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Lucknow — PM2.5 daily mean up to 120 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798700486,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Patna — PM2.5 daily mean up to 124 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798700486,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 93.68 — +1.28% in 30 days (rupee weaker)",
+  "text": "exporters, IT services and freelancers paid in dollars gain; imports, electronics, fuel and study/travel abroad get costlier.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1798700486,
+  "engagement": 128,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "neutral",
+  "sectors": [],
+  "pain": [],
+  "score": 2.2800000000000002
+ }
+]
