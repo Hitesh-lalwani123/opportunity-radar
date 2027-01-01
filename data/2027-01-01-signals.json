@@ -1,0 +1,1498 @@
+[
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Good alternatives to Claude?",
+  "text": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?",
+  "url": "https://news.ycombinator.com/item?id=51139409",
+  "ts": 1798754700,
+  "engagement": 633,
+  "label": "289 pts · 172 comments",
+  "pain": [
+   "alternatives to"
+  ],
+  "score": 11.413
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: How do you handle purposelessness?",
+  "text": "I spent all of today trying to figure out what I actually want. Here are representative thoughts: My fundamental state is restlessness. I want to do something . Everything just is . Good and bad are labels my judgement apparatus layers on, but those are human fictions. When I’m absorbed in something, like playing ping pong with my dad, pointlessness-of-everything becomes a non-issue. Feeling good hanging with friends is a real feeling, imposed on me by my biology. Reflecting, then feeling bad the good feeling is a conniving game my genetic information is playing with me, is also real and also imposed on me by my biology. Feelings of “needing to figure out why I’m doing anything at all” are heavily correlated with task-frustration. And the typical end result is hedonism.",
+  "url": "https://news.ycombinator.com/item?id=51141749",
+  "ts": 1798769106,
+  "engagement": 13,
+  "label": "3 pts · 5 comments",
+  "pain": [
+   "how do you handle"
+  ],
+  "score": 7.572
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: Side hustle from home 🏠 #mom #ideas #printondemand #printify",
+  "text": "Is it just me or is half of the audio missing in this video? This sounds really interesting!",
+  "url": "https://www.youtube.com/watch?v=xAnOAMFkqRw&lc=UgxwOWrv8FtvsjOF6f54AaABAg",
+  "ts": 1798750845,
+  "engagement": 10,
+  "label": "1 likes",
+  "pain": [
+   "is it just me"
+  ],
+  "score": 6.944
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: How was it to work on GTA 6?",
+  "text": "Is there anybody from the team that can tell us how it was working on GTA 6? Like what is the team structure, way of workings, KPIs, etc.",
+  "url": "https://news.ycombinator.com/item?id=51130473",
+  "ts": 1798709595,
+  "engagement": 7,
+  "label": "5 pts · 1 comments",
+  "pain": [
+   "is there any"
+  ],
+  "score": 6.438
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Friends, IT Professionals, Countrymen – Lend Each GPUs",
+  "text": "There is no doubt that AI will surpass human capability shortly if it hasn't already. Existential crisis aside, each of us will need its power to get ahead in the future. Obviously the gluttony of power and wealth will push AI companies to keep it to themselves. Anthropic, even today, locks away the most powerful models behind million dollar paywalls and internal-use only vaults. I don't find it far-fetched that they want to monopolize all future scientific development this way. Once they get ahead, only they will be able to stay ahead and we will need to pay to access the results, or get left behind. It will be the dark ages all over again. Why is that only a few should be able to drink the distillation of all human endeavor? They should not. Everyone should have the right to access the best AI models. And since private companies won't give in, and the politicians are too incompetent to do anything about it - is there anything else to do but to take matter into our own hands? We can use local LLM models but they will need development, need resources individuals won't possess. The best way forward is to pool our resources together and make a public charter AI Company that will do this. We will need to build what OpenAI was originally supposed to be. Is it feasible to pool all of our GPUs together as a start?",
+  "url": "https://news.ycombinator.com/item?id=51138993",
+  "ts": 1798752352,
+  "engagement": 2,
+  "label": "2 pts · 0 comments",
+  "pain": [
+   "is there any"
+  ],
+  "score": 5.812
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Tesla Door Handle Investigation Includes 3.7 Million Vehicles - Car Complaints",
+  "text": "Tesla Door Handle Investigation Includes 3.7 Million Vehicles Car Complaints",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb09HbTZCbFlIeHd0VUFvNnFiM1B3cjdLQmhqeWVqVTJGeHc0TDVPc0pMX0Y4bjJuVFUxQ2pLTWZuZUJSUjB5RmR5MlB4eUlTdHJFSEdBdElyWXRKaFNVdlgzZmZ5SUVUZHM3MG9SVWxfS1loUFB1N0VCTTZiMWVxd0tXMA?oc=5",
+  "ts": 1798770147,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.831
+ },
+ {
+  "source": "google_news",
+  "origin": "news/US",
+  "title": "Used Car Complaints in Korea Surge as 7 in 10 Cite Misstated Condition - Seoul Economic Daily",
+  "text": "Used Car Complaints in Korea Surge as 7 in 10 Cite Misstated Condition Seoul Economic Daily",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbUZHWWNhc1dQeTdzQlkwWkdDdy1nZHByMjRVT1I3OWxnZk41bkN3OHZqNGdMc3dqMk0yd0xUY25FX2x4cE1EZkFvSHc4NloxckRRT0V1MjVSamFld1p0dHFBQ3pwMld6anVVeWFWVGlXa1dIRnMxSVZ2STVncmNkaUx1MG0yRi16VVZxZ1lrQk13T25ndXE0?oc=5",
+  "ts": 1798764768,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.781
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Meesho Par Return Orders Zyada? Return Rate Kaise Kam Kare | Amazon Flipkart Meesho Seller Tips",
+  "text": "Meesho Par Return Orders Zyada? Return Rate Kaise Kam Kare | Amazon Flipkart Meesho Seller Tips #Ecommerce Meesho Par Return Orders Bahut Zyada Aa Rahe Hain? 😱 Meesho Return Problem Kaise Kam Kare | Meesho Seller Tips & Tricks | Meesho Return Management | E-Commerce Business | Amazon Flipkart Meesho Seller Guide | Meesho RTO & Customer Return Problem | Return Orders Ko Kaise Manage Kare | Meesho P",
+  "url": "https://www.youtube.com/watch?v=L0C3dW2zpjQ",
+  "ts": 1798703786,
+  "engagement": 1,
+  "label": "86 views · 0 comments",
+  "pain": [
+   "kaise manage"
+  ],
+  "score": 4.698
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "Consumer complaints reach $15 million - FBC News",
+  "text": "Consumer complaints reach $15 million FBC News",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBielZBeVU4QU90cFlWZHU1MmxaRl8ycUdBQ3k5SnQyUVlEdzEzSEVHbzdTWEhtbnE5SXBseWsyS2luLTBBaGxTcDRrYlBpZmtJUEJPZ0FnbklYMHpwTHJ6T2RkbTNIeWd4eXYtczZIdWNSWXA0REt5Wg?oc=5",
+  "ts": 1798747384,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.62
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "US Refiner Margins Hit New Records as Fuel Shortage Concerns Grow - EnergyNow.com",
+  "text": "US Refiner Margins Hit New Records as Fuel Shortage Concerns Grow EnergyNow.com",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTUyckRMcEduclZ3dTQzMjd5NWhqeC16Sm5FY2Uxb203cTVtbFdyaUZiZE1LZVBMU3V3ZlAwRGVTbGc1NDhBWGE2dzZWXzZNcEpfQXhZTFhNWGprMGhDSzI3a3AzNFZOcjZ4ZlNBQ0wydHFRQkxGOE81OGZsQzVOVGxKZk5lX3NuZThlc09PT3hpWTFJR09sZmNGYXc?oc=5",
+  "ts": 1798742573,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.576
+ },
+ {
+  "source": "google_news",
+  "origin": "news/US",
+  "title": "‘Worse than crisis point’: Hospitals face January blood shortages as festive trauma surges - Daily Maverick",
+  "text": "‘Worse than crisis point’: Hospitals face January blood shortages as festive trauma surges Daily Maverick",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTjhZbkRsWnVyWEJsUUtMeG53dEMtVWdlZHFiTXo1RU9WVTBOQ3FvTTVUa0VZN3dJRDllaVpwcDltcERqeEJpdllqLTk4VWVxT29jNm94YzZZdHg3QjdkaXVzU1BSUVJHSlFsb1JTaTJtSXhCR09TQms0bHRQX3BYSUNvNTk4Wnh3QnJ1c2Vob0V0NmFfZGdWUUlsMC0yS3FKUEF1Nk5TMlU3Y05jUGFQR0lYOUQ5QVowM2ZMWTI4UTRVRVZ5LUNFSHVTTEkzYV9rdUVOcF9R?oc=5",
+  "ts": 1798726916,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.431
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "ICICI Bank App, Login Services Hit By Outage, Downdetector Reports 59 Per Cent Complaints For Mobile App - Outlook Money",
+  "text": "ICICI Bank App, Login Services Hit By Outage, Downdetector Reports 59 Per Cent Complaints For Mobile App Outlook Money",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaWVaVzYxQmFoc2lYcUxXWF90RUYyTGlmUUpJRmkwaHRzRDFjQlJjN0hvY1pSeE9GellteEctOWZURVFFY1phNGdnd1gta1liZ0FNYXd4c1ZCeTN6YjEtS3h3NXpTRHNHWHdnaXJmZFQzN2Rwc0ZmcFBFOExtSS1TNzlIVkZPS0tUbEdCbFhDQWRzajdpV01fb0p6TzJmWGJmX0tnVUk5aldtdV93akQzc05lVzFfR2JhMnRUMUEtZzhobFphVW10SlczUzZ0QVFHQ1lBbEF30gHjAUFVX3lxTE5hNk9lOHZ3T01hd05GcTV6Y0l1eF85SGRfRVYtcTdvbl8zNnlfZHlIZzJJUERYZjNHUDRISkFWYmVtMWp1M25ZOXhwTi1PNVlCQWROS0RFQ3pFTHc2enJ6ZTNpSDJLRUV3dnNmcXh2THJJMW9pbjVOOHlhcW1zcjVBR2xjb1NETHdWV1Rad19aa21nSDRXNVRDV0ttS1FJZlVBTWxVR1Ffbnk4Y290UE5QbDdQYXlrdEFqelpCaXpIUWdXYjJMMzg0Mm1wemhtR01SUmt0NmFDQWdldkZVWHRJSGFv?oc=5",
+  "ts": 1798719759,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.365
+ },
+ {
+  "source": "google_news",
+  "origin": "news/IN",
+  "title": "13 Common Customer Complaints About Subway - Tasting Table",
+  "text": "13 Common Customer Complaints About Subway Tasting Table",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81M0ZuQTI3dXkzbnVWRzY4RmhpUm1UcjlEREF1S252X0p3eXlka1BObC1wQXd2aWExRWtwTjNIV1Q5SVAtVU1rdlBDajRLdjNtLXhJT3JnVzk3VTNRX2liVU9IYkZud1pGa2YxaHZyYjRtdw?oc=5",
+  "ts": 1798716000,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "complaints"
+  ],
+  "score": 4.33
+ },
+ {
+  "source": "google_news",
+  "origin": "news/US",
+  "title": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages - Yahoo Finance",
+  "text": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSkNsNzZ1RzZZZVpQSDlVVk85S3FXemVGdjZTaHJYcEtPQkJRalB6eVY2cmlwUFgyZXNsM00tX1lDRmU1ZnkwT2paSl9EYWdSbjJBMUQ1VzNfcUhtUDVxd3NCWW52SlpaSFFHLXVRV3lFVFN2UldybUN0Mk5pMHRISWk3OGtOdkdOblVtbGRMTl9ZYXN1MEdyeVpDeG5JU3VhUEdodjh1Yi0?oc=5",
+  "ts": 1798713036,
+  "engagement": 0,
+  "label": "",
+  "pain": [
+   "shortage"
+  ],
+  "score": 4.302
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Grok 5",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51138528",
+  "ts": 1798749819,
+  "engagement": 2204,
+  "label": "906 pts · 649 comments",
+  "pain": [],
+  "score": 8.667
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Claude Sift Beacon Evidence",
+  "text": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-...",
+  "url": "https://news.ycombinator.com/item?id=51134890",
+  "ts": 1798734144,
+  "engagement": 2034,
+  "label": "832 pts · 601 comments",
+  "pain": [],
+  "score": 8.438
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "EV Charging Station Business: Sirf Charger Nahi, Dhaba Kholo! ⚡",
+  "text": "EV Charging Station Business: sirf charger lagakar gaadi ka intezaar nahi, uske saath highway dhaba aur AC massage lounge. EV charging business idea in Hindi: jab tak gaadi charge ho, family thali khaye aur driver aaram kare. 📘 Full PDF Guide (Hindi + English): https://superprofile.bio/vp/volt-dhaba-business-guide Is Short mein: ✅ Battery jaisa dikhne wala highway dhaba aur parking mein EV charg",
+  "url": "https://www.youtube.com/watch?v=UbA4NWTtXxA",
+  "ts": 1798704222,
+  "engagement": 109083,
+  "label": "2,404,016 views · 3,854 comments",
+  "pain": [],
+  "score": 8.281
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "4chan has now banned real pornography site-wide",
+  "text": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\"). 2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards. We will be removing all \"real\" sexually explicit content from the site. You can help by reporting such content.",
+  "url": "https://news.ycombinator.com/item?id=51131916",
+  "ts": 1798720299,
+  "engagement": 1956,
+  "label": "468 pts · 744 comments",
+  "pain": [],
+  "score": 8.269
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+  "text": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex.",
+  "url": "https://news.ycombinator.com/item?id=51139671",
+  "ts": 1798756382,
+  "engagement": 1197,
+  "label": "489 pts · 354 comments",
+  "pain": [],
+  "score": 8.092
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "text": "https://x.com/river_ai_inc/status/2138699338805301254",
+  "url": "https://news.ycombinator.com/item?id=51136885",
+  "ts": 1798742142,
+  "engagement": 1167,
+  "label": "787 pts · 190 comments",
+  "pain": [],
+  "score": 7.934
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Tell HN: Happy New Year",
+  "text": "from sympy import nextprime print(nextprime(2017))",
+  "url": "https://news.ycombinator.com/item?id=51130763",
+  "ts": 1798711884,
+  "engagement": 1253,
+  "label": "743 pts · 255 comments",
+  "pain": [],
+  "score": 7.728
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Kaakka Pudichaa Panakkaaran Aagalaam? 😂 Zero Investment Business Idea in Tamil | Crow #shorts",
+  "text": "Kaakka pudichaa panakkaaran aagalaam! Boss-aya? Illa, nejamaana kaakka-va dhaan. Oru petti, konjam verkadalai, konjam coin: oru zero investment business idea, Tamil-la 3D animation comedy. 🐦‍⬛💸 Indha Tamil short-la: • Coin pottaa kadalai tharra petti eppadi velai seiyum? • Kaakkaavukku trick eppadi puriyudhu? • Oru note-ku oru vadai: sambalam yethinaa enna aagum? • Sondhakkaara kaakka ellaam inte",
+  "url": "https://www.youtube.com/watch?v=KgPSHXV4D2s",
+  "ts": 1798727529,
+  "engagement": 22536,
+  "label": "692,726 views · 64 comments",
+  "pain": [],
+  "score": 7.401
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51139415",
+  "ts": 1798754710,
+  "engagement": 435,
+  "label": "181 pts · 127 comments",
+  "pain": [],
+  "score": 7.023
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+  "text": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post was not OK ( https://x.com/edwinarbus/status/2137292865768436062 ). - Anthropic ran an undisclosed test in Claude Desktop ( https://support.claude.com/en/articles/19289096-removing-a-f... ) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it ( https://x.com/WildVariable01/status/2137028909870858703 ), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary. - Anthropic expanded its safeguards ( https://www.anthropic.com/news/claude-opus-5-6 ). This blocks legitimate work ( https://news.ycombinator.com/item?id=50968353 ), and a preprint ( https://arxiv.org/abs/2612.42575 ) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5. - Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research ( https://www.anthropic.com/news/expanding-safeguards-ai-resea... ), but Anthropic's internal research models have no such limit. Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs. What do you think is driving this? Is it a change in direction?",
+  "url": "https://news.ycombinator.com/item?id=51140488",
+  "ts": 1798761518,
+  "engagement": 372,
+  "label": "122 pts · 125 comments",
+  "pain": [],
+  "score": 6.923
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51137492",
+  "ts": 1798744742,
+  "engagement": 393,
+  "label": "287 pts · 53 comments",
+  "pain": [],
+  "score": 6.825
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "최종 학력 피자스쿨인 사람 손. 일단 저요 / 스브스뉴스",
+  "text": "최근 SNS를 뜨겁게 달군 영국 밴드 HMLTD의 피자스쿨 샤라웃. 우여곡절 끝에 한국 피자스쿨 본사에 연락이 닿아 드디어 성덕이 되었다는데! 국내 피자 빅 프랜차이즈 업계는 불황을 겪고 있는 와중 피자스쿨은 여전히 건재한 이유를 스브스뉴스가 알아봤습니다 00:00 영국인들이 피자스쿨에 왜 이리 진심이야 00:24 광기의 영국 밴드 직접 만나봤습니다 00:53 이탈리아에 메일을 보낸 이유 02:00 피자스쿨이 가맹점 수 1위를 찍기까지 02:49 피자 프랜차이즈 업계는 사실 힘들다? 03:56 피자스쿨의 영업 비밀 06:38 피자스쿨 영국 1호점 위치는 버킹엄 궁전?! 07:12 서로에게 한 마디 🧡 08:03 [쿠키 영상] 본사 직원픽 추천 메뉴 ✔ 뉴스에는 위아래가 없다, 스브",
+  "url": "https://www.youtube.com/watch?v=4Y8zbOHH1tk",
+  "ts": 1798704002,
+  "engagement": 9930,
+  "label": "697,374 views · 638 comments",
+  "pain": [],
+  "score": 6.614
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Sapwa ka neya business idea 😂 #freefire #shorts #shortsfeed",
+  "text": "POWER OF JESUS ☝️#jesus #powerofjesus #jesuschrist #christian #christianquotes #godsplan #faith #grace #nagin 🎥 Credit & Respect Video inspiration by ‎⁨‎⁨‎⁨@diangamerzz⁩ All rights and credit belong to the original creator. ⭐ TAGS (📈 – POWER OF JESUS) #PowerOfJesus #JesusIsLord #ChristianQuotes #Faith #ChristianMotivation #JesusSaves #TrustInJesus #ChristianStatus #ChristianVideo #snakecomed",
+  "url": "https://www.youtube.com/watch?v=W7oLIVpLi4w",
+  "ts": 1798726463,
+  "engagement": 7283,
+  "label": "350,221 views · 9 comments",
+  "pain": [],
+  "score": 6.607
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Humans will walk on the moon again before HS2 is finished",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51137603",
+  "ts": 1798745184,
+  "engagement": 277,
+  "label": "83 pts · 97 comments",
+  "pain": [],
+  "score": 6.466
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Home Assistant, beyond the light switch",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51133521",
+  "ts": 1798728674,
+  "engagement": 317,
+  "label": "153 pts · 82 comments",
+  "pain": [],
+  "score": 6.453
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Open Problems in History",
+  "text": "The list is at https://historyproblems.com/",
+  "url": "https://news.ycombinator.com/item?id=51139625",
+  "ts": 1798756114,
+  "engagement": 240,
+  "label": "150 pts · 45 comments",
+  "pain": [],
+  "score": 6.418
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Tell HN: Today I have some hope about programming",
+  "text": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous. and i started cleaning up a bit of it myself with my human fingers and it felt really good. so i have some hope about it. i think not coding for so long has really numbed me out, and i don't want to feel that way anymore. i guess it was always an option not to. i think next year is going to be a good one.",
+  "url": "https://news.ycombinator.com/item?id=51142125",
+  "ts": 1798771508,
+  "engagement": 205,
+  "label": "107 pts · 49 comments",
+  "pain": [],
+  "score": 6.397
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "फ़ोन उठाने के ₹5,000! शादी का अनोखा बिजनेस 📞 #animation #business #kahani #hindishorts",
+  "text": "इस लड़की (नेहा) को एक शादी में सिर्फ़ दुल्हन की माँ का फ़ोन उठाने के ₹5,000 मिले थे! पूरी शादी में उसके पास 100 से ज़्यादा कॉल्स आए, लेकिन उसने सिर्फ़ 1 कॉल दुल्हन की माँ को दिया। आखिर यह अनोखा काम शुरू कैसे हुआ? दरअसल, पिछले साल जब नेहा की बड़ी बहन की शादी हुई थी, तो अगले दिन उसकी माँ ने कहा, \"बेटा, ज़रा दीदी की जयमाला का वीडियो दिखाना।\" नेहा चौंककर बोली, \"क्यों माँ, आप तो वहीं थीं!\" माँ ने कहा,",
+  "url": "https://www.youtube.com/watch?v=VOi-2IOEYY0",
+  "ts": 1798735539,
+  "engagement": 4138,
+  "label": "145,552 views · 6 comments",
+  "pain": [],
+  "score": 6.298
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "ఖాళీ ఇంటితో నెలకు ₹50,000 లాభం! ఎలా? | Business Idea in Telugu #shorts #telugu #telugustories",
+  "text": "హాస్పిటల్ వెనక ఉన్న ఖాళీ ఇంటిని సీతమ్మ నెలకు ₹50,000 లాభం ఇచ్చే బిజినెస్‌గా ఎలా మార్చింది? పేషెంట్ బంధువులకు ₹100 కే పడక, ₹20 కి లాకర్, పక్కనే చాయ్ బండి. పూర్తి లెక్క వీడియోలో చూడండి! Small business idea in Telugu: turning an empty house near a hospital into a low-cost dormitory for patients' families. 👇 మీ ఊర్లో ఇలాంటి చోటు ఉందా? ఊరి పేరు కామెంట్ చేయండి. 🔔 ఇలాంటి మరిన్ని కథల కోసం కథలు మీడియాని",
+  "url": "https://www.youtube.com/watch?v=6s1YD1x0V6g",
+  "ts": 1798680625,
+  "engagement": 7311,
+  "label": "267,250 views · 16 comments",
+  "pain": [],
+  "score": 6.185
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Optimus Gen 3 plays soccer [video]",
+  "text": "https://x.com/Tesla/status/2138675713834365309",
+  "url": "https://news.ycombinator.com/item?id=51137210",
+  "ts": 1798743602,
+  "engagement": 212,
+  "label": "84 pts · 64 comments",
+  "pain": [],
+  "score": 6.174
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Buy a Bike or Invest in 10 Cows? | Dairy Farming Business Idea | Monthly Income ₹1.2 Lakh!",
+  "text": "Buy a Bike or Invest in 10 Cows? | Dairy Farming Business Idea | Monthly Income ₹1.2 Lakh! What is the smarter investment: buying a bike or starting a dairy farming business with 10 cows? Dairy farming can be a promising business opportunity with proper planning, good-quality cows, proper feeding, and a reliable milk market. Think smart, invest wisely, and build your future! #DairyFarming #Da",
+  "url": "https://www.youtube.com/watch?v=Icvs_rDPzT4",
+  "ts": 1798710185,
+  "engagement": 3920,
+  "label": "353,780 views · 9 comments",
+  "pain": [],
+  "score": 6.025
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The $25B Eigenvector (2006) [pdf]",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51140829",
+  "ts": 1798763629,
+  "engagement": 148,
+  "label": "86 pts · 31 comments",
+  "pain": [],
+  "score": 5.986
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Side hustle from home 🏠 #mom #ideas #printondemand #printify",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=xAnOAMFkqRw",
+  "ts": 1798747683,
+  "engagement": 1991,
+  "label": "37,546 views · 42 comments",
+  "pain": [],
+  "score": 5.902
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Crazy Business Idea - Pt. 3 - Garbage Bag Buddy #viralvideo #businessideas",
+  "text": "Join this channel to get access to perks: https://www.youtube.com/channel/UCYoUuK_uXILQmvip-6jDZ-A/join",
+  "url": "https://www.youtube.com/watch?v=PtZ4Cf1rJNU",
+  "ts": 1798725605,
+  "engagement": 2551,
+  "label": "41,373 views · 68 comments",
+  "pain": [],
+  "score": 5.87
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How I made My First ₹4 Lakhs at Just 20 (as a STUDENT) | 5 Real Ways to Make Money Online.",
+  "text": "I Made ₹4,00,000 in a Single Month at just 20 years old! In this video, I'm sharing my journey of making my first ₹4 lakh month as a 20-year-old creator from India. From starting my YouTube journey to building an audience, experimenting with online business ideas, and turning content creation into an income source. This isn't a get-rich-quick story. I'll show you my actual journey, the opportun",
+  "url": "https://www.youtube.com/watch?v=zdVsBegrwH0",
+  "ts": 1798697769,
+  "engagement": 3339,
+  "label": "91,098 views · 330 comments",
+  "pain": [],
+  "score": 5.799
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Fil-C Forks",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51139180",
+  "ts": 1798753293,
+  "engagement": 134,
+  "label": "124 pts · 5 comments",
+  "pain": [],
+  "score": 5.788
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Keeping SSH keys off my laptop",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51141224",
+  "ts": 1798765983,
+  "engagement": 113,
+  "label": "71 pts · 21 comments",
+  "pain": [],
+  "score": 5.729
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "China Wholesale Markets for Import Business in India",
+  "text": "For AI Dropshipping: https://risewithmohit.com China wholesale market se maal lekar India mein import business karna chahte ho? To pehle ye jaan lo ki kaun sa maal kis market mein milta hai. Galat market pahunch gaye to time aur paisa dono kharab hote hain. Kis cheez ke liye kaun si market: 1. Chhote products, gifts aur ghar ka saaman: Yiwu 2. Smartwatch, Bluetooth speaker aur phone accessories",
+  "url": "https://www.youtube.com/watch?v=Y943BNdTrsY",
+  "ts": 1798701342,
+  "engagement": 2178,
+  "label": "64,918 views · 10 comments",
+  "pain": [],
+  "score": 5.535
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "미친 청력을 가진 남자의 새로운 부업",
+  "text": "제목 : 튜너(Tuner) 뉴욕의 피아노 조율사 니키는 거리의 소음이 버거워 늘 귀마개를 하고 다닙니다. 그런데 그 예민한 귀 덕분에 뜻밖의 제안을 받습니다. 피아노 대신 금고를 열어 달라는 거죠. 의뢰가 거듭될수록 니키는 더 위험한 일에 휘말리고, 작곡을 공부하는 루시와 막 시작한 사랑까지 위태로워집니다. 《튜너》 미국 파라마운트+, 프라임 비디오, 애플 TV 스토어, 판당고 앳 홈, 플렉스, 로쿠 채널(파라마운트+)에서 시청하실 수 있습니다. #튜너 #Tuner #레오우달 #더스틴호프만 #하바나로즈류 #대니얼로어 #스릴러",
+  "url": "https://www.youtube.com/watch?v=6nvBvxizjs8",
+  "ts": 1798772944,
+  "engagement": 828,
+  "label": "40,693 views · 14 comments",
+  "pain": [],
+  "score": 5.527
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Want to be a freelancer?",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=D4mTdakcAGk",
+  "ts": 1798764616,
+  "engagement": 853,
+  "label": "7,124 views · 424 comments",
+  "pain": [],
+  "score": 5.47
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51133319",
+  "ts": 1798727765,
+  "engagement": 122,
+  "label": "68 pts · 27 comments",
+  "pain": [],
+  "score": 5.455
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "He Rejected a ₹12 Lakh Car & Built a ₹65,000/Month Business! 🚜💰 #Shorts",
+  "text": "What if an old tractor and a 5,000-litre water tanker could generate ₹65,000 in monthly net profit? 🚜 Discover this interesting Indian local business idea and its complete earning calculation! Follow for more amazing Indian business stories and money-making ideas. #BusinessIdea #IndianBusiness #TractorBusiness #WaterTanker #BusinessStories #Shorts",
+  "url": "https://www.youtube.com/watch?v=AJ4fBsUEsBU",
+  "ts": 1798700671,
+  "engagement": 1603,
+  "label": "39,845 views · 0 comments",
+  "pain": [],
+  "score": 5.316
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+  "text": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models. Yes, the date has been sitting on the pricing page for months, so technically we were warned. Same model, same code, same answers, twice the bill. Gemini 4 Carbon and Argon got the same treatment on December 1, so at least it's consistent. Flash-Lite is spared, for now. https://ai.google.dev/gemini-api/docs/pricing Happy New Year.",
+  "url": "https://news.ycombinator.com/item?id=51130664",
+  "ts": 1798711139,
+  "engagement": 122,
+  "label": "70 pts · 26 comments",
+  "pain": [],
+  "score": 5.301
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "What to use each AI Tool for",
+  "text": "Register for my AI Freedom Workshop: https://vist.ly/63dtd",
+  "url": "https://www.youtube.com/watch?v=KmqGs0BTOZw",
+  "ts": 1798729443,
+  "engagement": 1051,
+  "label": "14,315 views · 141 comments",
+  "pain": [],
+  "score": 5.29
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Worst business idea ever 😂 #shorts",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=jhCaOEBQvUE",
+  "ts": 1798710722,
+  "engagement": 1298,
+  "label": "40,323 views · 7 comments",
+  "pain": [],
+  "score": 5.263
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The Joy of Kintsugi",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51142878",
+  "ts": 1798777733,
+  "engagement": 64,
+  "label": "48 pts · 8 comments",
+  "pain": [],
+  "score": 5.252
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Bliss lies on the other side of boredom",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51136895",
+  "ts": 1798742168,
+  "engagement": 81,
+  "label": "73 pts · 4 comments",
+  "pain": [],
+  "score": 5.165
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "AI Tools for Entrepreneurs (CRM Tutorial 2027)",
+  "text": "Discover how AI tools for entrepreneurs can help build business websites, capture leads, and manage customer information with HighLevel. Project Link: https://linktr.ee/gohighlevel3 _____________________________________________________________ 🚀 YTRANKER AGENCY | Authority YouTube SEO We help businesses scale their Search Visibility and dominate their niche through data-driven SEO strategies.",
+  "url": "https://www.youtube.com/watch?v=Djdq8JAJCmQ",
+  "ts": 1798722361,
+  "engagement": 858,
+  "label": "2,155 views · 33 comments",
+  "pain": [],
+  "score": 5.083
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Top AI Tools for Business (HighLevel CRM 2027)",
+  "text": "Exploring the top AI tools for business? Discover how HighLevel connects CRM, sales pipelines, lead management and automated customer follow-ups in one platform. Project Link: https://linktr.ee/gohighlevel3 _____________________________________________________________ 🚀 YTRANKER AGENCY | Authority YouTube SEO We help businesses scale their Search Visibility and dominate their niche through dat",
+  "url": "https://www.youtube.com/watch?v=g2JMb7i0ZAk",
+  "ts": 1798722430,
+  "engagement": 711,
+  "label": "2,281 views · 28 comments",
+  "pain": [],
+  "score": 4.953
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The Reality Of Making Money From Venture Capital #gauravmunjal #fundraising #venturecapital #startup",
+  "text": "Raising millions in venture capital might look like the ultimate achievement for a startup founder, but does it actually translate into personal wealth? In this conversation, the speaker makes a provocative argument about the realities of venture-backed entrepreneurship. According to their perspective, only a small percentage of founders who raise VC funding eventually make meaningful money thems",
+  "url": "https://www.youtube.com/watch?v=MXh_p_3lTK0",
+  "ts": 1798705010,
+  "engagement": 881,
+  "label": "44,266 views · 3 comments",
+  "pain": [],
+  "score": 4.941
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Rice exporters urge Centre to extend RoDTEP scheme through FY28",
+  "text": "TREA warns that discontinuing or cutting duty remission rates could squeeze margins in price-sensitive non-basmati rice export market",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/rice-exporters-urge-centre-to-extend-rodtep-scheme-through-fy28/article71879399.ece",
+  "ts": 1798787662,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.593
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Digital fraud, misselling: RBI rolls out stricter customer protection norms",
+  "text": "Effective January 1, RBI rules will compensate customers for digital-fraud losses, including cases involving negligence. Banks must refund mis-sold products and pay for wrongful phone restrictions. From May 13, data-protection rules will let consumers control personal information and withdraw consent. Irdai has proposed caps on credit-linked insurance commissions, while RBI complaints rose 24% in FY26 and grievances against non-bank lenders increased nearly 44% year-on-year.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-new-rules-on-fraud-misselling-kick-in-today/articleshow/137214211.cms",
+  "ts": 1798771016,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "banking & rates",
+   "insurance"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.439
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Hatsun Agro Product crosses 5,000 retail stores across its formats",
+  "text": "The company will continue to deepen its presence in existing markets and expand into new ones, while creating opportunities for dairy farmers and entrepreneurs, said a release",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/hatsun-agro-product-crosses-5000-retail-stores-across-its-formats/article71876573.ece",
+  "ts": 1798732893,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages",
+   "fmcg & retail"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 7.086
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Telangana sets ₹20,000 crore agri export target by 2030",
+  "text": "Plans ₹4,208 crore from textiles and handlooms; proposes irradiation unit near Koheda",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/telangana-sets-20000-crore-agri-export-target-by-2030/article71877108.ece",
+  "ts": 1798727906,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "textiles & apparel",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 7.04
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "New Year to see fresh tariff cuts under four FTAs, tighter e-commerce rules",
+  "text": "Scotch whisky, British cars, Swiss wine, chocolates, beauty products to get cheaper; exporters brace for EU deforestation norms",
+  "url": "https://www.thehindubusinessline.com/economy/new-year-to-see-fresh-tariff-cuts-under-four-ftas-tighter-e-commerce-rules/article71876857.ece",
+  "ts": 1798724182,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ecommerce & d2c",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 7.006
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Dairy sector crisis: Milma seek urgent govt intervention",
+  "text": "Milma representatives sought the immediate disbursement of a 50 per cent cattle feed subsidy to dairy farmers",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/dairy-sector-crisis-milma-seek-urgent-govt-intervention/article71876565.ece",
+  "ts": 1798721617,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 6.982
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Manufacturing, quick commerce to drive demand for Grade A warehousing in 2027",
+  "text": "Manufacturing is expected to lead demand in 2027, supported by policy initiatives and the growing emphasis on domestic production",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/manufacturing-quick-commerce-to-drive-demand-for-grade-a-c-in-2027/article71876158.ece",
+  "ts": 1798714459,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fmcg & retail",
+   "manufacturing",
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.916
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Indian rice export prices ease from 21-month high as demand slows",
+  "text": "Export quotations across major Asian markets showed mixed trends, with holiday-related trading weakness and concerns over upcoming crop supplies shaping prices",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-rice-export-prices-ease-from-21-month-high-as-demand-slows/article71875903.ece",
+  "ts": 1798706490,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "food & beverages",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 6.842
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "ECGC export cover rises to ₹4.9 lakh crore in H1; West Asia relief sees limited claims",
+  "text": "Risk ratings of 11 countries upgraded in October, potentially improving the terms of export credit insurance for shipments to these markets",
+  "url": "https://www.thehindubusinessline.com/economy/ecgc-export-cover-rises-to-49-lakh-crore-in-h1-west-asia-relief-sees-limited-claims/article71875812.ece",
+  "ts": 1798704235,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 6.821
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "PLI Schemes Drive 7-Fold Growth in Electronics Production and 11-Fold Rise in Exports Over the Last Decade - Bisinfotech",
+  "text": "PLI Schemes Drive 7-Fold Growth in Electronics Production and 11-Fold Rise in Exports Over the Last Decade Bisinfotech",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTFA5YXhyM01lMjd5VDAtSGtnYVk2d09NQndpOTdqV1VMcU40MmJ5aDJma1R6TWU1ODlWeHBwdzJud3JwazZmcmRUSzFaVUR5b1FGRWZ3TkgzZGVEU1RjbGV4UTRoa2pTdzg3ZG1JcU53ZEhTUG1QYmtuWGVTbnFYMngtdjgxdmx0QjhNLVcwMFdOaWhpRGk4SzQ3ZFQ2bFk0T0hIQmJ5OGlSS0VrWFFCT0NJVk1IbWNUa0NXWWtuR05IWmJGX1pZaFNDSXFjUWpD?oc=5",
+  "ts": 1798718745,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.355
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027 - A2Z Taxcorp LLP",
+  "text": "Government extends deadline for submission of fresh applications under PLI Scheme for Textiles till 28th February, 2027 A2Z Taxcorp LLP",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYmhQMUJrV3hVTVBKSVJJeW4xeWZxR0JLN2FtWHBib2xDZ3d5am43SEhRZ2FJSmhLd1REQWNsY2ZxbHd3NEJPbG1aeTlUcGNseXY2bUN5ajJqQjFYVTNqNUpiX1BIRV93Ny1fTjQteFRRYlhUdnJlY0N6cmpDeDNtaFUzbFRvVGl4dFdLQVU0d3Q0Q2c3QnRaMm1aSjk1M3ZqNFc5Y056Um11TkpReDFCMkJBTEFRaVVUdFI2YkczNFlaWm1YTzdZNHBWMkh0ck1QeTd4d0g5YWhiUQ?oc=5",
+  "ts": 1798709283,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "textiles & apparel"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.268
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "PLI-Auto Payouts Accelerate While EV Car Import Scheme Gets Zero Applications - Autocar Professional",
+  "text": "PLI-Auto Payouts Accelerate While EV Car Import Scheme Gets Zero Applications Autocar Professional",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeHVQdGd3M2x1WTJlY3JjZGlYSXpuTU1TbkpRdl9MUmJ6QTNReVZDRmR2QWYxVTl5SGM5dGdDSkxHdXd2VVA3U1pzNHdfUzRPUkZxOVBPR0FzemVoVERYZjdYbXBkVUlaUk54dWdxLW8wbXc1cmxYV1QzWlFzYlV6eEJnZnptNmhvTlNNZ3JtQkMwb1VGUHUwekJjU3p5aWVkR2ZvWElVZ1F0U3oxaktaTXc4dVM4d9IBvgFBVV95cUxNR3JRZGVtODI4SlRYb215YzNKeUVrQTNTeVprTDd1THpaV05JNEZmZ2RfbUh6SUw3cWdHVHJvQTQyalBScGNKcy15Ymk0TWNoeGxoTWRDOUlkUjNta2I3QmZNVDBjVVU2dlBVTHdjdVJfdjFvRG9qWTlwQ3B6VVhjMGVDVVpQVlctUl9GSEJrbVM0OXhENnFOeVF3N0J6Vzd6bDVRdGw4RDA0QUtNdHRhVnBMS3QwU0dQRk44d1N3?oc=5",
+  "ts": 1798709310,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility",
+   "manufacturing"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 6.268
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "CAZRI’s climate-resilient moth bean varieties beat 38-day dry spell in Thar Desert",
+  "text": "The breakthrough aligns with ICAR’s broader push under the Mission for Aatmanirbharta in Pulses, launched with a ₹11,440-crore outlay to raise national pulse output to 350 lakh tonnes",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/cazris-climate-resilient-moth-bean-varieties-beat-38-day-dry-spell-in-thar-desert/article71879374.ece",
+  "ts": 1798787184,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.389
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Cotton import duty waiver extension a New Year gift for textile industry; offers relief ahead of FTAs",
+  "text": "Industry groups say the extension will ease sourcing pressures as estimated 2026-27 cotton consumption exceeds production by more than 105 lakh bales",
+  "url": "https://www.thehindubusinessline.com/economy/cotton-import-duty-waiver-extension-a-new-year-gift-for-textile-industry-offers-relief-ahead-of-ftas/article71878931.ece",
+  "ts": 1798774072,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.268
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "ATF price cut by ₹19.68 per litre; no change in LPG rates",
+  "text": "ATF prices were reduced to ₹95.327 per litre from ₹115.008 per litre",
+  "url": "https://www.thehindubusinessline.com/economy/atf-price-cut-by-1968-per-litre-no-change-in-lpg-rates/article71878866.ece",
+  "ts": 1798771326,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.242
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "With a string of FTAs, India plans a targeted push for farm exports",
+  "text": "With new trade pacts opening up global markets for India's farmers, the Centre is weighing a dedicated farm export mission in the Union budget. The aim is to help farmers earn more, improve quality and move India beyond raw commodities towards higher-value exports.",
+  "url": "https://www.livemint.com/economy/farm-export-mission-budget-global-markets-11798721213359.html",
+  "ts": 1798763419,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 5.169
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Trump signs 15-year Chinese car ban: How will it affect billions in auto trade between US and China?",
+  "text": "US President Donald Trump has signed a law blocking Chinese-made cars from the American market for 15 years. The move could affect billions of dollars in trade, restrict Chinese EV makers and reshape competition in the global car industry.",
+  "url": "https://www.livemint.com/economy/trump-signs-15-year-chinese-car-ban-how-will-it-affect-billions-in-auto-trade-between-us-and-china-11798737766257.html",
+  "ts": 1798739081,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "ev & mobility"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.944
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "LPG New Rules From January 1, 2027: From Booking, Refilling to Price, Restrictions, Check Big Changes - City and Cylinder-Wise - Jagran Josh",
+  "text": "LPG New Rules From January 1, 2027: From Booking, Refilling to Price, Restrictions, Check Big Changes - City and Cylinder-Wise Jagran Josh",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLUxQYTMwbmtWeUZIam9pTWhmclVEWkhkM1NTbVZzZWtzSkxiUFk2c2UtZmNmTXJFenFzQkFSMjNQR3NDT095RnZrOFlqX2dvd3lHTFBGMzc4UHNWY2ZoVzVXRTctdk1kUUFYb3BWZ1E5ZE1oc2FQVFBkZGdPTnlFX3o1a0thMGViMi1JWFR4eWdBSFl1Q1ZGNU44bl9XVWloVU5PbHhTWXNWeUx4MGY4WmlJT21PbWpJazRlOU9WemNlWEM4S1Zjd2tmV1QwNzVlcDB6Vl9CcklsZTJzZVZaakRVbERqdUMwMkFWaXp3UTVQekRoZ0dTczhwcnBWTURhTFlQR9IBiwJBVV95cUxNSXVRdmxUNWVUZksycXc4MWRVUkNWOTFKRlg0Y2lTVmVvSWgxTGp4ZVlPb3hjR0llMUZPQzNkVDdvNlU1NzdROV9xNG9sUVVEbDZNSTYxdUhLZnNwTUpZTkhmVzYxUkR3NUtRX2N2UDVDLVh5VmFzOFZ0X0loTlJzTEtTbkxvd081ZlhDRFFnRU5icVRXOEo4bUdhSWNmTVVfTnVoaElyUVpKellhTmQ5eUFja0ozRE5IMmExT0kzWHVoaXl1Um1NVkdHNDZSTHNfUTl1ZkIzc0VkaVQ3YXVGckVHOC0zbnJQYzIzalZheEIybU9DSlJwbFVrMVdIeFZGMlF3NThzZ0wxZTg?oc=5",
+  "ts": 1798777718,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.901
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Pharmexcil’s new Chairman seeks ‘leeway’ on getting NOCs for exports",
+  "text": "The council plans to press the Drug Controller General of India next week to ease the process, which currently involves a multi-step, time-consuming clearance flow",
+  "url": "https://www.thehindubusinessline.com/economy/pharmexcils-new-chairman-seeks-leeway-on-getting-nocs-for-exports/article71877348.ece",
+  "ts": 1798732777,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "healthcare & pharma",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.885
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Greenfield Machilipatnam port on course for 2027 launch",
+  "text": "EPC contractor MEIL completes 80 per cent of works despite fuel shortage on account of Iran war",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/greenfield-machilipatnam-port-on-course-for-2027-launch/article71876408.ece",
+  "ts": 1798724726,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.811
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India Post, KSRTC to join hands to launch logistics initiatives",
+  "text": "The initiatives include a project to facilitate doorstep delivery of KSRTC’s logistics services through India Post and another to utilise KSRTC’s transport services for the movement of long-distance postal consignments",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/india-post-ksrtc-to-join-hands-to-launch-logistics-initiatives/article71876397.ece",
+  "ts": 1798717345,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "logistics"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.742
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India steps up domestic steel manufacturing push as finished steel imports surge 33.3% - ET Manufacturing",
+  "text": "India steps up domestic steel manufacturing push as finished steel imports surge 33.3% ET Manufacturing",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaXc3NEU5M3hHZDNmTmZCQlU4eldZT05CSVRZUG90ZnVVc1cya2IybmwxZ2g3OXlRdzNSUVRPVDQwX0tCQm53bGNNTmwtTXBLZjhRcGE1SW10bUNtb2VWU2pMcFhZY0JSN1BmdmFWUXE5ZDFqVUhzeHRxWFlpNDBNQU5MSHBESmROZ3U1S0QxTjA2b0t4VlU0bGtqMU5nUU9VaUczX1lkbkloREdFcmtCOGNleGwyczlsWG00ekpxUzM2Nl9IZVdyNi1kVzNnQ19kQ2J2eGpydVZkNklpcG51VHlMY05ndkVvZi1kaldDMlVRQdIB9wFBVV95cUxPZURDamZ6amlYdENrM0thWkdCUXpSOUtUMjVCU09DalphdW1RS24zek00RFNQcHNlbmlhcUxyQThGVTh1eVdNV2xRNnl0S3R3OHFxRjlacHB3Wks0Y3l1RHZtdWpCSndEUm9lNDBMN1plOGdzbnNacFVaWUJVY1ltbE5oUjROR25OelhvSWkwQ2NGcjF0UEFCelgtYXFoMUgtY2V6UGlsWkNzLXNrbkZNUGF3RVZwVEh5TTFsZFVTWEFVMVN5UGY4bVkteEI4Z3Zsb1d6eG10UkgtSmxDQk8zUVJtU2prNWdUSGxjTEEzdnQ2cDNvaHRZ?oc=5",
+  "ts": 1798757776,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.717
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Finished steel imports rise 33.3% to 5.64 MT in April-November 2026",
+  "text": "Net imports widen to 1.36 MT as export growth lags at 2.3%; coking coal imports meet 92% of requirement in FY26, ministry review shows",
+  "url": "https://www.thehindubusinessline.com/economy/finished-steel-imports-rise-333-to-564-mt-in-april-november-2026/article71876080.ece",
+  "ts": 1798711138,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.685
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Bihar Cabinet Approves 64 Proposals in Vaishali, Announces Five-Star Resort, University and Major Industrial Projects - Indian Masterminds",
+  "text": "Bihar Cabinet Approves 64 Proposals in Vaishali, Announces Five-Star Resort, University and Major Industrial Projects Indian Masterminds",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPanZFMnJ3NGJCZ0VWakhyRmhYNTVJOU1fWDdtci1uY2FZWGFrNU9qbndNYjFXV2NkVTdCZU1lTjFneFFzb0NfeEprSnZMUEF1cnhTM091UzFnSHdGd2I5VU5PNERXbEd6M3pZcWxmaVBISUhYS2lKN0QtdWhaV3lTQUlOaHE5c1U5MEM0UzVmOU9TaFpRU0d5ZXZjeHBIUnA1OGk2Z2pxaktZSDJFSlEzQlIyNWVNazFfUW5uMy02WGZURnd6?oc=5",
+  "ts": 1798748057,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "education"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.627
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Construction Equipment industry gears up for fresh investment cycle in 2027",
+  "text": "Centre’s ₹11,000 crore incentive scheme aims to attract ₹21,000 crore in investments and replace imports worth ₹22,500 crore by FY34",
+  "url": "https://www.thehindubusinessline.com/economy/construction-equipment-industry-gears-up-for-fresh-investment-cycle-in-2027/article71875189.ece",
+  "ts": 1798704223,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.621
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s balance of payments set to turn surplus in FY27, says RBI",
+  "text": "The central bank cited recovering portfolio investments, stronger direct investment and resilient remittances as key supports for the projected turnaround",
+  "url": "https://www.thehindubusinessline.com/economy/indias-balance-of-payments-set-to-turn-surplus-in-fy27-says-rbi/article71875799.ece",
+  "ts": 1798703120,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.611
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Manipur Cabinet clears 4 per cent DA hike, approves 68 MPSC posts, new sports welfare scheme, and FTA export roadmap - Organiser",
+  "text": "Manipur Cabinet clears 4 per cent DA hike, approves 68 MPSC posts, new sports welfare scheme, and FTA export roadmap Organiser",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOS2FrLUdUbXV0YzB0VXBQRjFCMHRBWEVoUVliOU1XTTlFdlJMd3U4YTgwRGJPWUZ6NzRabHY5Y0dQYklsOGN4eVo4X2REWGZfWFJucjgyeHpKU1RIRFlzaVlvdmZHbENrMEc5RHdYM2JZOVlyeWJicmdfVlJxeWlFS1ZGNjVNandPajZOd0lrano5c3E3UndlSWstbkJRcFFrZDNSeGxJdFg3bTQ0bS1tWDRFa1ZHek13SmRLdnZGa2pDX3BDdVdUQ28zazJtRnhSYjVuNHBma2FpQUZELWVKZEFIb0RTT050QmotdDdIQU1rRFI0c2NIdk55V3BWZ9IBgwJBVV95cUxNVXpVd01lYlNnSERYQlktcHF3RHQwZlJCRWt3MjB6LVJVLThtRW9SNi1xNUFqMFZVdGxTZXltRXlZUWptemlIRDVPWEVxVHVldXdqMkQ5azJscDFDdTlkeHVGRVhuRjNtdGpuaUNmYnVoYWh0UmNSMnNRTkszbW45TkV6a1VKai1La2pkaFlPUzd1eDdKSEV3WVZ6eWVKcGJhM09KZ0JyM25lcUtEdEJobENWYWFYR3FzWkJYQjNuOW5qNmNQSjloczg0eW05c2l5aUpBMTBXc25pRUFaa0lNY2VKYVFMY25NQU85T3lJWGY3Z2xZYVBWRV92NWx4cmw1M2Zz?oc=5",
+  "ts": 1798743473,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.584
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "PLI helped electronics become India's third-largest export category: MoS - Business Standard",
+  "text": "PLI helped electronics become India's third-largest export category: MoS Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXh6NnhJcDRFU1NSUk5RY3JmeDF2eGNLZm82cXBGSWNvTGtkY1M5QkswdFRhdmNhS3hQVVlaTHc0WlZIOFlJaW56NkpkYUQ4cGdZQy1XZFhYVjR5N1VBZ2RFR1c2WHI3blVLQjhJYjg3LVN0SkgzSnRWUDVEQnVQOVNfNXQ0aERvQ3BjNEpEYzM2emxTSzItUFhDUldDUU5lUzN2WmpNVTVJWkk0VTVZSGJobEktTFYwLUl3QmY2OTFpMTlaZ1RBbElwZmRQUGxoYnJfUUd30gHbAUFVX3lxTE9HdGJueGpGVHFiVEFYUGNTbFdsMmp1YVZLMTdQcmYwTlRVUXBneHkwMmRPVlFMUHB1RGlXbUdRTk4zeDNad3ZhdmlYSWRPWFMxVGg3T3hHaFJDaWsyQmVEM3lMOWRScjZjcU5yUGg4RUsyTlZPQW81Q25CN1VOTTljWjQtU1hrVFFGeTN4R0g0QllFVVVnMk43SW5Od2dKckI5Q0pyZXFLdG5aRGdiSFNhc184NEwxLVhpcEVrUGFfa241Ykp5R21FYXVCUC1ubnNBRnp4cHJ1M2h4aw?oc=5",
+  "ts": 1798728445,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.445
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "SEBI tightens fund utilisation rules for listed companies, mandates quarterly disclosures of monitoring... - Moneycontrol.com",
+  "text": "SEBI tightens fund utilisation rules for listed companies, mandates quarterly disclosures of monitoring... Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOczhPaUpaR2FKcnEtbE04a0w4T19Ec0Mtc0xPd2ctZmk4TFU3NUtWNlF0WHU5VjYycG9VQXJOTXcxNjBNVV9RbzhZTnBkZTcycFAzUkR0cTV0dFBQQlRXVmZiZTJjNEg2blJPZEZzSnNxclRXSm42VnBqRmZsZWxIX3R3Q2FVam42VTc1ZVRVUEt0ZlhIUlR2ZXl2cGVid0pKNGVhNWZkSGFTQ0M3YkJpTnluMXNsMlRvMjNDM2tHWmZ5VlFySS14THpRMkRVdHBFSk80cEM5MUdTelNsRF8zbjBtclZfc0cyRXVPME5sVHZxQlNCYjVMS2pn0gH_AUFVX3lxTFA2UmJiNWNOWDZMRzdqSUlFbUJXaFgwcHp0cWhXUFc3QW1sNlVkeXEzU3ctYmpNX1Qxeld3TW5SVmI3WnhVRlNsYlBDaExZcWRMdVEydGY5aWp6R3plcC1IU3B4REE0aGJPUXJaUzlaQ0kxSDJ5NkJuT3MwZnpUNFJUaFpsRnZBYUNLdHZHS3hadXN2R1BLMHJpZVVKdU1pNFBQRmVqaGQzWExSWnhTWHM5cTBZaUtWdlZMWEEyYlRsR1RSVmN6WHJ4RGpadWpSSEJlZTdtVGhUS3NGNVZsU0p1UVR5THNvUTdBYi1tMTZ0V3ZWMWlxMlFsNFlxRG1NTQ?oc=5",
+  "ts": 1798724859,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.412
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Parliament Question: Disbursement of Educational Loan under PM Vidyalaxmi Scheme - Press Information Bureau",
+  "text": "Parliament Question: Disbursement of Educational Loan under PM Vidyalaxmi Scheme Press Information Bureau",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tRVZwb2NJb0lTUDhtWWFPSUJBM0xTZXlKOVhyLVRNMEQ4V3lKcEpWNjhvem5Oa2Z4WEt6UU42MURTYzlrVXBtWVU3ZE5KcF9kQThBcm1WbGE4WDhjb0VLbU5tWHZ6OEhMNU5ieXdDY2lxVDgxX0lkTXhHcFFhZw?oc=5",
+  "ts": 1798716660,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.336
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "SEBI tightens property deal rules for employees, mandates prior approval for transactions - cfo.economictimes.indiatimes.com",
+  "text": "SEBI tightens property deal rules for employees, mandates prior approval for transactions cfo.economictimes.indiatimes.com",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdEI1dnZpanFKUWM0SFRWQ2VXZEtRVnhpQzJXb015SjAxNWZFdWRRVUIxbFBjYzk3MmgxOTVUNFNBN2k3TUlENW05U3gzOUstQ3hHNHE2MFczYWxGYUlBdno4NEdRS29CbnRPckpFZFJ4LVBhWTNiRXpkazAzY3ZLWVh4c0FHamZ2dlkxa3RiUjZSLXdRUzdXR09FdUtmemsxQ0dTWTVrZF81Z1MtWjMwVjFqWEVMMGlLWHZPN20wbVA4MnU2UmktSV9DRDlLVGhjdVAwSzJfQkh5Sm1NX00tdTJnSU1FYUlOVENzRkItcFk2WGFGZGI3Q0RJS3N0aE840gGGAkFVX3lxTFBlSFNDNTBDVzJWVDZQZTNhcTVOU1JuNExGb1lJTXBJa0w2MkFTZXZXZW5SR3VMLWhBU0lYeTNnM1ZocGxTX2hibGxEazQtSFBZOW9JVW1wQ0szeEtCRDItNExfZjNhVEdSMFhXckFBWlBhVGVTclhJd2ltRkNISk5qdXRVYzllZDVBdVNlc2ZmTmQ3NktydGZqeHJhOW1fNHZFS1R6YnlhUFFMaWNqYUc5Y1NVVkdMZ2VlN01COUxpbW52ZWk0aDZBUmdBcy1VUmZrT2ZSR0VQUWE4a0ptMnRnQXF5M1NrRnJyckZTNkhEbWFvUVRENjV4RlAyTWlxelRDcDRpZXc?oc=5",
+  "ts": 1798708950,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.265
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Escorts Kubota's December tractor sales decline 16.5% to 6,324 units",
+  "text": "Domestic tractor sales fell 13.4% to 5,915 units during the reported month from 6,828 units in December 2025, while exports declined 45.4% to 409 units from 749 units",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/escorts-kubotas-december-tractor-sales-decline-165-to-6324-units/article71879276.ece",
+  "ts": 1798786636,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 3.184
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India's steel demand to grow 7% in 2027, outpace production growth: BigMint",
+  "text": "Domestic steel consumption is forecast to rise 7% y/y to 176 million tonnes in 2027, up from 165 million in 2026 and 160 million in 2025, says the market research firm",
+  "url": "https://www.thehindubusinessline.com/economy/indias-steel-demand-to-grow-7-in-2027-outpace-production-growth-bigmint/article71879188.ece",
+  "ts": 1798783211,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.152
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Steelmakers set for stronger earnings recovery in 2027 as domestic demand, import curbs support prices: Report",
+  "text": "The report says it expects better earnings growth for ferrous metal producers than for non-ferrous companies in the coming year",
+  "url": "https://www.thehindubusinessline.com/economy/steelmakers-set-for-stronger-earnings-recovery-in-2027-as-domestic-demand-import-curbs-support-prices-report/article71879116.ece",
+  "ts": 1798781091,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "headwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 3.133
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s growth seen moderating to 7% in 2027; inflation may ease to 4.5-5%",
+  "text": "The outlook will hinge on easing external pressures, stronger private investment, foreign capital inflows and improved weather conditions, the report said",
+  "url": "https://www.thehindubusinessline.com/economy/indias-growth-seen-moderating-to-7-in-2027-inflation-may-ease-to-45-5/article71878868.ece",
+  "ts": 1798772960,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.057
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "FAST-DS leaves several questions unanswered; Tax experts seek clarity",
+  "text": "India extended the FAST-DS disclosure window by one month, while tax practitioners seek official guidance. The scheme offers Category A disclosure for assets up to ₹1 crore with tax and penalties. Category B allows taxpayers to legitimise foreign assets up to ₹5 crore acquired using reported income.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/fast-ds-leaves-several-questions-unanswered-tax-experts-seek-clarity/articleshow/137213522.cms",
+  "ts": 1798766452,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.997
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "Jet Fuel Price Cut by ₹19.68/L, LPG Rates Unchanged | Jeevan Utsah News - jeevanutsahnews.in",
+  "text": "Jet Fuel Price Cut by ₹19.68/L, LPG Rates Unchanged | Jeevan Utsah News jeevanutsahnews.in",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUtKbWdYNU11S2tLV0hCWVVhdWhFbUNPUzNwRXFUdHYwNW5iUTUyakM5Z2o1LTd1X1NTcXcwZy1TUVdZeHpRdHNOV2FEOUdpandkUkRPOW9iTW5aUHFuelJGTWpPOGlieEdMaVhPanNUckxKNGpGVk1ZOFBhSHVQem9oa1ZFaWx2cVRMa2lIWExCWGlZbkpqN0JTYWVSVzVSR2ow?oc=5",
+  "ts": 1798785851,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.977
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis - Bloomberg.com",
+  "text": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTEwUWRBbE53MUtMRzJXYTdoaC05MFRra0FMYTBLUVdBZVJQMU9qdFdFbjM0V1lHeDNsYndFb3RKSE8tVG5Lcmp4U1FlUkROUDRvNWhnY2R1ZFB6OUJZMktmc1J2c0Vsa0xUNWhLRW1rTFJQX29kWE4xLW96Y01FS0dwNjBXVDJfZ0JUWFFmeDJEQ0dQaDZPMWFrdDFROEZHUVBhbg?oc=5",
+  "ts": 1798784100,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.96
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/US",
+  "title": "India-Canada CEPA: What the trade deal, tariff reductions could mean for Indian exports - The Week",
+  "text": "India-Canada CEPA: What the trade deal, tariff reductions could mean for Indian exports The Week",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb29DZjJQQTJQZVBLSVRyRnM2RlBnaUJvdzA3TjIyM1dubzEzM3BJMzg4bllfc3BpRzBhckg4Z09uaUpjTTZHTURqNXZMcGJ4eWhRQkVtOVU2SjdvVzJrQUxHZVJZSGRSaHM4Q09YY2F0eGsxeFE0Wk1UTEtTb3BhYkVNay1KdWt0SDJkaElNdWhDejNDcFpLd1dXclVPMlNuVjhWNl9nSlE4b0hBMFFSQ0Ezdi1nVUd4NmxjN2ZUZklrQ3kzSFNUYzJURmdRSktOS2liRNIB2gFBVV95cUxOdlZZdEkzcFRKcTByY0R2M3Vmc0RQTGJ6VU96T21fbkhMTUNwQ0dMYnI0dFl6MTBiNURadFdLS2ZCQ1FiX3c5SXJOUkNBN3RtaDVMak5QS3JZdWo0UE9PLXd6Z1VyckRYdTRYeUFZZEg1TEM0Q2dwZWtENDRjODJLRXB6R1BQTVVDVlkwWDdiekV2YzFQWk1LR0pjSXNGdlVSLWstZUl3LTJZMDh3OWpadmlZbHllNERmMUdnTzlnQlhHdUotUHB2QjNWVGJPb2lTdWQtWTBkOTZHQQ?oc=5",
+  "ts": 1798781370,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.935
+ },
+ {
+  "source": "policy_news",
+  "origin": "policy-news/IN",
+  "title": "India's Medtech Sector Builds Global Ambitions In 2026 - BW Healthcare World",
+  "text": "India's Medtech Sector Builds Global Ambitions In 2026 BW Healthcare World",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenA3bkxwSFZQQk8yTzlwRVJxdEJ3TU4wOXp5RzBfREt6dXdjNGhKX1dmcS1pWUE2dUZqdVI0WDNXVEc5ZE1XdWFITkRxU3lncVN1RFZ1c0JUQmk3NzRXeVlFNkJCNmFtc1poS2FwdUowQ0NwazFFem5IZTEtbHRvU3J0cnQ2X0JFYkJpeDBGZWJIS1pUV3JYRkNsUF9ERS1FYjY0RU5B?oc=5",
+  "ts": 1798774373,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "healthcare & pharma"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.87
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 172 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798788377,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Ludhiana (Punjab farms) — PM2.5 daily mean up to 186 µg/m³ (3 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798788377,
+  "engagement": 3,
+  "label": "3 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 8
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 99.0043 — -1.93% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1798788377,
+  "engagement": 193,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 7.93
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Patna — PM2.5 daily mean up to 126 µg/m³ (2 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798788377,
+  "engagement": 2,
+  "label": "2 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 7
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Delhi — PM2.5 daily mean up to 140 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798788377,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Lucknow — PM2.5 daily mean up to 129 µg/m³ (1 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798788377,
+  "engagement": 1,
+  "label": "1 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 6
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 93.53 — +0.58% in 30 days (rupee weaker)",
+  "text": "exporters, IT services and freelancers paid in dollars gain; imports, electronics, fuel and study/travel abroad get costlier.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1798788377,
+  "engagement": 57,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "neutral",
+  "sectors": [],
+  "pain": [],
+  "score": 1.58
+ }
+]
