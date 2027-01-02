@@ -1,0 +1,1140 @@
+[
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Is there anything left in the dream of cold fusion?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51153027",
+  "ts": 1798842311,
+  "engagement": 361,
+  "label": "85 pts · 138 comments",
+  "pain": [
+   "is there any"
+  ],
+  "score": 10.858
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+  "text": "I run a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain. On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkout, our dashboard and our API to go offline. Trying to figure out what happened, I found an abuse report in our Cloudflare account. A single user created a store that impersonates a health ministry login page. Cloudflare emailed us on December 23, but I missed that email over Christmas. There was no other correspondence since. Once I found the reports on January 1 17:25 UTC, we disabled the account immediately. However I can't find a way to reach anyone who can lift the hold: - Enterprise phone support said Trust & Safety is ran as a completely separate department and couldn't help - I've emailed the abuse team and have no reply yet. - I can't transfer the domain away, because the hold blocks transfers. - I can't redirect anyone, because the domain doesn't resolve. I'm not arguing that they should have ignored phishing, but taking down our entire platform over a single page is unbelievable. If anyone here works at Cloudflare, the abuse reports are 57f6b12bf0b56615 and 9051b0c86db8764b. I'd be grateful if someone could take a look. EDIT: Thanks for all the responses here. Salina from Cloudflare support reached out on X. They escalated and got us back up 1 hour later. Total downtime 3 hours and 23 minutes. I appreciate the feedback here in the thread and we will absolutely revisit how we manage email alerts. Ironically, we implemented an automated phishing system last week, but only after this account signed up and the abuse report was filed. I do still believe that this was easy to miss in a crowded inbox: - The phishing report email doesn't communicate the urgency: \"Phishing report received regarding your site\" - There were no warnings about potential actions - There was no notice on my Cloudflare dashboard outside of Manage account > Abuse & enforcement > Abuse reports - There was no email notice when the domain was put on hold by Cloudflare.",
+  "url": "https://news.ycombinator.com/item?id=51150910",
+  "ts": 1798831336,
+  "engagement": 251,
+  "label": "103 pts · 74 comments",
+  "pain": [
+   "can't find"
+  ],
+  "score": 10.378
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Diplomatic HTTP Error Status Codes",
+  "text": "Positive sounding phrases that use constructive, nation-building verbiage: 400 - Unfortunate Request: The server regrettably denies the request because the syntax is incomplete or contains data that is erroneously formed. We encourage you to resubmit your request with no preconditions. 401 - Unpermitted Request: You are cordially invited to present your credentials to our nearest embassy. 403 - Never Say Never: Officially, we are temporarily rejecting your request for entry, but please make your case before the nearest consulate. We will entertain an audience. We miss you dearly. Write back. XOXO. 404 - Not located. Regrettably, the communication channel is missing, and we are unable to comment on the status of our back channel(s). Our diplomat must be out in the field, or missing in action. 405 - Method Not Supported: Our protocols have mixed up inadvertently or are not currently accepting that HTTP method. Please try a different request. 409 - Disagreement: The request is, in principle, in disagreement with the contemporary state of the mission, but we welcome an audience for you to make your case. 422 - Legitimate request, politely declined: The entity was recognized, but we regretfully cannot accept the sematics due to personnel shortages (or some hitherto undetermined reason that has no bearing on the quality of your request) 429 - Crowded Queue: Our embassy is small, and we allow at most one appointment per day. Please try again later, at the posted available times. We regret the inconvenience and maintain dialogue in the warmest possible terms.",
+  "url": "https://news.ycombinator.com/item?id=51150820",
+  "ts": 1798830936,
+  "engagement": 8,
+  "label": "6 pts · 1 comments",
+  "pain": [
+   "shortage"
+  ],
+  "score": 6.901
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: UncTube made in the way I want it for my iPhone",
+  "text": "I hate the YouTube app, it's the most buggy thing I've used, and none of the patchers (the good ones you have to pay for) fix the crap UX and weird state bugs in the official app. because I'm a weirdo that can't take dealing with this, I decided to make my own YouTube player for my iPhone and add the features I actually want in a YouTube app lol. looking for people's thoughts and any ideas. I mostly used the 2011 iPhone YouTube app as the base for how to design things. I prefer simple design, and I hate Shorts, so no Shorts here lol yes ofc i used claude code too",
+  "url": "https://news.ycombinator.com/item?id=51155700",
+  "ts": 1798858951,
+  "engagement": 2,
+  "label": "2 pts · 0 comments",
+  "pain": [
+   "i hate"
+  ],
+  "score": 6.016
+ },
+ {
+  "source": "hn",
+  "origin": "hn/show_hn",
+  "title": "Show HN: LeetDeck – Coding problems served as cards",
+  "text": "I hate leetcode so in an attempt to gamify it a bit, I made an app where leetcode style problems are served as cards. It cuts down having to decide which problems to do and ones you struggle with come back later. It uses Jev to grade your solution against the optimal. I would love some feedback on it, thanks!",
+  "url": "https://news.ycombinator.com/item?id=51153300",
+  "ts": 1798843634,
+  "engagement": 2,
+  "label": "2 pts · 0 comments",
+  "pain": [
+   "i hate"
+  ],
+  "score": 5.874
+ },
+ {
+  "source": "youtube_comment",
+  "origin": "youtube/comment",
+  "title": "Comment on: Make AI Video And Sell them (Craziest No Skill Idea - FREE METHOD)",
+  "text": "bhaiya i wanna ask one question that if we make an ai episode as told in your video and upload it then is there any risk of getting copyright despite unique content but idea is same as another creator and bhaiya thankyou so much",
+  "url": "https://www.youtube.com/watch?v=LF2Hq-4jjYk&lc=Ugzo_SMg_OxmDlf5JFB4AaABAg",
+  "ts": 1798810690,
+  "engagement": 3,
+  "label": "0 likes",
+  "pain": [
+   "is there any"
+  ],
+  "score": 5.748
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How I Used Free Gemini to Find a $49/Mo SaaS Problem in 10 Minutes (Day 1)",
+  "text": "Day 1 of DAY ZERO AI: Instead of guessing what to build, Leo mines 1,200+ contractor complaints using Gemini Free and ChatGPT Free to lock BidPilot's exact 48-hour MVP. 🔓 Steal All 31 AI Prompts + STATE.md Relay: https://dayzeroai.web.app #DayZeroAI #SaaSValidation #GeminiAI #ChatGPT #IndieHacker #StartupTips ⏮ Start at Day 0 ($412 Rule): https://youtube.com/shorts/Rai59iOOi-s 🎧 Full 43-Min Bre",
+  "url": "https://www.youtube.com/watch?v=mOVDrpnavuE",
+  "ts": 1798836403,
+  "engagement": 3,
+  "label": "4 views · 2 comments",
+  "pain": [
+   "complaints"
+  ],
+  "score": 5.625
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What career will you switch to when AI replaces developers?",
+  "text": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779",
+  "url": "https://news.ycombinator.com/item?id=51146328",
+  "ts": 1798808689,
+  "engagement": 2499,
+  "label": "503 pts · 998 comments",
+  "pain": [],
+  "score": 8.56
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "What if the bottleneck is software demand, not supply?",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51147917",
+  "ts": 1798818182,
+  "engagement": 1552,
+  "label": "560 pts · 496 comments",
+  "pain": [],
+  "score": 8.152
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "TRELLIS.3",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51148915",
+  "ts": 1798823218,
+  "engagement": 1260,
+  "label": "768 pts · 246 comments",
+  "pain": [],
+  "score": 7.982
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "text": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in?",
+  "url": "https://news.ycombinator.com/item?id=51147014",
+  "ts": 1798812739,
+  "engagement": 1290,
+  "label": "462 pts · 414 comments",
+  "pain": [],
+  "score": 7.909
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Tell HN: You can't ever change your Anthropic email",
+  "text": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says \"By design, it is not possible to change your email account on a personal subscription. Export your data, cancel the subscription and delete this account and then create and import data into a new one\". I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"",
+  "url": "https://news.ycombinator.com/item?id=51145835",
+  "ts": 1798804957,
+  "engagement": 997,
+  "label": "423 pts · 287 comments",
+  "pain": [],
+  "score": 7.569
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The frustrations of Show HN in the AI age",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51147905",
+  "ts": 1798818140,
+  "engagement": 791,
+  "label": "353 pts · 219 comments",
+  "pain": [],
+  "score": 7.45
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51155182",
+  "ts": 1798855166,
+  "engagement": 490,
+  "label": "230 pts · 130 comments",
+  "pain": [],
+  "score": 7.294
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: What hidden gems did you ship in 2026?",
+  "text": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped. That's unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months. So this thread is for people to shout about any lesser-known projects that sunk off /newest without troubling the front page. Show me your hidden gems!",
+  "url": "https://news.ycombinator.com/item?id=51144935",
+  "ts": 1798798106,
+  "engagement": 801,
+  "label": "147 pts · 327 comments",
+  "pain": [],
+  "score": 7.277
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Stewart Brand has died",
+  "text": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ",
+  "url": "https://news.ycombinator.com/item?id=51155532",
+  "ts": 1798857753,
+  "engagement": 469,
+  "label": "359 pts · 55 comments",
+  "pain": [],
+  "score": 7.273
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Tell HN: Travis CI shutting down by July 2027",
+  "text": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.",
+  "url": "https://news.ycombinator.com/item?id=51150413",
+  "ts": 1798829315,
+  "engagement": 570,
+  "label": "376 pts · 97 comments",
+  "pain": [],
+  "score": 7.212
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Khatushyam Me Business Idea 💡😂❤️ #comedy #funny #shorts #khatushyam",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=okwm_8SmiRk",
+  "ts": 1798816525,
+  "engagement": 15629,
+  "label": "659,873 views · 7 comments",
+  "pain": [],
+  "score": 7.188
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Newer Claude seems more willing to implement user tracking",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51148557",
+  "ts": 1798821510,
+  "engagement": 502,
+  "label": "290 pts · 106 comments",
+  "pain": [],
+  "score": 7.008
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "Ask HN: Print magazines worth supporting?",
+  "text": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.",
+  "url": "https://news.ycombinator.com/item?id=51149801",
+  "ts": 1798826808,
+  "engagement": 431,
+  "label": "107 pts · 162 comments",
+  "pain": [],
+  "score": 6.898
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51154827",
+  "ts": 1798852487,
+  "engagement": 333,
+  "label": "173 pts · 80 comments",
+  "pain": [],
+  "score": 6.868
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51151577",
+  "ts": 1798834456,
+  "engagement": 347,
+  "label": "209 pts · 69 comments",
+  "pain": [],
+  "score": 6.744
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "జిమ్‌లో Protein Shake Vending Machine Business ఎలా? 🤯 Gym Business Idea",
+  "text": "Gym lo Protein Shake Vending Machine business ela pani chesthundho ee video lo step by step choodandi: machine ela vaadaali, ekkada pettaali, gym owner tho agreement, mariyu oka example lekka. 2 lakshala rupaayala Bullet theesukovadam kante, oka Protein Shake Vending Machine pettukuni nelaku 1 nunchi 2 lakshalu sampaadinchochhu ane idea idhi. Mana Telugu States lone dhaadhaapu 6 velaku paigaa Gym",
+  "url": "https://www.youtube.com/watch?v=vlKPguAAxAQ",
+  "ts": 1798800644,
+  "engagement": 9709,
+  "label": "177,282 views · 1,173 comments",
+  "pain": [],
+  "score": 6.71
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+  "text": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details)",
+  "url": "https://news.ycombinator.com/item?id=51146566",
+  "ts": 1798810159,
+  "engagement": 415,
+  "label": "213 pts · 101 comments",
+  "pain": [],
+  "score": 6.705
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Truck Business: This Ash Can Earn Up to ₹1.5 Lakh a Month! 🚛",
+  "text": "Truck business idea from India: a transport business that carries coal power plant ash (fly ash and pond ash) to brick makers, block units and filling contractors with a 16-wheel tipper. 📘 Full PDF guide (Hindi + English): https://superprofile.bio/vp/raakh-express-business-guide In this Short: ✅ Why power plants need the ash moved, and who buys it ✅ One trip explained: material, sale, diesel, to",
+  "url": "https://www.youtube.com/watch?v=QQvnibPrSPI",
+  "ts": 1798823714,
+  "engagement": 5420,
+  "label": "84,067 views · 347 comments",
+  "pain": [],
+  "score": 6.519
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Köyde Yeni Bir İş Fırsatı: Mantar Yetiştiriciliği ..Sence olur mu ?",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=XLh0CpNp3ng",
+  "ts": 1798822783,
+  "engagement": 5489,
+  "label": "203,675 views · 71 comments",
+  "pain": [],
+  "score": 6.519
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "4 पुराने Containers से शुरू किया Business Idea! #BusinessIdea #SleepingPod #hotel #fyp #shorts",
+  "text": "Right in front of Delhi Junction railway station, Suresh bought a plot of land for ₹15 lakh. Instead of spending heavily on bricks and cement, he placed four old scrap metal containers inside the gate and locked them up. Local shopkeepers laughed and called the containers an iron furnace, and even the owner of the nearby Grand Palace Hotel offered him ₹25 lakh in cash just to clear the scrap away.",
+  "url": "https://www.youtube.com/watch?v=Kh7gjgujmDc",
+  "ts": 1798807925,
+  "engagement": 6495,
+  "label": "185,225 views · 5 comments",
+  "pain": [],
+  "score": 6.498
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Detecting speech without AI in just 18 KiB of C",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51152038",
+  "ts": 1798836843,
+  "engagement": 263,
+  "label": "199 pts · 32 comments",
+  "pain": [],
+  "score": 6.478
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Making $10k freelancing this month",
+  "text": "",
+  "url": "https://www.youtube.com/watch?v=uN9CNzIyaQI",
+  "ts": 1798837149,
+  "engagement": 3866,
+  "label": "44,437 views · 299 comments",
+  "pain": [],
+  "score": 6.409
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "저가 피자 브랜드의 충격적인 영업이익률",
+  "text": "저가 피자 브랜드의 충격적인 영업이익률",
+  "url": "https://www.youtube.com/watch?v=36_iIZfutxo",
+  "ts": 1798800940,
+  "engagement": 4518,
+  "label": "208,325 views · 189 comments",
+  "pain": [],
+  "score": 6.182
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Elon Musk's Weirdest AI Move Yet Is Starting to Look 300 IQ",
+  "text": "Elon Musk called Anthropic \"misanthropic and evil\" in February 2026. In May, he rented the same company his entire Colossus 1 supercomputer in Memphis. Then Google became a tenant too. It looked like the weirdest move in the AI race. Seven months later, renting computers to rivals is the biggest business inside SpaceX. In this video we follow the money: why the smartest companies in AI are paying",
+  "url": "https://www.youtube.com/watch?v=cAcDNfKZfXQ",
+  "ts": 1798815629,
+  "engagement": 3410,
+  "label": "171,193 views · 80 comments",
+  "pain": [],
+  "score": 6.122
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "New Year Night 2027 🎉 | Expected Big Business, But What Happened Next Was Unexpected! | Midnight",
+  "text": "New Year Night 2027 🎉 | Expected Big Business, But What Happened Next Was Unexpected! | Midnight Ride Vlog New Year Night 2027 was full of expectations! 🎉 We thought New Year's Eve would bring a big business opportunity, but things turned out differently. Business was not as big as expected, yet slowly our entire stock started selling out. After finishing everything at the shop, it was finally t",
+  "url": "https://www.youtube.com/watch?v=ufAUwrsLBnQ",
+  "ts": 1798805184,
+  "engagement": 3827,
+  "label": "42,329 views · 15 comments",
+  "pain": [],
+  "score": 6.106
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "StarCraft Ghost Full Game Restored (Mostly)",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51156201",
+  "ts": 1798863222,
+  "engagement": 143,
+  "label": "87 pts · 28 comments",
+  "pain": [],
+  "score": 6.09
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "월 1000만원 번다는 파리바게트 현실후기",
+  "text": "영상 내용과 관련해 추천하는 상품이며 영상 속 제품과 다를 수 있습니다. 태그된 상품을 구매하면 채널이 제휴 수수료를 받을 수 있습니다.",
+  "url": "https://www.youtube.com/watch?v=ZLwV0UjReHI",
+  "ts": 1798804843,
+  "engagement": 2964,
+  "label": "150,488 views · 292 comments",
+  "pain": [],
+  "score": 5.925
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "OpenAudible has been discontinued",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51154626",
+  "ts": 1798851162,
+  "engagement": 134,
+  "label": "66 pts · 34 comments",
+  "pain": [],
+  "score": 5.911
+ },
+ {
+  "source": "hn",
+  "origin": "hn/ask_hn",
+  "title": "AI Has Dehumanized Me",
+  "text": "For most of human existence, a person's life would look nearly identical to their grandfather's life, technologically. The pace of technological progress was slow. In the past couple of centuries, it sped up dramatically. My grandfather's life (cars, tractors, early TV) was considerably different than his grandfather's life (horses, telegraph). Now in my lifetime (~40 years), the change is evident from decade to decade. I mean, PCs, cell phones, gd Internet ffs, among a litany of other changes. But now the change is happening in MONTHS. Months! We find ourselves talking about AI models from \"the spring\" or \"the summer\" and how primitive they were. With the future (even 1 year out!) so unpredictable, I've concluded that procreation is no longer a moral choice to make. I deeply believe it's wrong to bring a life into the coming chaos. And those that do procreate here in 2027 should expect to take care of their offspring forever. Or the government is going to have to. Neither their muscles nor their brains are going to allow them to \"get ahead\" whatever that may mean in 20 years' time. Even typing \"20 years\" sounds absurd now. And if mating and procreation are fundamental to biological life and being \"human\", then AI has already dehumanized me. I'm in a place where I feel my immediate family (parents and adult sibling) is damn near the only thing that matters, and yet I now vehemently reject the idea of creating my own family; people to share memories with, people to help through their tough times, people to be there as I age and die. That whole thing is just... gone, IMO. So wtf are we here for? Where is all this going?",
+  "url": "https://news.ycombinator.com/item?id=51154938",
+  "ts": 1798853309,
+  "engagement": 113,
+  "label": "33 pts · 40 comments",
+  "pain": [],
+  "score": 5.755
+ },
+ {
+  "source": "hn",
+  "origin": "hn/front_page",
+  "title": "Outperforming Rust's HashMap with 300 Lines of C",
+  "text": "",
+  "url": "https://news.ycombinator.com/item?id=51153896",
+  "ts": 1798846858,
+  "engagement": 119,
+  "label": "63 pts · 28 comments",
+  "pain": [],
+  "score": 5.749
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Make AI Video And Sell them (Craziest No Skill Idea - FREE METHOD)",
+  "text": "How to make money with AI videos in 2027? Can you monetize AI-generated videos on YouTube? Can you start a faceless YouTube channel without showing your face? And can you actually earn money online using just your mobile phone and free AI tools? Send money to your family in India with Taptap Send ❤️ Download Taptap Send - https://www.taptapsend.com/en Use my code: VAI27 ━━━━━━━━━━━━━━━━━━━━ Crea",
+  "url": "https://www.youtube.com/watch?v=LF2Hq-4jjYk",
+  "ts": 1798787721,
+  "engagement": 2731,
+  "label": "66,263 views · 232 comments",
+  "pain": [],
+  "score": 5.71
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Profit from Daru business 😱",
+  "text": "Profit from Daru business😱 #alchohal #darubusiness #smallbusiness #newyearparty #winebusiness #shorts #youtubeshorts #viralshorts #business #businessideas #daru #wine #alchoholmarkers #businessalchohal #delhi",
+  "url": "https://www.youtube.com/watch?v=yb6n3CMZxCg",
+  "ts": 1798774226,
+  "engagement": 3264,
+  "label": "78,575 views · 45 comments",
+  "pain": [],
+  "score": 5.708
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "একটা শার্ট তিনবার বিক্রি! 😱 তিন মা-ই খুশি | অবাক করা ব্যবসার আইডিয়া",
+  "text": "একটা শার্ট কীভাবে তিনবার বিক্রি করা সম্ভব? 😲 শিরিন একজন সাধারণ সেলাইয়ের কাজ করা নারী। কিন্তু সে খুঁজে পেয়েছিল এমন একটি ব্যবসার সুযোগ, যেখানে বাচ্চাদের ছোট হয়ে যাওয়া স্কুলের পোশাক অন্য বাচ্চাদের কাজে লাগানো যায়। প্রথমে বাধা এলেও বুদ্ধি আর নতুন কৌশলে সে তৈরি করল এক অভিনব ব্যবসা। এই গল্প থেকে শিখুন কীভাবে পুরোনো জিনিসকে নতুন ব্যবসার সুযোগে পরিণত করা যায়। 🎯 বাস্তব জীবনের ব্যবসার আইডিয়া ও অনুপ্র",
+  "url": "https://www.youtube.com/watch?v=t2rfQrFK7PM",
+  "ts": 1798806303,
+  "engagement": 1956,
+  "label": "96,320 views · 1 comments",
+  "pain": [],
+  "score": 5.65
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Spirulina Farming Business in India",
+  "text": "Spirulina Farming Business in India is an interesting opportunity in the agriculture and food-processing industry. Discover how green algae is cultivated, harvested, dried and converted into valuable products like spirulina powder and capsules. In this video, explore the Spirulina cultivation and manufacturing process, from green algae production to finished nutritional supplement products. What",
+  "url": "https://www.youtube.com/watch?v=gGsp5XNarLE",
+  "ts": 1798820113,
+  "engagement": 1572,
+  "label": "71,425 views · 39 comments",
+  "pain": [],
+  "score": 5.626
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Paisa kamane wala app 2026 | NEW UPI MONEY EARNING APP | New Earning App Today",
+  "text": "Paisa kamane wala app 2026 | NEW UPI MONEY EARNING APP | New Earning App Today APP 👇👇👇 https://youtube.com/post/UgkxqEofqrexS0ykePPd5xNAc6X0hB44BPI8?si=keCW-rPxDSP030sd Welcome to Tech Inside In today's video, I am sharing a brand new UPI earning app where you can easily earn money online without any investment. Complete simple tasks like downloading apps and start earning rewards instantly",
+  "url": "https://www.youtube.com/watch?v=T3XLSKD_pjw",
+  "ts": 1798813602,
+  "engagement": 1700,
+  "label": "1,643 views · 690 comments",
+  "pain": [],
+  "score": 5.62
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "बिना खुद Export किए विदेशों में बेचें अपना माल! मोदी सरकार का नया मौका",
+  "text": "क्या आप कुर्ते, साड़ियां, बेडशीट, खिलौने, मसाले, पापड़ या घर सजाने का सामान बनाते हैं? अब आपके लिए भी International Market में अपना माल बेचने का एक नया रास्ता खुल रहा है! भारत में छोटे Manufacturers, MSME, महिला उद्यमियों और Self Help Groups के लिए Export Business के नए अवसर सामने आ रहे हैं। DGFT के Exporter-on-Record Framework और Amazon के नए inventory-led export model को समझिए और जानिए कि आप ब",
+  "url": "https://www.youtube.com/watch?v=id0oNeJT4cY",
+  "ts": 1798810230,
+  "engagement": 1779,
+  "label": "23,989 views · 202 comments",
+  "pain": [],
+  "score": 5.62
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "The Vanilla Farming Business is Could be the next Million Dollars Business.",
+  "text": "Can Vanilla Farming become a profitable business in India? 🌱 Vanilla farming can offer an opportunity to earn significant profits. In this video, we'll explore the right way to cultivate vanilla and understand its complete processing method. This business can be an interesting opportunity for farmers and aspiring entrepreneurs looking to start a new venture in the agriculture sector. Vanilla ha",
+  "url": "https://www.youtube.com/watch?v=e__kvmBCHkk",
+  "ts": 1798778629,
+  "engagement": 2677,
+  "label": "175,211 views · 925 comments",
+  "pain": [],
+  "score": 5.611
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "স্টুডেন্ট অবস্থায় টাকা আয় শুরু করার সহজ উপায় | online income 2027 | online earning",
+  "text": "In this video, I will show you How to Earn Money Online using a website and explain the complete process of Online Income step by step. If you are looking for Online Earning opportunities or want to learn How to Earn Money from Home, this video will help you understand how this platform works and how you can get started. Nowadays, many people are searching for Online Income in Bangladesh, Online",
+  "url": "https://www.youtube.com/watch?v=0JGQb3svCh8",
+  "ts": 1798798038,
+  "engagement": 1855,
+  "label": "26,680 views · 421 comments",
+  "pain": [],
+  "score": 5.536
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "Online Income 2026 | মোবাইল দিয়ে ইনকাম ২০২৬ | Online income | Free income site 2026",
+  "text": "📱 মোবাইল দিয়ে অনলাইনে ইনকাম করা যায়? | Online Income 2026 | Free Income Site 2026 📌 Details of the work are given in the first comment. 🔑 Keywords : online income bd, micro jobs, freelancing, earn money online, microtask, freelance work, make money online, microworkers, freelance jobs, passive income, microtask earning, freelance marketplace, online earning, small online tasks, upwork freelanci",
+  "url": "https://www.youtube.com/watch?v=NMPTMewQThA",
+  "ts": 1798803873,
+  "engagement": 1458,
+  "label": "2,872 views · 586 comments",
+  "pain": [],
+  "score": 5.423
+ },
+ {
+  "source": "youtube_video",
+  "origin": "youtube/video",
+  "title": "How Prime Taking revenge to this man #shortsfeed #viralvideo #tranding #business #millionairemindset",
+  "text": "How Prime Taking revenge to this man #shortsfeed #viralvideo #tranding #business #millionairemindset business motivation shorts success facts in hindi motivational video for success business ideas 2025 best business ideas shorts success motivation shorts entrepreneur motivation video startup tips india new business ideas shorts motivational shorts hindi daily motivation status facts that blow you",
+  "url": "https://www.youtube.com/watch?v=-bviVtpTstE",
+  "ts": 1798795842,
+  "engagement": 1521,
+  "label": "152,137 views · 0 comments",
+  "pain": [],
+  "score": 5.378
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Indian Railways to add 24 Amrit Bharat trains, boost ticket booking capacity six-fold",
+  "text": "Union Minister Ashwini Vaishnaw outlined the government’s priorities spanning railway infrastructure, semiconductor manufacturing, smartphone exports and regional content creation",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/indian-railways-to-add-24-amrit-bharat-trains-boost-ticket-booking-capacity-six-fold/article71882502.ece",
+  "ts": 1798851977,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "manufacturing",
+   "real estate & construction",
+   "travel & hospitality",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 9.606
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Union Budget 2027-28: Higher tax deductions, more jobs and affordable healthcare — what are the key expectations?",
+  "text": "Union Budget 2027-28: Taxpayers seek higher deductions and tax relief, businesses want hiring and manufacturing incentives, while healthcare leaders push for more infrastructure spending, wider insurance coverage and a ₹5,000 crore MedTech R&amp;D boost.",
+  "url": "https://www.livemint.com/economy/union-budget-2027-28-higher-tax-deductions-more-jobs-and-affordable-healthcare-what-are-the-key-expectations-11798808247494.html",
+  "ts": 1798810848,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance",
+   "manufacturing",
+   "real estate & construction",
+   "healthcare & pharma"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 9.225
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Exporters seek continuation of tax rebate schemes as govt weighs new system",
+  "text": "India's commerce department and textiles ministry are developing an evidence-based system to set rates and simplify procedures for exporters. The proposed changes aim to help micro, small and medium enterprises secure better prices following the RoDTEP scheme's expiry. FIEO has urged the government to continue RoDTEP and RoSCTL from January 1, with adequate funding and longer-term certainty.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/exporters-seek-continuation-of-tax-rebate-schemes-as-govt-weighs-new-system/articleshow/137231932.cms",
+  "ts": 1798826636,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.172
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "Government plans surveys of GCCs, startups and sports in 2027",
+  "text": "Government is considering surveys of GCCs, startups and sports to assess contributions to India's economy. Surveys may cover textiles, MSMEs, urban slums and Ayush, extending data collection into additional areas. Officials are defining the surveys’ scope and methods, including criteria for identifying startups eligible for inclusion. Vistar, approved in November, provides ₹4,371.10 crore through FY31 to modernise statistics and expand data coverage.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/government-plans-surveys-of-gccs-startups-and-sports-in-2027/articleshow/137231862.cms",
+  "ts": 1798826453,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 7.17
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Commerce and textiles ministries working on revamped RoDTEP after scheme expiry",
+  "text": "Sources say focus on fair rates, simpler procedures and MSME support; allocation cut to ₹10,000 crore for FY27 as exporters seek five-year extension",
+  "url": "https://www.thehindubusinessline.com/economy/commerce-and-textiles-ministries-working-on-revamped-rodtep-after-scheme-expiry/article71881111.ece",
+  "ts": 1798820704,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 7.117
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "2026 Foreign capital floods Indian lenders; liquidity and cyber risks test 2027",
+  "text": "The central bank also expanded acquisition financing for corporates, eased oversight for large NBFCs, and introduced new consumer-protection rules",
+  "url": "https://www.thehindubusinessline.com/money-and-banking/2026-foreign-capital-floods-indian-lenders-liquidity-and-cyber-risks-test-2027/article71880024.ece",
+  "ts": 1798809086,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending",
+   "banking & rates",
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "weather",
+  "pain": [],
+  "score": 7.009
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India cuts windfall tax on diesel exports to zero",
+  "text": "",
+  "url": "https://www.thehindubusinessline.com/economy/india-cuts-windfall-tax-on-diesel-exports-to-zero/article71880012.ece",
+  "ts": 1798807677,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel",
+   "msme & exports"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 6.996
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Beyond MSP and subsidies: Making Indian agriculture genuinely profitable",
+  "text": "Moving Indian agriculture from temporary distress relief to sustainable profitability requires shifting funds from subsidies to irrigation, resilient seeds, FPOs, storage, and quality-assurance systems",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-msp-and-subsidies-making-indian-agriculture-genuinely-profitable/article71880305.ece",
+  "ts": 1798860882,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 5.289
+ },
+ {
+  "source": "policy_rss",
+  "origin": "Mint Economy",
+  "title": "Imported Scotch whisky, vodka, & gin to cost less? India slashes duties on UK liquor as Phase 2 of trade deal kicks in",
+  "text": "The December 30 notification, carrying the subject line “Implementing the second tranche of concessions under India-UK CETA”, replaces three tariff tables covering general goods, alcoholic beverages, and automobiles.",
+  "url": "https://www.livemint.com/economy/imported-scotch-whisky-vodka-gin-to-cost-less-india-slashes-duties-on-uk-liquor-as-phase-2-of-trade-deal-kicks-in-11798823831043.html",
+  "ts": 1798826626,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.971
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "After petrol and ATF, diesel to attract nil windfall gain levy",
+  "text": "Nil rate for diesel will be implemented from January 1",
+  "url": "https://www.thehindubusinessline.com/economy/after-petrol-and-atf-diesel-to-attract-nil-windfall-gain-levy/article71880434.ece",
+  "ts": 1798819284,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel"
+  ],
+  "direction": "headwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.903
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Centre revives fortnightly sugar quota, allocates 13 lakh tonnes for first half of January",
+  "text": "Importers allocated 50,000-tonne quota for the first fortnight after seeking 1 lakh tonnes monthly allocation",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/centre-revives-fortnightly-sugar-quota-allocates-13-lakh-tonnes-for-first-half-of-january/article71880562.ece",
+  "ts": 1798819240,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "food & beverages"
+  ],
+  "direction": "tailwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.903
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "RBI asks regional offices to explore restructuring agri-gold loans in drought-hit States",
+  "text": "The move comes alongside concerns about stress in gold‑focused lending and signals a cautious, empathetic approach to support agrarian borrowers",
+  "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-asks-regional-offices-to-explore-restructuring-agri-gold-loans-in-drought-hit-states/article71879961.ece",
+  "ts": 1798816444,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture",
+   "fintech & lending"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.877
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Telangana targets alternative crops on 10 lakh acres this rabi",
+  "text": "₹1,347-crore package offers subsidy on seeds, drip irrigation",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/telangana-targets-alternative-crops-on-10-lakh-acres-this-rabi/article71880448.ece",
+  "ts": 1798814436,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "agriculture"
+  ],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.859
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "African raw cashew export curbs put Indian processors in a fix",
+  "text": "Ghana imposes ‘seasonal delay’, Benin levies 10% export duty, while Mozambique raises shipment surchage to 22% as importers fear long-term impact",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/african-raw-cashew-export-curbs-put-indian-processors-in-a-fix/article71880218.ece",
+  "ts": 1798810910,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "msme & exports"
+  ],
+  "direction": "headwind",
+  "theme": "trade",
+  "pain": [],
+  "score": 4.826
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "CPCL, Chennai Port Authority discuss ship-to-ship crude transfer",
+  "text": "The proposed arrangement could reduce vessel waiting time and improve the turnaround for crude shipments, said H Shankar, MD",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/cpcl-chennai-port-authority-discuss-ship-to-ship-crude-transfer/article71879923.ece",
+  "ts": 1798808844,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "oil & fuel",
+   "logistics"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.807
+ },
+ {
+  "source": "policy_rss",
+  "origin": "ET Economy-Policy",
+  "title": "SEBI scraps additional disclosure rules for FPIs, offers major compliance relief to foreign investors",
+  "text": "SEBI has withdrawn the Additional Disclosure Framework, ending extra reporting obligations for specified foreign investors. The decision follows December 29, 2026 amendments to FPI regulations, which deleted related disclosure provisions. Affected FPIs and ODI subscribers need not realign investments, submit disclosures, or liquidate holdings anymore. SEBI withdrew procedures and directed depositories, custodians, and DDPs to update systems and remove restrictions.",
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/sebi-scraps-additional-disclosure-rules-for-fpis-offers-major-compliance-relief-to-foreign-investors/articleshow/137224853.cms",
+  "ts": 1798807347,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "stock market"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.793
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Railway Act amended: Stone-pelting, seat damage to attract ₹3,000 fine; linen theft ₹2,000",
+  "text": "The amended legislation expands enforcement powers, strengthens railway security and provides for action against offences threatening passenger safety and railway property",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/railway-act-amended-stone-pelting-seat-damage-to-attract-3000-fine-linen-theft-2000/article71879576.ece",
+  "ts": 1798793035,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "headwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.66
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Health insurance fails to shield rural households from catastrophic medical expenses",
+  "text": "A study of 4,030 rural households across seven districts highlights the financial vulnerability of families despite widespread health insurance enrolment",
+  "url": "https://www.thehindubusinessline.com/money-and-banking/health-insurance-fails-to-shield-rural-households-from-catastrophic-medical-expenses/article71879538.ece",
+  "ts": 1798791689,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "insurance",
+   "healthcare & pharma"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 4.648
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India brings 255 iron and steel entities under carbon credit trading scheme",
+  "text": "The latest notification brings more emission-intensive industries into the compliance framework, requiring companies to meet specified greenhouse gas emission intensity targets",
+  "url": "https://www.thehindubusinessline.com/economy/policy/india-brings-255-iron-and-steel-entities-under-carbon-credit-trading-scheme/article71879446.ece",
+  "ts": 1798789005,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "real estate & construction"
+  ],
+  "direction": "tailwind",
+  "theme": "policy",
+  "pain": [],
+  "score": 4.623
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Dubai airport says some flights are delayed or cancelled",
+  "text": "The US and Israel launched airstrikes on Iran ‌on Friday, marking a major ‌resumption ⁠of military hostilities in the 10-month-old ⁠war after months of deadlocked talks",
+  "url": "https://www.thehindubusinessline.com/news/world/dubai-airport-says-some-flights-are-delayed-or-cancelled/article71882655.ece",
+  "ts": 1798866393,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 3.14
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December",
+  "text": "Net collections up 20% to ₹1.74 lakh crore as festive and wedding demand boosts revenue; experts expect buoyancy to continue into January 2027",
+  "url": "https://www.thehindubusinessline.com/economy/gross-gst-collection-rises-24-to-over-216-lakh-crore/article71879363.ece",
+  "ts": 1798820927,
+  "engagement": 0,
+  "label": "",
+  "sectors": [],
+  "direction": "tailwind",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.719
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "GST mop-up jumps 24%, UPI hits new peak; auto sales send mixed signals",
+  "text": "Strong consumption lifts tax revenues, while automobile dispatches and digital payment activity reflect sustained demand",
+  "url": "https://www.thehindubusinessline.com/economy/gst-mop-up-jumps-24-upi-hits-new-peak-auto-sales-send-mixed-signals/article71880827.ece",
+  "ts": 1798820841,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "fintech & lending"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.718
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "Centre close to finalising new National Civil Aviation Policy",
+  "text": "Greater focus on airport city-side development and integrated rail, road and air connectivity hubs",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/centre-close-to-finalising-new-national-civil-aviation-policy/article71880601.ece",
+  "ts": 1798816396,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "travel & hospitality"
+  ],
+  "direction": "neutral",
+  "theme": "policy",
+  "pain": [],
+  "score": 2.677
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "From AI to aircraft, Adani charts growth path; Mahindra calls for bold bets in 2027",
+  "text": "Top business leaders unveil 2027 goals in New Year’s messages",
+  "url": "https://www.thehindubusinessline.com/companies/from-ai-to-aircraft-adani-charts-growth-path-mahindra-calls-for-bold-bets-in-2027/article71880243.ece",
+  "ts": 1798814650,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "it & ai"
+  ],
+  "direction": "neutral",
+  "theme": "economy",
+  "pain": [],
+  "score": 2.661
+ },
+ {
+  "source": "policy_rss",
+  "origin": "BusinessLine Economy",
+  "title": "India’s extension of duty-free cotton import to cap price rise, ease raw material concerns",
+  "text": "Trade projects imports surpassing last year’s 71 lakh bales and touching 90 lakh bales",
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-extension-of-duty-free-cotton-import-to-cap-price-rise-ease-raw-material-concerns/article71880370.ece",
+  "ts": 1798810493,
+  "engagement": 0,
+  "label": "",
+  "sectors": [
+   "textiles & apparel"
+  ],
+  "direction": "neutral",
+  "theme": "trade",
+  "pain": [],
+  "score": 2.622
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Kolkata — PM2.5 daily mean up to 207 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798872914,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Patna — PM2.5 daily mean up to 167 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798872914,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Ludhiana (Punjab farms) — PM2.5 daily mean up to 217 µg/m³ (4 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798872914,
+  "engagement": 4,
+  "label": "4 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 9
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "EUR/INR 99.0043 — -1.65% in 30 days (rupee stronger) — BIG MOVE",
+  "text": "imports, foreign travel and education get cheaper; exporters' margins shrink.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1798872914,
+  "engagement": 165,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "mixed",
+  "sectors": [
+   "msme & exports",
+   "travel & hospitality",
+   "manufacturing"
+  ],
+  "pain": [],
+  "score": 7.65
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Delhi — PM2.5 daily mean up to 164 µg/m³ (2 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798872914,
+  "engagement": 2,
+  "label": "2 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 7
+ },
+ {
+  "source": "air",
+  "origin": "open-meteo-air",
+  "title": "Air quality very poor: Lucknow — PM2.5 daily mean up to 138 µg/m³ (2 of next 4 days)",
+  "text": "Who is affected: air purifiers, masks, respiratory care, indoor activities and delivery demand, construction bans (GRAP).",
+  "url": "https://open-meteo.com/en/docs/air-quality-api",
+  "ts": 1798872914,
+  "engagement": 2,
+  "label": "2 bad-air days",
+  "theme": "weather",
+  "direction": "mixed",
+  "sectors": [
+   "healthcare & pharma",
+   "cooling & appliances"
+  ],
+  "pain": [],
+  "score": 7
+ },
+ {
+  "source": "fx",
+  "origin": "frankfurter",
+  "title": "USD/INR 93.53 — +0.60% in 30 days (rupee weaker)",
+  "text": "exporters, IT services and freelancers paid in dollars gain; imports, electronics, fuel and study/travel abroad get costlier.",
+  "url": "https://www.frankfurter.app/",
+  "ts": 1798872914,
+  "engagement": 60,
+  "label": "ECB reference rate",
+  "theme": "economy",
+  "direction": "neutral",
+  "sectors": [],
+  "pain": [],
+  "score": 1.6
+ }
+]
